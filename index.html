@@ -75,7 +75,8 @@
     <header class="bar"><button class="back" data-go="home">‹</button><h2>Shapes and Colors</h2><span></span></header>
     <img class="buddy-big" id="menuBuddy" alt="">
     <div class="home-btns">
-      <button class="big-btn pink" id="goFind"><span class="ic">🔍</span>Find It!</button>
+      <button class="big-btn pink" id="goMap"><span class="ic">🗺️</span>Adventure (12 levels)</button>
+      <button class="big-btn mint" id="goFind"><span class="ic">🔍</span>Find It!</button>
       <button class="big-btn mint" id="goPuzzle"><span class="ic">🧩</span>Shape Puzzle</button>
       <button class="big-btn sun" id="goStickers"><span class="ic">⭐</span>My Stickers</button>
     </div>
@@ -104,6 +105,29 @@
     </div>
   </section>
 
+  <!-- MAP -->
+  <section id="map" class="screen">
+    <header class="bar"><button class="back" data-go="shapes">‹</button><h2>Adventure Map</h2><span></span></header>
+    <p class="tag" id="mapNote"></p>
+    <div class="map-path" id="mapPath"></div>
+    <button class="big-btn sun wide" id="champBtn" hidden>🏆 See my certificate</button>
+  </section>
+
+  <!-- ENDING -->
+  <section id="ending" class="screen">
+    <div class="end-top">
+      <div class="trophy">🏆</div>
+      <h1 class="logo">You did it!<br><span>Color Magic Champion</span></h1>
+      <p class="tag">You finished all 12 levels with Wilhelmina and friends. Thank you for playing!</p>
+    </div>
+    <div class="end-heroes" id="endHeroes"></div>
+    <div class="home-btns">
+      <button class="big-btn sun" id="endSave"><span class="ic">📜</span>Save my certificate</button>
+      <button class="big-btn mint" id="endAgain"><span class="ic">🔁</span>Play the levels again</button>
+      <button class="big-btn pink" id="endHome"><span class="ic">🏠</span>Home</button>
+    </div>
+  </section>
+
   <!-- STICKERS -->
   <section id="stickers" class="screen">
     <header class="bar"><button class="back" data-go="shapes">‹</button><h2>My Stickers</h2><span></span></header>
@@ -114,7 +138,7 @@
   <!-- CELEBRATION -->
   <div class="celebrate" id="celebrate" hidden>
     <div class="cele-box">
-      <img id="celeImg" alt="">
+      <img id="celeImg" alt=""><div id="celeEmoji" class="cele-emoji" hidden></div>
       <h3 id="celeTitle">You did it!</h3>
       <p id="celeText">You earned a new sticker!</p>
       <button class="big-btn pink" id="celeOk">Yay!</button>
@@ -129,6 +153,7 @@
       <p>The characters were created by Katerina at Wilhelmina Digital Studio. Find printable coloring pages, activity books and more free games for kids on our website.</p>
       <a class="big-btn pink wide" href="https://www.wilhelminadigitalstudio.com/p/free-games-for-kids.html" target="_blank" rel="noopener">More free games</a>
       <a class="big-btn mint wide" href="https://www.wilhelminadigitalstudio.com/p/shop.html" target="_blank" rel="noopener">Printables shop</a>
+      <p class="credits">Music: &ldquo;Little Music Box&rdquo; by Alex Papadiamantis, used with kind permission.</p>
       <a class="link" href="https://www.wilhelminadigitalstudio.com/p/privacy-policy.html" target="_blank" rel="noopener">Privacy policy</a>
     </div>
   </section>

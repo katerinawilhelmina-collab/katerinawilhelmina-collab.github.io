@@ -116,3 +116,27 @@ button{font-family:inherit;cursor:pointer;border:none}
 @keyframes droop{30%{transform:translateY(8px) rotate(-8deg) scale(.95)}60%{transform:translateY(8px) rotate(6deg) scale(.95)}}
 .mood-pop{position:absolute;left:78px;top:-14px;font-size:40px;animation:moodpop 1.3s ease forwards;pointer-events:none;z-index:5}
 @keyframes moodpop{0%{transform:scale(.3);opacity:0}20%{transform:scale(1.2);opacity:1}80%{opacity:1}100%{transform:translateY(-30px);opacity:0}}
+.map-path{width:100%;max-width:440px;display:flex;flex-direction:column;gap:12px;margin-top:6px}
+.world{border-radius:24px;padding:10px 10px 16px}
+.world-name{text-align:center;font-size:18px;color:#2f4a63;margin-bottom:8px}
+.nodes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;justify-items:center}
+.node{position:relative;width:64px;height:64px;border-radius:50%;background:#fff;font-size:24px;color:#7a2c56;box-shadow:0 4px 10px rgba(0,0,0,.12);border:4px solid #fff}
+.node.done{background:linear-gradient(135deg,#f7d774,#e8a93a);color:#fff}
+.node.locked{background:#ece8f0;color:#a99db4;font-size:22px}
+.node.next{border-color:#d46a92;animation:pulse 1.4s ease-in-out infinite}
+.node i{position:absolute;right:-6px;top:-8px;font-style:normal;color:#e0a84e;font-size:20px}
+.node-hero{position:absolute;left:50%;top:-46px;height:46px;transform:translateX(-50%);pointer-events:none}
+.end-top{text-align:center;margin-top:10px}
+.trophy{font-size:70px;animation:bob 2s ease-in-out infinite}
+.end-top .logo{font-size:36px}.end-top .logo span{font-size:30px}
+.end-heroes{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:8px 0}
+.end-heroes img{height:76px;animation:jump 1s ease infinite}
+.end-heroes img:nth-child(2n){animation-delay:.3s}
+.cele-emoji{font-size:110px;line-height:170px;animation:jump .7s ease infinite}
+.cele-emoji[hidden]{display:none}
+.sticker .ex{font-size:56px}
+.world .nodes{padding-top:40px}
+.big-btn[hidden]{display:none}
+.puz{gap:40px;margin-top:10px}
+.hole{padding:10%}
+.credits{font-style:italic;color:#6b5566;font-size:14px;margin-top:14px;text-align:center}

@@ -79,7 +79,7 @@ function mood(id,kind){
 function chime(){tone(784,0,.5);tone(988,.08,.5);tone(1319,.16,.7,.09);}
 function pop(){tone(520,0,.18,.1);}
 function setSoundLabel(){$('soundBtn').textContent=sound?'🔊 Sound on':'🔈 Sound off';}
-$('soundBtn').onclick=function(){sound=!sound;try{localStorage.setItem('cmf_sound',sound?'on':'off');}catch(e){}setSoundLabel();pop();};
+$('soundBtn').onclick=function(){sound=!sound;try{localStorage.setItem('cmf_sound',sound?'on':'off');}catch(e){}setSoundLabel();pop();if(!sound){musicStop();}else{musicStart();}};
 setSoundLabel();
 
 /* ---------- navigation ---------- */
@@ -90,10 +90,11 @@ function show(id){
 }
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-go]');
+  if(b&&b.dataset.go==='shapes'&&game&&(b.closest('#find')||b.closest('#puzzle'))){game=null;pop();show('map');buildMap();musicStart();return;}
   if(b){
     if(b.dataset.mode){mode=b.dataset.mode;}
     if(b.dataset.go==='pick'){buildPick();}
-    pop();show(b.dataset.go);
+    pop();show(b.dataset.go);if(b.dataset.go==='home'||b.dataset.go==='shapes'){musicStart();}else{musicStop();}
   }
   var g=e.target.closest('[data-gate]');
   if(g){openGate(function(){show(g.dataset.gate);});}
@@ -349,7 +350,7 @@ function confetti(){
   for(var i=0;i<40;i++){var c=document.createElement('span');c.className='confetti';c.style.left=Math.random()*100+'vw';c.style.background=cols[i%cols.length];c.style.animationDuration=(1.6+Math.random()*1.4)+'s';c.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(c);(function(el){setTimeout(function(){el.remove();},3500);})(c);}
 }
 function celebrate(h,cb){
-  $('celeImg').src='heroes-'+h.id+'.webp';$('celeTitle').textContent='5 stars!';
+  $('celeImg').hidden=false;$('celeEmoji').hidden=true;$('celeImg').src='heroes-'+h.id+'.webp';$('celeTitle').textContent='5 stars!';
   $('celeText').textContent='You won a '+h.name+' sticker!';
   $('celebrate').hidden=false;confetti();fanfare();say('Hooray! You won a '+h.name+' sticker!');
   $('celeOk').onclick=function(){$('celebrate').hidden=true;pop();if(cb){cb();}};
@@ -357,21 +358,23 @@ function celebrate(h,cb){
 /* menu */
 $('menuBuddy').src='heroes-sparky.webp';
 document.querySelector('[data-go="shapes"]').addEventListener('click',function(){var h=randHero();$('menuBuddy').src='heroes-'+h.id+'.webp';say("Let's play with shapes and colors!");});
-$('goFind').onclick=function(){pop();show('find');drawStars();newFind();};
-$('goPuzzle').onclick=function(){pop();show('puzzle');drawStars();newPuzzle();};
+$('goFind').onclick=function(){game=null;pop();musicStop();show('find');drawStars();newFind();};
+$('goPuzzle').onclick=function(){game=null;pop();musicStop();show('puzzle');drawStars();newPuzzle();};
 $('goStickers').onclick=function(){pop();show('stickers');buildStickers();};
 function buildStickers(){
   var g=$('stickerGrid');g.innerHTML='';
   HEROES.forEach(function(h){var d=document.createElement('div');d.className='sticker';
     if(progress.stickers.indexOf(h.id)>=0){d.innerHTML='<img src="heroes-'+h.id+'.webp" alt="'+h.name+'">';d.onclick=function(){say('Hi! I am '+h.name+'!');};}else{d.textContent='?';}
     g.appendChild(d);});
+  EXTRA.forEach(function(e){var d=document.createElement('div');d.className='sticker';if(progress.extra&&progress.extra.indexOf(e[1])>=0){d.innerHTML='<span class="ex">'+e[0]+'</span>';}else{d.textContent='?';}g.appendChild(d);});
   var left=5-progress.stars%5;
   $('stickerNote').textContent=progress.stickers.length>=HEROES.length?'You collected all the stickers! You are a superstar!':'Collect '+left+' more star'+(left===1?'':'s')+' to win the next sticker!';
 }
 /* find it */
 var findTarget=null,findLock=false,findText='';
-function newFind(){
+function newFind(cfg){
   findLock=false;var lv=progress.level,n=lv<4?3:(lv<10?4:6),type=lv<3?'color':(lv<6?'shape':'both');
+  if(cfg){n=cfg.n;type=cfg.type;}
   var buddy=randHero();$('findBuddy').src='heroes-'+buddy.id+'.webp';$('findBuddy').classList.remove('happy');
   var items=[],used={};
   var tc=SCOL[Math.floor(Math.random()*SCOL.length)],ts=SNAMES[Math.floor(Math.random()*SNAMES.length)];
@@ -394,7 +397,7 @@ function newFind(){
     bt.onclick=function(){
       if(findLock){return;}
       var ok=type==='color'?it.c[0]===findTarget.c:(type==='shape'?it.s===findTarget.s:(it.c[0]===findTarget.c&&it.s===findTarget.s));
-      if(ok){findLock=true;bt.classList.add('right');happy();mood('findBuddy','happy');var pr=PRAISE[Math.floor(Math.random()*PRAISE.length)];$('findAsk').innerHTML=pr+' ⭐';say(pr);addStar(newFind);}
+      if(ok){findLock=true;bt.classList.add('right');happy();mood('findBuddy','happy');var pr=PRAISE[Math.floor(Math.random()*PRAISE.length)];$('findAsk').innerHTML=pr+' ⭐';say(pr);roundWin('find');}
       else{bt.classList.remove('wrong');void bt.offsetWidth;bt.classList.add('wrong');sad();mood('findBuddy','sad');setTimeout(function(){say('Oh no! Try again!');},900);}
     };
     b.appendChild(bt);
@@ -403,12 +406,12 @@ function newFind(){
 $('sayAgain').onclick=function(){var t=$('findAsk').textContent;say(t);};
 /* puzzle */
 var placed=0,total=0;
-function newPuzzle(){
+function newPuzzle(cfg){
   placed=0;var buddy=randHero();$('puzBuddy').src='heroes-'+buddy.id+'.webp';$('puzBuddy').classList.remove('happy');
-  total=progress.level<6?3:4;
+  total=progress.level<6?3:4;if(cfg){total=cfg.total;}
   var shapes=shuffle(SNAMES.slice()).slice(0,total),cols=shuffle(SCOL.slice()).slice(0,total);
   var holes=$('holes'),pieces=$('pieces');holes.innerHTML='';pieces.innerHTML='';
-  holes.style.gridTemplateColumns=pieces.style.gridTemplateColumns='repeat('+(total===3?3:2)+',1fr)';
+  holes.style.gridTemplateColumns=pieces.style.gridTemplateColumns='repeat('+total+',1fr)';
   shuffle(shapes.map(function(s,i){return i;})).forEach(function(i){
     var h=document.createElement('div');h.className='hole';h.dataset.s=shapes[i];h.innerHTML=svgShape(shapes[i],cols[i][1],true);holes.appendChild(h);
   });
@@ -435,13 +438,149 @@ function dragify(p){
     if(hit&&hit.dataset.s===p.dataset.s){
       hit.classList.add('filled');var real=hit.querySelector('.real');real.setAttribute('opacity','1');real.setAttribute('fill',p.querySelector('g').getAttribute('fill'));
       p.classList.add('done');placed++;happy();mood('puzBuddy','happy');say(p.dataset.c+' '+p.dataset.s+'!');
-      if(placed===total){mood('puzBuddy','happy');setTimeout(function(){var pr=PRAISE[Math.floor(Math.random()*PRAISE.length)];say(pr);addStar(newPuzzle);},900);}
+      if(placed===total){mood('puzBuddy','happy');setTimeout(function(){var pr=PRAISE[Math.floor(Math.random()*PRAISE.length)];say(pr);roundWin('puz');},900);}
     }else if(hit){sad();mood('puzBuddy','sad');setTimeout(function(){say('Oops! Try another home!');},900);}
   }
   p.addEventListener('pointerup',end);p.addEventListener('pointercancel',end);
 }
+
+/* ---------- adventure: levels ---------- */
+var WORLDS=[{n:'Flower Meadow',c:'#dff2d8',e:'🌼'},{n:'Rainbow Sky',c:'#e3ecfb',e:'🌈'},{n:'Starry Space',c:'#e4dcf5',e:'🚀'}];
+function F(type,n){return{k:'find',type:type,n:n};}
+function P(t){return{k:'puz',total:t};}
+var LEVELS=[
+ [F('color',3),F('color',3),F('color',3),F('color',3),F('color',3)],
+ [F('color',4),F('color',4),P(3),F('color',4),F('color',4)],
+ [F('shape',3),F('shape',3),P(3),F('shape',3),F('shape',3)],
+ [F('color',4),F('shape',4),P(3),F('shape',4),F('color',4)],
+ [F('shape',4),F('shape',4),P(4),F('shape',4),F('shape',4)],
+ [P(3),F('both',4),P(4),F('both',4),P(4)],
+ [F('both',4),F('both',4),P(4),F('both',4),F('both',4)],
+ [F('shape',6),F('color',6),P(4),F('shape',6),F('both',4)],
+ [P(4),F('both',6),P(4),F('both',6),P(4)],
+ [F('both',6),F('both',6),P(4),F('both',6),F('both',6)],
+ [F('both',6),P(4),F('both',6),P(4),F('both',6)],
+ [F('both',6),P(4),F('both',6),P(4),F('both',6)]
+];
+var EXTRA=[['👑','Crown'],['🌈','Rainbow'],['🏆','Trophy'],['💖','Heart'],['🦄','Unicorn horn']];
+var game=null;
+if(!progress.unlocked){progress.unlocked=1;}
+if(!progress.done){progress.done=[];}
+function buildMap(){
+  var m=$('mapPath');m.innerHTML='';
+  for(var w=0;w<3;w++){
+    var band=document.createElement('div');band.className='world';band.style.background=WORLDS[w].c;
+    band.innerHTML='<div class="world-name">'+WORLDS[w].e+' '+WORLDS[w].n+'</div>';
+    var row=document.createElement('div');row.className='nodes';
+    for(var i=0;i<4;i++){(function(L){
+      var b=document.createElement('button');b.className='node';
+      var done=progress.done.indexOf(L)>=0,open=L<=progress.unlocked;
+      if(done){b.classList.add('done');}
+      if(!open){b.classList.add('locked');b.innerHTML='🔒';}
+      else{b.innerHTML='<span>'+L+'</span>'+(done?'<i>★</i>':'');}
+      if(L===progress.unlocked&&progress.unlocked<=12){b.classList.add('next');var h=document.createElement('img');h.src='heroes-'+HEROES[(L-1)%HEROES.length].id+'.webp';h.className='node-hero';b.appendChild(h);}
+      b.onclick=function(){if(!open){tone(220,0,.2,.06);say('Finish level '+(L-1)+' first!');return;}pop();startLevel(L);};
+      row.appendChild(b);
+    })(w*4+i+1);}
+    band.appendChild(row);m.appendChild(band);
+  }
+  var cnt=progress.done.length;$('mapNote').textContent=cnt>=12?'You finished all 12 levels! You are a Color Magic Champion!':'Level '+progress.unlocked+' is waiting for you!';
+  $('champBtn').hidden=cnt<12;
+}
+function startLevel(L){
+  game={level:L,round:0};musicStop();
+  say('Level '+L+'! Let us go!');nextRound();
+}
+function levelDots(){
+  var s='Level '+game.level+'  ';for(var i=0;i<5;i++){s+=i<game.round?'●':'○';}
+  $('findStars').textContent=s;$('puzStars').textContent=s;
+}
+function nextRound(){
+  var r=LEVELS[game.level-1][game.round];levelDots();
+  if(r.k==='find'){show('find');newFind(r);}else{show('puzzle');newPuzzle(r);}
+}
+function roundWin(kind){
+  if(!game){addStar(kind==='find'?newFind:newPuzzle);return;}
+  game.round++;levelDots();
+  if(game.round<5){setTimeout(nextRound,1200);return;}
+  setTimeout(levelComplete,900);
+}
+function levelComplete(){
+  var L=game.level;
+  if(progress.done.indexOf(L)<0){progress.done.push(L);}
+  if(progress.unlocked<=L){progress.unlocked=L+1;}
+  var prize;
+  var lockedH=HEROES.filter(function(h){return progress.stickers.indexOf(h.id)<0;});
+  if(lockedH.length){prize={img:'heroes-'+lockedH[0].id+'.webp',name:lockedH[0].name};progress.stickers.push(lockedH[0].id);}
+  else{if(!progress.extra){progress.extra=[];}var ex=EXTRA.filter(function(e){return progress.extra.indexOf(e[1])<0;})[0];if(ex){progress.extra.push(ex[1]);prize={emoji:ex[0],name:ex[1]};}}
+  saveProg();
+  var box=$('celebrate');$('celeTitle').textContent='Level '+L+' complete!';
+  if(prize&&prize.img){$('celeImg').hidden=false;$('celeEmoji').hidden=true;$('celeImg').src=prize.img;$('celeText').textContent='You won a '+prize.name+' sticker!';}
+  else if(prize){$('celeImg').hidden=true;$('celeEmoji').hidden=false;$('celeEmoji').textContent=prize.emoji;$('celeText').textContent='You won a golden '+prize.name+' sticker!';}
+  else{$('celeImg').hidden=false;$('celeEmoji').hidden=true;$('celeImg').src='heroes-'+randHero().id+'.webp';$('celeText').textContent='Great playing!';}
+  box.hidden=false;confetti();fanfare();say('Hooray! Level '+L+' complete!');
+  $('celeOk').onclick=function(){box.hidden=true;pop();
+    if(L===12){game=null;showEnding();}else{game=null;show('map');buildMap();musicStart();}};
+}
+function showEnding(){
+  show('ending');musicStop();setTimeout(function(){musicStart(true,false);},1300);confetti();setTimeout(confetti,1500);
+  var g=$('endHeroes');g.innerHTML='';HEROES.forEach(function(h){var im=new Image();im.src='heroes-'+h.id+'.webp';g.appendChild(im);});
+  say('Congratulations! You are a Color Magic Champion!');
+}
+$('goMap').onclick=function(){pop();show('map');buildMap();musicStart();};
+$('champBtn').onclick=function(){pop();showEnding();};
+$('endHome').onclick=function(){pop();show('home');musicStart(true,true);};
+$('endAgain').onclick=function(){pop();progress.done=[];progress.unlocked=1;saveProg();show('map');buildMap();musicStart(true,true);};
+$('endSave').onclick=function(){
+  var o=document.createElement('canvas');o.width=800;o.height=600;var x=o.getContext('2d');
+  var gr=x.createLinearGradient(0,0,800,600);gr.addColorStop(0,'#fdeef4');gr.addColorStop(1,'#e8f4ef');x.fillStyle=gr;x.fillRect(0,0,800,600);
+  x.strokeStyle='#e0a84e';x.lineWidth=10;x.strokeRect(20,20,760,560);x.lineWidth=2;x.strokeRect(36,36,728,528);
+  x.fillStyle='#7a2c56';x.textAlign='center';x.font='italic 28px Georgia';x.fillText('Certificate of Color Magic',400,100);
+  x.font='54px Georgia';x.fillStyle='#2f4a63';x.fillText('Color Magic Champion',400,170);
+  x.font='22px Georgia';x.fillStyle='#6b5566';x.fillText('for finishing all 12 levels of shapes and colors',400,215);
+  var ims=$('endHeroes').querySelectorAll('img'),xx=70;
+  for(var i=0;i<ims.length;i++){var im=ims[i],h=150,w=h*im.naturalWidth/im.naturalHeight;if(w>100){w=100;h=w*im.naturalHeight/im.naturalWidth;}x.drawImage(im,xx+(100-w)/2,260+(150-h),w,h);xx+=95;}
+  x.font='italic 22px Georgia';x.fillStyle='#7a2c56';x.fillText('Signed by Wilhelmina and friends ★',400,500);
+  savePic(o,'color-magic-champion');
+};
+
+/* ---------- music: "Little Music Box" (used with the composer's permission) ---------- */
+var bgm=null,bgmGain=null,musicOn=false,fadeT=null,MUSIC_VOL=.5;
+function bgmInit(){
+  if(bgm){return true;}
+  try{
+    bgm=new Audio('theme.mp3');bgm.preload='auto';bgm.loop=true;
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    var src=ac.createMediaElementSource(bgm);bgmGain=ac.createGain();bgmGain.gain.value=0;src.connect(bgmGain);bgmGain.connect(ac.destination);
+    return true;
+  }catch(e){return !!bgm;}
+}
+function ramp(to,sec,done){
+  if(bgmGain){var t=ac.currentTime;bgmGain.gain.cancelScheduledValues(t);bgmGain.gain.setValueAtTime(bgmGain.gain.value,t);bgmGain.gain.linearRampToValueAtTime(to,t+sec);}
+  else if(bgm){bgm.volume=Math.max(0,Math.min(1,to));}
+  clearTimeout(fadeT);if(done){fadeT=setTimeout(done,sec*1000+50);}
+}
+function musicStart(fromStart,loop){
+  if(!sound){return;}
+  if(!bgmInit()){return;}
+  try{if(ac.state==='suspended'){ac.resume();}}catch(e){}
+  clearTimeout(fadeT);
+  bgm.loop=loop!==false;
+  if(fromStart){try{bgm.currentTime=0;}catch(e){}}
+  if(musicOn&&!fromStart){ramp(MUSIC_VOL,.8);return;}
+  musicOn=true;
+  var p=bgm.play();if(p&&p.catch){p.catch(function(){musicOn=false;});}
+  ramp(MUSIC_VOL,1.5);
+}
+function musicStop(){
+  if(!bgm||!musicOn){return;}
+  musicOn=false;ramp(0,1.2,function(){if(!musicOn){bgm.pause();}});
+}
+document.addEventListener('pointerdown',function first(){var act=document.querySelector('.screen.active');if(act&&(act.id==='home'||act.id==='map'||act.id==='ending')){musicStart();}document.removeEventListener('pointerdown',first);},{once:true});
+document.addEventListener('visibilitychange',function(){if(document.hidden){musicStop();}else{var act=document.querySelector('.screen.active');if(act&&(act.id==='home'||act.id==='map'||act.id==='shapes')){musicStart();}}});
 drawStars();
 
+window.CMF_debug={music:function(){return bgm?[bgm.paused,Math.round(bgm.currentTime*10)/10,bgmGain?Math.round(bgmGain.gain.value*100)/100:-1,musicOn,bgm.loop]:'none';},ending:function(){showEnding();}};
 /* ---------- offline ---------- */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
 })();
