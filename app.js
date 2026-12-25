@@ -14,18 +14,25 @@ var COLORS=[
 ];
 var HEROES=[
  {id:'wilhelmina',name:'Wilhelmina',kind:'the fairy',base:'Pink',c:330,lo:245,hi:366,k:.5,vmin:0,smin:.06,wrap:20,satF:.55,face:[152.2,65.7,23.4,28.8],page:false},
- {id:'sprinkle',name:'Sprinkle',kind:'the unicorn',base:'Pink',c:330,lo:185,hi:372,k:.35,vmin:.3,smin:.13,wrap:60,satF:.6,page:true},
+ {id:'sprinkle',name:'Sprinkle',kind:'the unicorn',base:'Pink',c:330,lo:185,hi:372,k:.35,vmin:.3,smin:.13,wrap:60,satF:.6,page:true,zones:[[122,170,22,17],[44,150,14,14],[66,42,14,18],[186,80,16,22],[72,183,18,10]]},
  {id:'hazel',name:'Hazel',kind:'the owl',base:'Purple',c:340,lo:290,hi:372,k:.6,vmin:.3,smin:.08,wrap:60,satF:.7,page:true},
  {id:'sparky',name:'Sparky',kind:'the baby dragon',base:'Green',c:115,lo:66,hi:175,k:.45,vmin:0,smin:.08,wrap:0,satF:1,page:true},
  {id:'beep',name:'Beep',kind:'the little robot',base:'Green',c:145,lo:66,hi:190,k:.45,vmin:.3,smin:.08,wrap:0,satF:1,page:true},
  {id:'cosmo',name:'Cosmo',kind:'the astronaut',base:'Green',c:125,lo:66,hi:178,k:.45,vmin:.3,smin:.08,wrap:0,satF:1,page:true},
  {id:'milo',name:'Milo',kind:'the little wizard',base:'Green',c:90,lo:63,hi:178,k:.45,vmin:.3,smin:.08,wrap:0,satF:1,page:true}
 ];
+var SCENES=[
+ {id:'scene-fairy',name:'Wilhelmina',kind:'the fairy with her wand'},
+ {id:'scene-picnic',name:'Picnic Day',kind:'Sprinkle and Hazel'},
+ {id:'scene-dragon',name:'Castle Flight',kind:'Sparky over the castle'},
+ {id:'scene-moon',name:'Moon Walk',kind:'Cosmo on the moon'},
+ {id:'scene-garden',name:'Bubble Garden',kind:'Beep and Milo'}
+];
 var CRAYONS=['#e88aa9','#f4b6c9','#a07cc5','#c9b3e6','#7aa6cf','#2f4a63','#6fc1b8','#8fbf8a','#4f7f55','#f3d36b','#f2a66b','#d9675c','#9b2c2c','#a9825a','#ffffff','#333333'];
 
 var $=function(id){return document.getElementById(id);};
-var mode='magic',hero=null,cur=0,sound=true;
-try{sound=localStorage.getItem('cmf_sound')!=='off';}catch(e){}
+var mode='magic',hero=null,cur=0,sound=true,music=true;
+try{sound=localStorage.getItem('cmf_sound')!=='off';music=localStorage.getItem('cmf_music')!=='off';}catch(e){}
 
 /* ---------- sound ---------- */
 var ac=null;
@@ -78,8 +85,9 @@ function mood(id,kind){
 }
 function chime(){tone(784,0,.5);tone(988,.08,.5);tone(1319,.16,.7,.09);}
 function pop(){tone(520,0,.18,.1);}
-function setSoundLabel(){$('soundBtn').textContent=sound?'🔊 Sound on':'🔈 Sound off';}
-$('soundBtn').onclick=function(){sound=!sound;try{localStorage.setItem('cmf_sound',sound?'on':'off');}catch(e){}setSoundLabel();pop();if(!sound){musicStop();}else{musicStart();}};
+function setSoundLabel(){$('soundBtn').textContent=sound?'🔊 Sounds on':'🔈 Sounds off';$('musicBtn').textContent=music?'🎵 Music on':'🎵 Music off';$('musicBtn').classList.toggle('off',!music);$('soundBtn').classList.toggle('off',!sound);}
+$('soundBtn').onclick=function(){sound=!sound;try{localStorage.setItem('cmf_sound',sound?'on':'off');}catch(e){}setSoundLabel();pop();};
+$('musicBtn').onclick=function(){music=!music;try{localStorage.setItem('cmf_music',music?'on':'off');}catch(e){}setSoundLabel();pop();if(!music){musicStop();}else{musicStart();}};
 setSoundLabel();
 
 /* ---------- navigation ---------- */
@@ -113,6 +121,9 @@ function buildPick(){
     g.appendChild(b);
   });
   if(mode==='book'){
+    SCENES.forEach(function(sc){var b=document.createElement('button');b.className='pick-card';
+      b.innerHTML='<img src="pages-'+sc.id+'.png" alt="" class="page-thumb"><b>'+sc.name+'</b><small>'+sc.kind+'</small>';
+      b.onclick=function(){pop();openBook(sc);};g.appendChild(b);});
     var fb=document.createElement('button');fb.className='pick-card free';
     fb.innerHTML='<div class="free-ic">🎨</div><b>Draw Your Own</b><small>a blank page and hero stickers</small>';
     fb.onclick=function(){pop();openBook(null);};g.insertBefore(fb,g.firstChild);
@@ -142,6 +153,7 @@ function analyse(){
     hh*=60;var s=mx>0?dd/(mx+1e-6):0;if(hh<h.wrap){hh+=360;}
     var m=cl((hh-h.lo)/8)*cl((h.hi-hh)/8)*cl((s-h.smin)/.06)*cl((mx-h.vmin)/.1);
     if(d[i*4+3]<10){m=0;}
+    if(h.zones&&m>0){var zx=i%W,zy=(i/W)|0;for(var z=0;z<h.zones.length;z++){var Z=h.zones[z],ex=(zx-Z[0])/Z[2],ey=(zy-Z[1])/Z[3];if(ex*ex+ey*ey<1){m=0;break;}}}
     if(h.face){var x=i%W,y=(i/W)|0,fx=(x-h.face[0])/h.face[2],fy=(y-h.face[1])/h.face[3];if(fx*fx+fy*fy<1&&hh>335){m*=.15;}}
     HU[i]=hh;S[i]=s;V[i]=mx;M[i]=m;
   }
@@ -561,7 +573,7 @@ function ramp(to,sec,done){
   clearTimeout(fadeT);if(done){fadeT=setTimeout(done,sec*1000+50);}
 }
 function musicStart(fromStart,loop){
-  if(!sound){return;}
+  if(!music){return;}
   if(!bgmInit()){return;}
   try{if(ac.state==='suspended'){ac.resume();}}catch(e){}
   clearTimeout(fadeT);
@@ -580,6 +592,8 @@ document.addEventListener('pointerdown',function first(){var act=document.queryS
 document.addEventListener('visibilitychange',function(){if(document.hidden){musicStop();}else{var act=document.querySelector('.screen.active');if(act&&(act.id==='home'||act.id==='map'||act.id==='shapes')){musicStart();}}});
 drawStars();
 
+$('resetBtn').onclick=function(){if(confirmReset){progress={stars:0,stickers:[],level:0,unlocked:1,done:[],extra:[]};saveProg();drawStars();$('resetBtn').textContent='Progress cleared ✓';confirmReset=false;return;}confirmReset=true;$('resetBtn').textContent='Tap again to clear all stars and stickers';setTimeout(function(){confirmReset=false;$('resetBtn').textContent='Reset game progress';},4000);};
+var confirmReset=false;
 window.CMF_debug={music:function(){return bgm?[bgm.paused,Math.round(bgm.currentTime*10)/10,bgmGain?Math.round(bgmGain.gain.value*100)/100:-1,musicOn,bgm.loop]:'none';},ending:function(){showEnding();}};
 /* ---------- offline ---------- */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}

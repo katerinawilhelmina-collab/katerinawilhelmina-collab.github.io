@@ -140,3 +140,7 @@ button{font-family:inherit;cursor:pointer;border:none}
 .puz{gap:40px;margin-top:10px}
 .hole{padding:10%}
 .credits{font-style:italic;color:#6b5566;font-size:14px;margin-top:14px;text-align:center}
+.small-btn.off{opacity:.55}
+.small-btn.reset{margin-top:18px;color:#9b2c2c}
+.home-foot{flex-wrap:wrap;justify-content:center}
+.page-thumb{border-radius:12px;border:1px solid #eee;background:#fff}
