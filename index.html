@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Color Magic Friends</title>
+<meta name="description" content="A cozy coloring and color magic game for kids with Wilhelmina, Sprinkle, Hazel, Sparky, Beep, Cosmo and Milo.">
+<meta name="theme-color" content="#f7e4ec">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons-icon-192.png">
+<link rel="apple-touch-icon" href="icons-icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- HOME -->
+  <section id="home" class="screen active">
+    <div class="home-top">
+      <div class="sparkle-row">✦ ✧ ✦</div>
+      <h1 class="logo">Color Magic<br><span>Friends</span></h1>
+      <p class="tag">Pick a friend and make some color magic!</p>
+    </div>
+    <div class="home-heroes" id="homeHeroes"></div>
+    <div class="home-btns">
+      <button class="big-btn pink" data-go="pick" data-mode="magic"><span class="ic">🪄</span>Color Magic</button>
+      <button class="big-btn mint" data-go="pick" data-mode="book"><span class="ic">🖍️</span>Coloring Book</button>
+      <button class="big-btn sun" data-go="shapes"><span class="ic">🔷</span>Shapes and Colors</button>
+    </div>
+    <div class="home-foot">
+      <button class="small-btn" id="soundBtn">🔊 Sound on</button>
+      <button class="small-btn" data-gate="grownups">👪 Grown-ups</button>
+    </div>
+  </section>
+
+  <!-- PICK HERO -->
+  <section id="pick" class="screen">
+    <header class="bar"><button class="back" data-go="home">‹</button><h2 id="pickTitle">Pick a friend</h2><span></span></header>
+    <div class="pick-grid" id="pickGrid"></div>
+  </section>
+
+  <!-- COLOR MAGIC -->
+  <section id="magic" class="screen">
+    <header class="bar"><button class="back" data-go="pick">‹</button><h2 id="magicTitle">Color Magic</h2><button class="icon-btn" id="magicSave" aria-label="Save picture">💾</button></header>
+    <div class="stage" id="stage"><canvas id="heroCv"></canvas></div>
+    <div class="dots" id="dots"></div>
+    <div class="card" id="mcard">
+      <h3 id="cName">Pink</h3>
+      <div class="words" id="cWords"></div>
+      <p class="phrase" id="cPhrase"></p>
+    </div>
+    <button class="big-btn pink wide" id="surprise">✨ Surprise Me</button>
+  </section>
+
+  <!-- COLORING BOOK -->
+  <section id="book" class="screen">
+    <header class="bar"><button class="back" data-go="pick">‹</button><h2 id="bookTitle">Coloring Book</h2><button class="icon-btn" id="bookSave" aria-label="Save picture">💾</button></header>
+    <div class="paper" id="paper">
+      <canvas id="colorCv" width="600" height="700"></canvas>
+      <canvas id="lineCv" width="600" height="700"></canvas>
+    </div>
+    <div class="tools">
+      <button class="tool on" data-tool="fill">🪣<small>Fill</small></button>
+      <button class="tool" data-tool="brush">🖌️<small>Brush</small></button>
+      <button class="tool" data-tool="eraser">🧽<small>Eraser</small></button>
+      <button class="tool" id="undoBtn">↩️<small>Undo</small></button>
+      <button class="tool" id="clearBtn">🗑️<small>Clear</small></button>
+    </div>
+    <div class="palette" id="palette"></div>
+    <div class="stamps" id="stampRow" hidden></div>
+  </section>
+
+  <!-- SHAPES MENU -->
+  <section id="shapes" class="screen">
+    <header class="bar"><button class="back" data-go="home">‹</button><h2>Shapes and Colors</h2><span></span></header>
+    <img class="buddy-big" id="menuBuddy" alt="">
+    <div class="home-btns">
+      <button class="big-btn pink" id="goFind"><span class="ic">🔍</span>Find It!</button>
+      <button class="big-btn mint" id="goPuzzle"><span class="ic">🧩</span>Shape Puzzle</button>
+      <button class="big-btn sun" id="goStickers"><span class="ic">⭐</span>My Stickers</button>
+    </div>
+  </section>
+
+  <!-- FIND IT -->
+  <section id="find" class="screen">
+    <header class="bar"><button class="back" data-go="shapes">‹</button><div class="stars" id="findStars"></div><button class="icon-btn" id="sayAgain" aria-label="Say it again">🔊</button></header>
+    <div class="ask">
+      <img class="buddy" id="findBuddy" alt="">
+      <div class="bubble" id="findAsk">Find the red circle!</div>
+    </div>
+    <div class="board" id="findBoard"></div>
+  </section>
+
+  <!-- PUZZLE -->
+  <section id="puzzle" class="screen">
+    <header class="bar"><button class="back" data-go="shapes">‹</button><div class="stars" id="puzStars"></div><span></span></header>
+    <div class="ask">
+      <img class="buddy" id="puzBuddy" alt="">
+      <div class="bubble">Drag each shape into its home!</div>
+    </div>
+    <div class="puz" id="puz">
+      <div class="holes" id="holes"></div>
+      <div class="pieces" id="pieces"></div>
+    </div>
+  </section>
+
+  <!-- STICKERS -->
+  <section id="stickers" class="screen">
+    <header class="bar"><button class="back" data-go="shapes">‹</button><h2>My Stickers</h2><span></span></header>
+    <p class="tag" id="stickerNote">Collect 5 stars to win a sticker!</p>
+    <div class="sticker-grid" id="stickerGrid"></div>
+  </section>
+
+  <!-- CELEBRATION -->
+  <div class="celebrate" id="celebrate" hidden>
+    <div class="cele-box">
+      <img id="celeImg" alt="">
+      <h3 id="celeTitle">You did it!</h3>
+      <p id="celeText">You earned a new sticker!</p>
+      <button class="big-btn pink" id="celeOk">Yay!</button>
+    </div>
+  </div>
+
+  <!-- GROWN-UPS -->
+  <section id="grownups" class="screen">
+    <header class="bar"><button class="back" data-go="home">‹</button><h2>For Grown-ups</h2><span></span></header>
+    <div class="gu">
+      <p>Color Magic Friends is a calm, ad-free game for kids ages 3 to 9. It has no chat, no ads and collects no personal data. Pictures are only saved to this device when you tap the save button.</p>
+      <p>The characters were created by Katerina at Wilhelmina Digital Studio. Find printable coloring pages, activity books and more free games for kids on our website.</p>
+      <a class="big-btn pink wide" href="https://www.wilhelminadigitalstudio.com/p/free-games-for-kids.html" target="_blank" rel="noopener">More free games</a>
+      <a class="big-btn mint wide" href="https://www.wilhelminadigitalstudio.com/p/shop.html" target="_blank" rel="noopener">Printables shop</a>
+      <a class="link" href="https://www.wilhelminadigitalstudio.com/p/privacy-policy.html" target="_blank" rel="noopener">Privacy policy</a>
+    </div>
+  </section>
+
+  <!-- PARENT GATE -->
+  <div class="gate" id="gate" hidden>
+    <div class="gate-box">
+      <h3>Ask a grown-up</h3>
+      <p id="gateQ">What is 7 + 5?</p>
+      <div class="gate-ans" id="gateAns"></div>
+      <button class="small-btn" id="gateClose">Close</button>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
