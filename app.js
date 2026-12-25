@@ -335,8 +335,16 @@ function svgShape(sh,col,ghost){
   return '<svg viewBox="0 0 100 100"><g fill="'+col+'" stroke="rgba(0,0,0,.12)" stroke-width="2">'+inner+'</g><g fill="#fff" opacity=".25"><ellipse cx="36" cy="30" rx="12" ry="7"/></g></svg>';
 }
 var voice=null;
+var VIDX=null,VBUF=null,vctx=null,vsrc=null,VRAW=null;
+fetch('voice-sprite.json').then(function(r){return r.json();}).then(function(j){VIDX=j;}).catch(function(){VIDX={};});
+fetch('voice-sprite.mp3').then(function(r){return r.arrayBuffer();}).then(function(b){VRAW=b;vdecode();}).catch(function(){});
+function vdecode(){if(!VRAW||VBUF){return;}try{vctx=vctx||new (window.AudioContext||window.webkitAudioContext)();var raw=VRAW;VRAW=null;vctx.decodeAudioData(raw,function(buf){VBUF=buf;},function(){});}catch(e){}}
+function vkey(t){return t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
 function say(t){
-  if(!sound||!('speechSynthesis' in window)){return;}
+  if(!sound){return;}
+  var k=vkey(t),seg=VIDX&&VIDX[k];
+  if(seg&&VBUF&&vctx){try{if(window.speechSynthesis){speechSynthesis.cancel();}if(vctx.state==='suspended'){vctx.resume();}if(vsrc){try{vsrc.stop();}catch(e){}}vsrc=vctx.createBufferSource();vsrc.buffer=VBUF;vsrc.connect(vctx.destination);vsrc.start(0,seg[0],seg[1]);return;}catch(e){}}
+  if(!('speechSynthesis' in window)){return;}
   try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;u.pitch=1.15;
     if(!voice){var vs=speechSynthesis.getVoices().filter(function(v){return /^en/.test(v.lang);});voice=vs.find(function(v){return /female|samantha|google us/i.test(v.name);})||vs[0]||null;}
     if(voice){u.voice=voice;}speechSynthesis.speak(u);}catch(e){}
@@ -594,7 +602,7 @@ drawStars();
 
 $('resetBtn').onclick=function(){if(confirmReset){progress={stars:0,stickers:[],level:0,unlocked:1,done:[],extra:[]};saveProg();drawStars();$('resetBtn').textContent='Progress cleared ✓';confirmReset=false;return;}confirmReset=true;$('resetBtn').textContent='Tap again to clear all stars and stickers';setTimeout(function(){confirmReset=false;$('resetBtn').textContent='Reset game progress';},4000);};
 var confirmReset=false;
-window.CMF_debug={music:function(){return bgm?[bgm.paused,Math.round(bgm.currentTime*10)/10,bgmGain?Math.round(bgmGain.gain.value*100)/100:-1,musicOn,bgm.loop]:'none';},ending:function(){showEnding();}};
+window.CMF_debug={voice:function(){return [VIDX?Object.keys(VIDX).length:-1,VBUF?VBUF.duration:-1,vsrc?1:0];},music:function(){return bgm?[bgm.paused,Math.round(bgm.currentTime*10)/10,bgmGain?Math.round(bgmGain.gain.value*100)/100:-1,musicOn,bgm.loop]:'none';},ending:function(){showEnding();}};
 /* ---------- offline ---------- */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
 })();
