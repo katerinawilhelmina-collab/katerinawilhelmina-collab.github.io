@@ -1,0 +1,76 @@
+<style>
+.gr-wrap{font-family:Georgia,serif;color:#23395b;font-size:18px;line-height:1.75}
+.gr-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#1f4e8c}
+.gr-wrap h3{color:#c0577f;font-size:21px;margin:22px 0 4px}
+.gr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:16px 0}
+.gr-card{background:#eef4fb;border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.gr-card span{font-size:34px;line-height:1.1}
+.gr-card b{display:block;color:#0D5EAF;font:700 14px Arial,sans-serif;letter-spacing:.5px}
+.gr-card p{margin:2px 0 0;font-size:16.5px;line-height:1.5}
+.gr-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.gr-word{background:#fff;border:2px solid #dbe7f5;border-radius:16px;padding:12px;text-align:center}
+.gr-word small{display:block;font:700 12px Arial,sans-serif;color:#c0577f;letter-spacing:1px;text-transform:uppercase}
+.gr-word big{display:block;font-size:26px;color:#1f4e8c;margin:4px 0}
+.gr-word em{font-size:15px;color:#5b6b85}
+.gr-alpha{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:8px;margin:14px 0}
+.gr-alpha div{background:#eef4fb;border-radius:12px;padding:8px 4px;text-align:center;font-size:24px;color:#1f4e8c}
+.gr-alpha small{display:block;font:600 12px Arial,sans-serif;color:#c0577f}
+.gr-q{background:#fdf3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.gr-q summary{cursor:pointer;color:#0D5EAF;font:600 14px Arial,sans-serif}
+.gr-box{background:#eef4fb;border-left:5px solid #0D5EAF;border-radius:12px;padding:16px 20px;margin:20px 0}
+.gr-cta{text-align:center;background:linear-gradient(135deg,#eaf3fc,#f7fbff 50%,#fdf3ea);border-radius:24px;padding:26px 18px;margin:34px 0}
+.gr-btn{display:inline-block;background:#0D5EAF;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 14px rgba(13,94,175,.3);margin:6px}
+.gr-btn.pink{background:#c0577f;box-shadow:0 6px 14px rgba(192,87,127,.3)}
+</style>
+<div class="gr-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-travel-brazil-hero.jpg" alt="Let's travel to Brazil fun facts for kids printable" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Pack your imagination, little travelers, because today we're flying to Brazil! Brazil is a giant, sunny country full of rainforest animals, roaring waterfalls, golden beaches, soccer fans and the most colorful Carnival in the world.</p>
+<p>Below you'll find <b>12 fun facts about Brazil for kids</b>, Portuguese words to learn with easy pronunciation, how to count to 10, famous places, yummy foods, fun traditions and a little quiz at the end.</p>
+<!--more-->
+<div class="gr-box"><b>Want to make it a real "trip"?</b> My printable <b>Let's Travel to Brazil</b> pack has a kids passport, fact pages, a flag to color, a Brazil quiz, a travel journal and a passport stamp to cut out. <a href="https://payhip.com/b/MVdBi" target="_blank" rel="noopener">See the printable pack</a>.</div>
+<h2>Brazil at a Glance</h2>
+<ul><li><b>Capital:</b> Brasília</li><li><b>Continent:</b> South America</li><li><b>Language:</b> Portuguese</li><li><b>Money:</b> Brazilian real (R$)</li><li><b>People:</b> About 210 million</li><li><b>Famous for:</b> The Amazon, soccer and Carnival</li></ul>
+<p>The Brazilian flag is green with a big yellow diamond and a blue circle in the middle. The stars in the circle show the night sky over Rio de Janeiro, and the white band says "Ordem e Progresso", which means order and progress.</p>
+<h2>12 Fun Facts About Brazil for Kids</h2>
+<div class="gr-grid"><div class="gr-card"><span>🏙️</span><div><b>Fact 1</b><p>The capital of Brazil is Brasília, a city built in just a few years in the 1950s.</p></div></div><div class="gr-card"><span>🌳</span><div><b>Fact 2</b><p>The Amazon Rainforest is the biggest rainforest in the world, and most of it is in Brazil.</p></div></div><div class="gr-card"><span>🌊</span><div><b>Fact 3</b><p>The Amazon River carries more water than any other river on Earth.</p></div></div><div class="gr-card"><span>🗺️</span><div><b>Fact 4</b><p>Brazil is the biggest country in South America. It touches almost every other country there!</p></div></div><div class="gr-card"><span>🗣️</span><div><b>Fact 5</b><p>People in Brazil speak Portuguese, not Spanish like most of their neighbors.</p></div></div><div class="gr-card"><span>⚽</span><div><b>Fact 6</b><p>Brazil has won the soccer World Cup five times, more than any other country.</p></div></div><div class="gr-card"><span>🎭</span><div><b>Fact 7</b><p>Rio de Janeiro has one of the biggest carnival parties in the world, with dancing and parades.</p></div></div><div class="gr-card"><span>🦜</span><div><b>Fact 8</b><p>Brazil has more kinds of animals and plants than almost any other country, like toucans, jaguars and sloths.</p></div></div><div class="gr-card"><span>☕</span><div><b>Fact 9</b><p>Brazil grows more coffee than any other country in the world.</p></div></div><div class="gr-card"><span>💧</span><div><b>Fact 10</b><p>The Iguaçu Falls are made of about 275 waterfalls in a row!</p></div></div><div class="gr-card"><span>🗿</span><div><b>Fact 11</b><p>A giant statue called Christ the Redeemer stands on a mountain above Rio de Janeiro.</p></div></div><div class="gr-card"><span>🇧🇷</span><div><b>Fact 12</b><p>The Brazilian flag is green with a yellow diamond and a blue circle full of stars.</p></div></div></div>
+<h2>Say It in Portuguese!</h2>
+<p>People in Brazil speak Portuguese, which sounds soft and musical. These words are easy to try! Read the "say" part out loud. The capital letters show which part to say a little louder.</p>
+<div class="gr-words"><div class="gr-word"><small>Hello</small><big>Olá</big><em>say: oh-LAH</em></div><div class="gr-word"><small>Hi!</small><big>Oi!</big><em>say: oy</em></div><div class="gr-word"><small>Thank you</small><big>Obrigado / Obrigada</big><em>say: oh-bree-GAH-doo / oh-bree-GAH-dah</em></div><div class="gr-word"><small>Please</small><big>Por favor</big><em>say: poor fah-VOR</em></div><div class="gr-word"><small>Yes</small><big>Sim</big><em>say: seeng</em></div><div class="gr-word"><small>No</small><big>Não</big><em>say: nowng</em></div><div class="gr-word"><small>Friend</small><big>Amigo / Amiga</big><em>say: ah-MEE-goo / ah-MEE-gah</em></div><div class="gr-word"><small>Good morning</small><big>Bom dia</big><em>say: bohng JEE-ah</em></div><div class="gr-word"><small>Goodbye</small><big>Tchau</big><em>say: chow</em></div><div class="gr-word"><small>Delicious!</small><big>Delicioso!</big><em>say: deh-lee-see-OH-zoo</em></div></div>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-brazil-words-page.jpg" alt="Printable Portuguese words for kids page" style="width:100%;max-width:760px;height:auto;border-radius:16px" loading="lazy"></p>
+<h2>Count to 10 in Portuguese</h2>
+<p>Here are the numbers from 1 to 10 in Portuguese, with how to say them. Can you count your fingers in Portuguese?</p>
+<div class="gr-alpha"><div>1<small>um · oong</small></div><div>2<small>dois · doysh</small></div><div>3<small>três · trehs</small></div><div>4<small>quatro · KWAH-troo</small></div><div>5<small>cinco · SEEN-koo</small></div><div>6<small>seis · says</small></div><div>7<small>sete · SEH-chee</small></div><div>8<small>oito · OY-too</small></div><div>9<small>nove · NOH-vee</small></div><div>10<small>dez · dehz</small></div></div>
+<h2>Famous Places in Brazil</h2>
+<div class="gr-grid"><div class="gr-card"><span>🌳</span><div><b>The Amazon Rainforest</b><p>A huge green jungle full of monkeys, parrots, frogs and giant trees.</p></div></div><div class="gr-card"><span>🗿</span><div><b>Christ the Redeemer</b><p>A giant statue with open arms on top of a mountain in Rio de Janeiro.</p></div></div><div class="gr-card"><span>⛰️</span><div><b>Sugarloaf Mountain</b><p>A round mountain by the sea. You ride a cable car up to the top!</p></div></div><div class="gr-card"><span>💧</span><div><b>Iguaçu Falls</b><p>Hundreds of roaring waterfalls with rainbows in the mist.</p></div></div><div class="gr-card"><span>🏖️</span><div><b>Copacabana Beach</b><p>A famous, busy beach in Rio with wavy black-and-white sidewalks.</p></div></div><div class="gr-card"><span>🐊</span><div><b>The Pantanal</b><p>A giant wetland where you can see capybaras, caimans and colorful birds.</p></div></div></div>
+<h2>Yummy Brazilian Food to Try</h2>
+<p>Brazilian food is full of flavor, with rice and beans, cheesy breads, juicy tropical fruits and sweet treats. Before eating, people say "Bom apetite!" Here are some favorites kids love:</p>
+<div class="gr-grid"><div class="gr-card"><span>🧀</span><div><b>Pão de Queijo</b><p>Little cheesy bread balls, crispy outside and soft and chewy inside.</p></div></div><div class="gr-card"><span>🍫</span><div><b>Brigadeiros</b><p>Sweet chocolate balls rolled in sprinkles, a must at birthday parties.</p></div></div><div class="gr-card"><span>🍚</span><div><b>Rice and Beans</b><p>Arroz e feijão, eaten almost every day by families all over Brazil.</p></div></div><div class="gr-card"><span>🥣</span><div><b>Açaí Bowl</b><p>A cold, purple berry treat topped with banana and granola.</p></div></div><div class="gr-card"><span>🍖</span><div><b>Feijoada</b><p>A big stew of black beans and meat, often shared on weekends.</p></div></div><div class="gr-card"><span>🥭</span><div><b>Tropical Fruits</b><p>Mangoes, papayas, pineapples and passion fruit grow all over Brazil.</p></div></div></div>
+<h2>Special Brazilian Traditions</h2>
+<p>Brazil has many colorful traditions. Here are four that kids love to learn about:</p>
+<div class="gr-grid"><div class="gr-card"><span>🎭</span><div><b>Carnival</b><p>Before Lent, cities fill with music, colorful costumes and samba parades.</p></div></div><div class="gr-card"><span>💃</span><div><b>Samba</b><p>A happy, fast dance and music style that started in Brazil.</p></div></div><div class="gr-card"><span>🥋</span><div><b>Capoeira</b><p>A mix of dance, music and martial arts that looks like playing and flipping.</p></div></div><div class="gr-card"><span>🌽</span><div><b>Festa Junina</b><p>June parties with bonfires, corn treats, games and square dancing.</p></div></div></div>
+<h2>Quick Brazil Quiz</h2>
+<p>How much do you remember? Think of your answer, then tap to check.</p>
+<div class="gr-q"><p style="margin:0">What is the capital of Brazil?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Brasília</b></p></details></div><div class="gr-q"><p style="margin:0">How do you say "hello" in Portuguese?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Olá</b></p></details></div><div class="gr-q"><p style="margin:0">What is the biggest rainforest in the world?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>The Amazon</b></p></details></div><div class="gr-q"><p style="margin:0">What language do people speak in Brazil?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Portuguese</b></p></details></div><div class="gr-q"><p style="margin:0">What colors are on the Brazilian flag?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Green, yellow, blue and white</b></p></details></div><div class="gr-q"><p style="margin:0">What big party has samba parades?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Carnival</b></p></details></div><div class="gr-q"><p style="margin:0">What sport has Brazil won the World Cup in five times?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Soccer</b></p></details></div><div class="gr-q"><p style="margin:0">What are brigadeiros?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Sweet chocolate balls</b></p></details></div>
+<h2>Fun Ways to Learn About Brazil at Home</h2>
+<ul>
+<li><b>Find it on a map:</b> look for the biggest country in South America and trace the Amazon River with your finger.</li>
+<li><b>Cook together:</b> roll simple brigadeiros or make a fruity açaí-style smoothie bowl.</li>
+<li><b>Portuguese hello:</b> say "Olá" or "Bom dia" to everyone at breakfast for a week.</li>
+<li><b>Carnival masks:</b> decorate paper masks with feathers and glitter and hold a family parade.</li>
+<li><b>Rainforest walk:</b> make animal sounds like a toucan, a monkey and a jaguar and guess who is who!</li>
+</ul>
+<h2>FAQ</h2>
+<h3>What age is this for?</h3>
+<p>The facts and activities are written for kids ages 5 to 10. Younger kids enjoy them read aloud.</p>
+<h3>Is this good for homeschool or a classroom?</h3>
+<p>Yes. It works well for a geography unit, a countries around the world theme or an international day at school.</p>
+<h3>What is in the printable pack?</h3>
+<p>The pack is a 15-page US Letter PDF with a kids passport, Brazil at a glance, 12 fun facts, Portuguese words, counting to 10, famous places, food, traditions, a flag to color, a quiz, a travel journal and a passport stamp. It is a digital download, so no physical item is shipped.</p>
+<div class="gr-cta">
+<h2 style="margin-top:0">Get the Printable "Let's Travel to Brazil" Pack</h2>
+<p>15 pages with a passport, fact pages, Portuguese words, a quiz and a passport stamp.</p>
+<a class="gr-btn" href="https://payhip.com/b/MVdBi" target="_blank" rel="noopener">Get the Printable Pack</a>
+<a class="gr-btn pink" href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_639.html">Travel to Ireland Too</a>
+</div>
+<p>Tchau, little travelers! Where should we travel next?</p>
+</div>
