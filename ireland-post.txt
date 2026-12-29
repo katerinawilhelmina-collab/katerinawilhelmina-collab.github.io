@@ -1,0 +1,77 @@
+<style>
+.gr-wrap{font-family:Georgia,serif;color:#23395b;font-size:18px;line-height:1.75}
+.gr-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#1f4e8c}
+.gr-wrap h3{color:#c0577f;font-size:21px;margin:22px 0 4px}
+.gr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:16px 0}
+.gr-card{background:#eef4fb;border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.gr-card span{font-size:34px;line-height:1.1}
+.gr-card b{display:block;color:#0D5EAF;font:700 14px Arial,sans-serif;letter-spacing:.5px}
+.gr-card p{margin:2px 0 0;font-size:16.5px;line-height:1.5}
+.gr-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.gr-word{background:#fff;border:2px solid #dbe7f5;border-radius:16px;padding:12px;text-align:center}
+.gr-word small{display:block;font:700 12px Arial,sans-serif;color:#c0577f;letter-spacing:1px;text-transform:uppercase}
+.gr-word big{display:block;font-size:26px;color:#1f4e8c;margin:4px 0}
+.gr-word em{font-size:15px;color:#5b6b85}
+.gr-alpha{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:8px;margin:14px 0}
+.gr-alpha div{background:#eef4fb;border-radius:12px;padding:8px 4px;text-align:center;font-size:24px;color:#1f4e8c}
+.gr-alpha small{display:block;font:600 12px Arial,sans-serif;color:#c0577f}
+.gr-q{background:#fdf3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.gr-q summary{cursor:pointer;color:#0D5EAF;font:600 14px Arial,sans-serif}
+.gr-box{background:#eef4fb;border-left:5px solid #0D5EAF;border-radius:12px;padding:16px 20px;margin:20px 0}
+.gr-cta{text-align:center;background:linear-gradient(135deg,#eaf3fc,#f7fbff 50%,#fdf3ea);border-radius:24px;padding:26px 18px;margin:34px 0}
+.gr-btn{display:inline-block;background:#0D5EAF;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 14px rgba(13,94,175,.3);margin:6px}
+.gr-btn.pink{background:#c0577f;box-shadow:0 6px 14px rgba(192,87,127,.3)}
+</style>
+<div class="gr-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-travel-ireland-hero.jpg" alt="Let's travel to Ireland fun facts for kids printable" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Pack your imagination, little travelers, because today we're flying to Ireland! Ireland is a green island full of old castles, wild cliffs, friendly sheep, lively music and magical leprechaun legends.</p>
+<p>Below you'll find <b>12 fun facts about Ireland for kids</b>, Irish words to learn with easy pronunciation, how to count to 10, famous places, yummy foods, fun traditions and a little quiz at the end.</p>
+<!--more-->
+<div class="gr-box"><b>Want to make it a real "trip"?</b> My printable <b>Let's Travel to Ireland</b> pack has a kids passport, fact pages, a flag to color, a Ireland quiz, a travel journal and a passport stamp to cut out. <a href="https://payhip.com/b/coWKO" target="_blank" rel="noopener">See the printable pack</a>.</div>
+<h2>Ireland at a Glance</h2>
+<ul><li><b>Capital:</b> Dublin</li><li><b>Continent:</b> Europe</li><li><b>Language:</b> English and Irish</li><li><b>Money:</b> Euro (€)</li><li><b>People:</b> About 5 million</li><li><b>Famous for:</b> Green hills, castles and St. Patrick's Day</li></ul>
+<p>The Irish flag has three straight stripes of green, white and orange. People say the white in the middle stands for peace between the green and the orange.</p>
+<h2>12 Fun Facts About Ireland for Kids</h2>
+<div class="gr-grid"><div class="gr-card"><span>🏙️</span><div><b>Fact 1</b><p>The capital of Ireland is Dublin. It sits by the sea on the east coast.</p></div></div><div class="gr-card"><span>🍀</span><div><b>Fact 2</b><p>Ireland is called the Emerald Isle because its hills and fields are so green.</p></div></div><div class="gr-card"><span>☘️</span><div><b>Fact 3</b><p>The shamrock, a little three-leaf clover, is a famous symbol of Ireland.</p></div></div><div class="gr-card"><span>🎻</span><div><b>Fact 4</b><p>The harp is Ireland's national symbol. You can see it on Irish coins!</p></div></div><div class="gr-card"><span>🐍</span><div><b>Fact 5</b><p>There are no wild snakes in Ireland at all.</p></div></div><div class="gr-card"><span>🎃</span><div><b>Fact 6</b><p>Halloween began in Ireland long ago, at an old festival called Samhain.</p></div></div><div class="gr-card"><span>🌧️</span><div><b>Fact 7</b><p>It rains a lot in Ireland, which is why everything stays so green.</p></div></div><div class="gr-card"><span>🗣️</span><div><b>Fact 8</b><p>Ireland has two official languages: English and Irish, also called Gaelic.</p></div></div><div class="gr-card"><span>🌊</span><div><b>Fact 9</b><p>The Cliffs of Moher are giant cliffs that rise high above the Atlantic Ocean.</p></div></div><div class="gr-card"><span>🐑</span><div><b>Fact 10</b><p>There are lots of sheep in Ireland. You often see them on country roads!</p></div></div><div class="gr-card"><span>🏰</span><div><b>Fact 11</b><p>Ireland has thousands of old castles. Some are almost 1,000 years old.</p></div></div><div class="gr-card"><span>🇮🇪</span><div><b>Fact 12</b><p>The Irish flag has three stripes: green, white and orange.</p></div></div></div>
+<h2>Say It in Irish!</h2>
+<p>Most people in Ireland speak English, but Ireland also has its own old language called Irish (or Gaelic). Many road signs show both! Try these Irish words. Read the "say" part out loud. The capital letters show which part to say a little louder.</p>
+<div class="gr-words"><div class="gr-word"><small>Hello</small><big>Dia duit</big><em>say: DEE-a gwitch</em></div><div class="gr-word"><small>Thank you</small><big>Go raibh maith agat</big><em>say: guh rev mah a-gut</em></div><div class="gr-word"><small>Goodbye</small><big>Slán</big><em>say: slawn</em></div><div class="gr-word"><small>Please</small><big>Le do thoil</big><em>say: leh duh hull</em></div><div class="gr-word"><small>Yes</small><big>Sea</big><em>say: shah</em></div><div class="gr-word"><small>No</small><big>Ní hea</big><em>say: nee hah</em></div><div class="gr-word"><small>Friend</small><big>Cara</big><em>say: KAH-ra</em></div><div class="gr-word"><small>Good morning</small><big>Maidin mhaith</big><em>say: MAH-jin wah</em></div><div class="gr-word"><small>Cheers!</small><big>Sláinte!</big><em>say: SLAWN-cha</em></div><div class="gr-word"><small>Welcome</small><big>Fáilte</big><em>say: FAWL-cha</em></div></div>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-ireland-words-page.jpg" alt="Printable Irish words for kids page" style="width:100%;max-width:760px;height:auto;border-radius:16px" loading="lazy"></p>
+<h2>Count to 10 in Irish</h2>
+<p>Here are the numbers from 1 to 10 in Irish, with how to say them. Can you count your fingers in Irish?</p>
+<div class="gr-alpha"><div>1<small>a haon · a HAYN</small></div><div>2<small>a dó · a DOE</small></div><div>3<small>a trí · a TREE</small></div><div>4<small>a ceathair · a KA-her</small></div><div>5<small>a cúig · a KOO-ig</small></div><div>6<small>a sé · a SHAY</small></div><div>7<small>a seacht · a SHAKHT</small></div><div>8<small>a hocht · a HUKHT</small></div><div>9<small>a naoi · a NEE</small></div><div>10<small>a deich · a JEH</small></div></div>
+<h2>Famous Places in Ireland</h2>
+<div class="gr-grid"><div class="gr-card"><span>🌊</span><div><b>The Cliffs of Moher</b><p>Tall, dramatic cliffs where seabirds like puffins nest.</p></div></div><div class="gr-card"><span>🪨</span><div><b>The Giant's Causeway</b><p>Thousands of six-sided stone columns by the sea. Legend says a giant built it!</p></div></div><div class="gr-card"><span>🏰</span><div><b>Blarney Castle</b><p>An old castle with a famous stone. People say kissing it gives you the gift of chat!</p></div></div><div class="gr-card"><span>🏙️</span><div><b>Dublin</b><p>The lively capital city with colorful doors, parks and museums.</p></div></div><div class="gr-card"><span>🌿</span><div><b>Ring of Kerry</b><p>A road that loops around green mountains, lakes and beaches.</p></div></div><div class="gr-card"><span>🦌</span><div><b>Killarney National Park</b><p>A big park with lakes, waterfalls and wild red deer.</p></div></div></div>
+<h2>Yummy Irish Food to Try</h2>
+<p>Irish food is cozy and hearty, with fresh bread, creamy butter, potatoes and warm stews. Perfect for a rainy day! Here are some favorites kids love:</p>
+<div class="gr-grid"><div class="gr-card"><span>🍞</span><div><b>Soda Bread</b><p>A quick, crusty bread made with buttermilk, great with butter and jam.</p></div></div><div class="gr-card"><span>🥔</span><div><b>Potatoes</b><p>Potatoes are a favorite in Ireland, cooked in lots of different ways.</p></div></div><div class="gr-card"><span>🥘</span><div><b>Irish Stew</b><p>A warm stew with lamb or beef, carrots, onions and potatoes.</p></div></div><div class="gr-card"><span>🥞</span><div><b>Boxty</b><p>Potato pancakes that are crispy outside and soft inside.</p></div></div><div class="gr-card"><span>🍳</span><div><b>Irish Breakfast</b><p>Eggs, sausages, beans, toast and more to start a big day.</p></div></div><div class="gr-card"><span>🧈</span><div><b>Irish Butter</b><p>Rich, golden butter from cows that eat lots of green grass.</p></div></div></div>
+<h2>Special Irish Traditions</h2>
+<p>Ireland has many fun traditions. Here are four that kids love to learn about:</p>
+<div class="gr-grid"><div class="gr-card"><span>☘️</span><div><b>St. Patrick's Day</b><p>On March 17, people wear green, watch parades and celebrate Irish culture.</p></div></div><div class="gr-card"><span>💃</span><div><b>Irish Dancing</b><p>Dancers keep their arms still and move their feet super fast!</p></div></div><div class="gr-card"><span>🎻</span><div><b>Irish Music</b><p>Fiddles, tin whistles and drums play lively songs for dancing.</p></div></div><div class="gr-card"><span>🌈</span><div><b>Leprechaun Legends</b><p>Stories say tiny leprechauns hide pots of gold at the end of rainbows.</p></div></div></div>
+<div class="gr-box"><b>Getting ready for St. Patrick's Day?</b> My printable <a href="https://payhip.com/b/7z9OE" target="_blank" rel="noopener">St. Patrick's Day Activity Book for Kids</a> is full of shamrock fun, and you can find your silly name with the free <a href="https://www.wilhelminadigitalstudio.com/2026/12/whats-your-leprechaun-name-generator.html">What's Your Leprechaun Name? generator</a>.</div>
+<h2>Quick Ireland Quiz</h2>
+<p>How much do you remember? Think of your answer, then tap to check.</p>
+<div class="gr-q"><p style="margin:0">What is the capital of Ireland?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Dublin</b></p></details></div><div class="gr-q"><p style="margin:0">How do you say "hello" in Irish?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Dia duit</b></p></details></div><div class="gr-q"><p style="margin:0">Why is Ireland called the Emerald Isle?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Because it is so green</b></p></details></div><div class="gr-q"><p style="margin:0">What three-leaf plant is a symbol of Ireland?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>The shamrock</b></p></details></div><div class="gr-q"><p style="margin:0">What colors are on the Irish flag?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Green, white and orange</b></p></details></div><div class="gr-q"><p style="margin:0">Which holiday is on March 17?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>St. Patrick's Day</b></p></details></div><div class="gr-q"><p style="margin:0">What musical instrument is Ireland's symbol?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>The harp</b></p></details></div><div class="gr-q"><p style="margin:0">Which holiday began in Ireland long ago?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Halloween</b></p></details></div>
+<h2>Fun Ways to Learn About Ireland at Home</h2>
+<ul>
+<li><b>Find it on a map:</b> look for the green island in the Atlantic Ocean, just west of Great Britain.</li>
+<li><b>Cook together:</b> bake a simple loaf of soda bread and try it with butter and jam.</li>
+<li><b>Irish hello:</b> say "Dia duit" to everyone at breakfast for a week.</li>
+<li><b>Rainbow hunt:</b> look for a rainbow after the rain and draw a pot of gold at the end.</li>
+<li><b>Dance party:</b> play Irish fiddle music and try to keep your arms still while your feet dance!</li>
+</ul>
+<h2>FAQ</h2>
+<h3>What age is this for?</h3>
+<p>The facts and activities are written for kids ages 5 to 10. Younger kids enjoy them read aloud.</p>
+<h3>Is this good for homeschool or a classroom?</h3>
+<p>Yes. It works well for a geography unit, a countries around the world theme or an international day at school.</p>
+<h3>What is in the printable pack?</h3>
+<p>The pack is a 15-page US Letter PDF with a kids passport, Ireland at a glance, 12 fun facts, Irish words, counting to 10, famous places, food, traditions, a flag to color, a quiz, a travel journal and a passport stamp. It is a digital download, so no physical item is shipped.</p>
+<div class="gr-cta">
+<h2 style="margin-top:0">Get the Printable "Let's Travel to Ireland" Pack</h2>
+<p>15 pages with a passport, fact pages, Irish words, a quiz and a passport stamp.</p>
+<a class="gr-btn" href="https://payhip.com/b/coWKO" target="_blank" rel="noopener">Get the Printable Pack</a>
+<a class="gr-btn pink" href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_652.html">Travel to Egypt Too</a>
+</div>
+<p>Slán, little travelers! Where should we travel next?</p>
+</div>
