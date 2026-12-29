@@ -1,0 +1,76 @@
+<style>
+.gr-wrap{font-family:Georgia,serif;color:#23395b;font-size:18px;line-height:1.75}
+.gr-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#1f4e8c}
+.gr-wrap h3{color:#c0577f;font-size:21px;margin:22px 0 4px}
+.gr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:16px 0}
+.gr-card{background:#eef4fb;border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.gr-card span{font-size:34px;line-height:1.1}
+.gr-card b{display:block;color:#0D5EAF;font:700 14px Arial,sans-serif;letter-spacing:.5px}
+.gr-card p{margin:2px 0 0;font-size:16.5px;line-height:1.5}
+.gr-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.gr-word{background:#fff;border:2px solid #dbe7f5;border-radius:16px;padding:12px;text-align:center}
+.gr-word small{display:block;font:700 12px Arial,sans-serif;color:#c0577f;letter-spacing:1px;text-transform:uppercase}
+.gr-word big{display:block;font-size:26px;color:#1f4e8c;margin:4px 0}
+.gr-word em{font-size:15px;color:#5b6b85}
+.gr-alpha{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:8px;margin:14px 0}
+.gr-alpha div{background:#eef4fb;border-radius:12px;padding:8px 4px;text-align:center;font-size:24px;color:#1f4e8c}
+.gr-alpha small{display:block;font:600 12px Arial,sans-serif;color:#c0577f}
+.gr-q{background:#fdf3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.gr-q summary{cursor:pointer;color:#0D5EAF;font:600 14px Arial,sans-serif}
+.gr-box{background:#eef4fb;border-left:5px solid #0D5EAF;border-radius:12px;padding:16px 20px;margin:20px 0}
+.gr-cta{text-align:center;background:linear-gradient(135deg,#eaf3fc,#f7fbff 50%,#fdf3ea);border-radius:24px;padding:26px 18px;margin:34px 0}
+.gr-btn{display:inline-block;background:#0D5EAF;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 14px rgba(13,94,175,.3);margin:6px}
+.gr-btn.pink{background:#c0577f;box-shadow:0 6px 14px rgba(192,87,127,.3)}
+</style>
+<div class="gr-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-travel-china-hero.jpg" alt="Let's travel to China fun facts for kids printable" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Pack your imagination, little travelers, because today we're flying to China! China is a giant country full of ancient wonders, cuddly pandas, colorful festivals, amazing inventions and some of the yummiest dumplings in the world.</p>
+<p>Below you'll find <b>12 fun facts about China for kids</b>, Chinese words to learn with easy pronunciation, how to count to 10, famous places, yummy foods, fun traditions and a little quiz at the end.</p>
+<!--more-->
+<div class="gr-box"><b>Want to make it a real "trip"?</b> My printable <b>Let's Travel to China</b> pack has a kids passport, fact pages, a flag to color, a China quiz, a travel journal and a passport stamp to cut out. <a href="https://payhip.com/b/YgOxs" target="_blank" rel="noopener">See the printable pack</a>.</div>
+<h2>China at a Glance</h2>
+<ul><li><b>Capital:</b> Beijing</li><li><b>Continent:</b> Asia</li><li><b>Language:</b> Mandarin Chinese</li><li><b>Money:</b> Yuan (¥)</li><li><b>People:</b> About 1.4 billion</li><li><b>Famous for:</b> The Great Wall, pandas and dumplings</li></ul>
+<p>The Chinese flag is bright red with five yellow stars: one big star and four smaller stars in a little arc beside it. Red is a lucky color in China, which is why you see it everywhere at Lunar New Year!</p>
+<h2>12 Fun Facts About China for Kids</h2>
+<div class="gr-grid"><div class="gr-card"><span>🏙️</span><div><b>Fact 1</b><p>The capital of China is Beijing. More than 20 million people live there!</p></div></div><div class="gr-card"><span>🧱</span><div><b>Fact 2</b><p>The Great Wall of China is thousands of miles long. People built it over many hundreds of years.</p></div></div><div class="gr-card"><span>🐼</span><div><b>Fact 3</b><p>Giant pandas live in the wild only in the mountain forests of China. They eat bamboo almost all day.</p></div></div><div class="gr-card"><span>👨‍👩‍👧</span><div><b>Fact 4</b><p>China has one of the biggest populations in the world, with about 1.4 billion people.</p></div></div><div class="gr-card"><span>🗣️</span><div><b>Fact 5</b><p>Mandarin Chinese is spoken by more people than any other language in the world.</p></div></div><div class="gr-card"><span>✍️</span><div><b>Fact 6</b><p>Chinese is written with characters instead of letters. Each character can be a whole word or idea!</p></div></div><div class="gr-card"><span>📜</span><div><b>Fact 7</b><p>Paper, printing, the compass and kites were all invented in ancient China.</p></div></div><div class="gr-card"><span>🍵</span><div><b>Fact 8</b><p>People in China have been drinking tea for thousands of years.</p></div></div><div class="gr-card"><span>🏯</span><div><b>Fact 9</b><p>The Forbidden City in Beijing was home to emperors and has nearly 1,000 buildings.</p></div></div><div class="gr-card"><span>🐉</span><div><b>Fact 10</b><p>Dragons in Chinese stories are kind and lucky, and they bring rain and good fortune.</p></div></div><div class="gr-card"><span>🧧</span><div><b>Fact 11</b><p>At Lunar New Year, kids get red envelopes with money inside for good luck.</p></div></div><div class="gr-card"><span>🇨🇳</span><div><b>Fact 12</b><p>The Chinese flag is red with five yellow stars.</p></div></div></div>
+<h2>Say It in Chinese!</h2>
+<p>Mandarin Chinese uses tones, so your voice goes up, down or stays flat, but these words are easy to try. Read the "say" part out loud. The capital letters show which part to say a little louder.</p>
+<div class="gr-words"><div class="gr-word"><small>Hello</small><big>Nǐ hǎo</big><em>say: nee HOW</em></div><div class="gr-word"><small>Thank you</small><big>Xièxie</big><em>say: shyeh-shyeh</em></div><div class="gr-word"><small>Goodbye</small><big>Zàijiàn</big><em>say: dzai-JYEN</em></div><div class="gr-word"><small>Please</small><big>Qǐng</big><em>say: ching</em></div><div class="gr-word"><small>Yes</small><big>Shì</big><em>say: shir</em></div><div class="gr-word"><small>No</small><big>Bù</big><em>say: boo</em></div><div class="gr-word"><small>Friend</small><big>Péngyou</big><em>say: PUNG-yo</em></div><div class="gr-word"><small>Good morning</small><big>Zǎoshang hǎo</big><em>say: dzow-shahng HOW</em></div><div class="gr-word"><small>Happy New Year!</small><big>Xīnnián kuàilè!</big><em>say: shin-nyen kwai-LUH</em></div><div class="gr-word"><small>Delicious!</small><big>Hǎochī!</big><em>say: how-CHIR</em></div></div>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-china-words-page.jpg" alt="Printable Chinese words for kids page" style="width:100%;max-width:760px;height:auto;border-radius:16px" loading="lazy"></p>
+<h2>Count to 10 in Chinese</h2>
+<p>Here are the numbers from 1 to 10 in Chinese, with how to say them. Can you count your fingers in Chinese?</p>
+<div class="gr-alpha"><div>1<small>yī · ee</small></div><div>2<small>èr · ar</small></div><div>3<small>sān · sahn</small></div><div>4<small>sì · suh</small></div><div>5<small>wǔ · woo</small></div><div>6<small>liù · lyo</small></div><div>7<small>qī · chee</small></div><div>8<small>bā · bah</small></div><div>9<small>jiǔ · jyo</small></div><div>10<small>shí · shir</small></div></div>
+<h2>Famous Places in China</h2>
+<div class="gr-grid"><div class="gr-card"><span>🧱</span><div><b>The Great Wall</b><p>A giant stone wall that winds over mountains for thousands of miles.</p></div></div><div class="gr-card"><span>🏯</span><div><b>The Forbidden City</b><p>A huge palace in Beijing with red walls and golden roofs.</p></div></div><div class="gr-card"><span>🗿</span><div><b>The Terracotta Army</b><p>Thousands of clay soldiers made over 2,000 years ago to guard an emperor.</p></div></div><div class="gr-card"><span>🐼</span><div><b>Chengdu Panda Base</b><p>A place where you can watch giant pandas eat, play and nap.</p></div></div><div class="gr-card"><span>⛰️</span><div><b>Zhangjiajie Mountains</b><p>Tall, skinny stone mountains that look like they float in the clouds.</p></div></div><div class="gr-card"><span>🌃</span><div><b>Shanghai</b><p>A busy city by the river with tall, shiny skyscrapers that glow at night.</p></div></div></div>
+<h2>Yummy Chinese Food to Try</h2>
+<p>Chinese food is loved all over the world, with rice, noodles, dumplings and lots of veggies. People often eat with chopsticks! Here are some favorites kids love:</p>
+<div class="gr-grid"><div class="gr-card"><span>🥟</span><div><b>Dumplings</b><p>Little pockets of dough filled with meat or veggies, often eaten at New Year.</p></div></div><div class="gr-card"><span>🍜</span><div><b>Noodles</b><p>Long noodles stand for a long life, so they are a favorite at birthdays.</p></div></div><div class="gr-card"><span>🍚</span><div><b>Fried Rice</b><p>Rice cooked in a pan with egg, veggies and a little soy sauce.</p></div></div><div class="gr-card"><span>🥮</span><div><b>Mooncakes</b><p>Round cakes with a sweet filling, shared at the Mid-Autumn Festival.</p></div></div><div class="gr-card"><span>🥢</span><div><b>Bao Buns</b><p>Soft, fluffy steamed buns with a tasty filling inside.</p></div></div><div class="gr-card"><span>🍵</span><div><b>Tea</b><p>Green tea and jasmine tea are popular drinks all over China.</p></div></div></div>
+<h2>Special Chinese Traditions</h2>
+<p>China has many colorful festivals. Here are four that kids love to learn about:</p>
+<div class="gr-grid"><div class="gr-card"><span>🧧</span><div><b>Lunar New Year</b><p>The biggest holiday of the year, with family dinners, fireworks and red envelopes.</p></div></div><div class="gr-card"><span>🐉</span><div><b>Dragon Boat Festival</b><p>Teams race long boats shaped like dragons while drummers keep the beat.</p></div></div><div class="gr-card"><span>🥮</span><div><b>Mid-Autumn Festival</b><p>Families look at the full moon together and share mooncakes.</p></div></div><div class="gr-card"><span>🏮</span><div><b>Lantern Festival</b><p>Streets glow with colorful paper lanterns at the end of New Year.</p></div></div></div>
+<h2>Quick China Quiz</h2>
+<p>How much do you remember? Think of your answer, then tap to check.</p>
+<div class="gr-q"><p style="margin:0">What is the capital of China?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Beijing</b></p></details></div><div class="gr-q"><p style="margin:0">How do you say "hello" in Chinese?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Nǐ hǎo</b></p></details></div><div class="gr-q"><p style="margin:0">Which black and white animal lives in China?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>The giant panda</b></p></details></div><div class="gr-q"><p style="margin:0">What giant wall can you visit in China?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>The Great Wall</b></p></details></div><div class="gr-q"><p style="margin:0">What colors is the Chinese flag?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Red with yellow stars</b></p></details></div><div class="gr-q"><p style="margin:0">What do kids get in red envelopes at New Year?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Money for good luck</b></p></details></div><div class="gr-q"><p style="margin:0">Which of these was invented in China: paper or pizza?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Paper</b></p></details></div><div class="gr-q"><p style="margin:0">What do long noodles stand for?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>A long life</b></p></details></div>
+<h2>Fun Ways to Learn About China at Home</h2>
+<ul>
+<li><b>Find it on a map:</b> look for China in East Asia. It is one of the biggest countries in the world!</li>
+<li><b>Cook together:</b> fold simple dumplings or try eating rice with chopsticks.</li>
+<li><b>Chinese hello:</b> say "Nǐ hǎo" to everyone at breakfast for a week.</li>
+<li><b>Lantern craft:</b> make red paper lanterns and hang them up like at the Lantern Festival.</li>
+<li><b>Panda watch:</b> watch a live panda cam online and count how many bamboo bites you see.</li>
+</ul>
+<h2>FAQ</h2>
+<h3>What age is this for?</h3>
+<p>The facts and activities are written for kids ages 5 to 10. Younger kids enjoy them read aloud.</p>
+<h3>Is this good for homeschool or a classroom?</h3>
+<p>Yes. It works well for a geography unit, a countries around the world theme or an international day at school.</p>
+<h3>What is in the printable pack?</h3>
+<p>The pack is a 15-page US Letter PDF with a kids passport, China at a glance, 12 fun facts, Chinese words, counting to 10, famous places, food, traditions, a flag to color, a quiz, a travel journal and a passport stamp. It is a digital download, so no physical item is shipped.</p>
+<div class="gr-cta">
+<h2 style="margin-top:0">Get the Printable "Let's Travel to China" Pack</h2>
+<p>15 pages with a passport, fact pages, Chinese words, a quiz and a passport stamp.</p>
+<a class="gr-btn" href="https://payhip.com/b/YgOxs" target="_blank" rel="noopener">Get the Printable Pack</a>
+<a class="gr-btn pink" href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_292.html">Travel to France Too</a>
+</div>
+<p>Zàijiàn, little travelers! Where should we travel next?</p>
+</div>
