@@ -1,0 +1,76 @@
+<style>
+.gr-wrap{font-family:Georgia,serif;color:#23395b;font-size:18px;line-height:1.75}
+.gr-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#1f4e8c}
+.gr-wrap h3{color:#c0577f;font-size:21px;margin:22px 0 4px}
+.gr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:16px 0}
+.gr-card{background:#eef4fb;border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.gr-card span{font-size:34px;line-height:1.1}
+.gr-card b{display:block;color:#0D5EAF;font:700 14px Arial,sans-serif;letter-spacing:.5px}
+.gr-card p{margin:2px 0 0;font-size:16.5px;line-height:1.5}
+.gr-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.gr-word{background:#fff;border:2px solid #dbe7f5;border-radius:16px;padding:12px;text-align:center}
+.gr-word small{display:block;font:700 12px Arial,sans-serif;color:#c0577f;letter-spacing:1px;text-transform:uppercase}
+.gr-word big{display:block;font-size:26px;color:#1f4e8c;margin:4px 0}
+.gr-word em{font-size:15px;color:#5b6b85}
+.gr-alpha{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:8px;margin:14px 0}
+.gr-alpha div{background:#eef4fb;border-radius:12px;padding:8px 4px;text-align:center;font-size:24px;color:#1f4e8c}
+.gr-alpha small{display:block;font:600 12px Arial,sans-serif;color:#c0577f}
+.gr-q{background:#fdf3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.gr-q summary{cursor:pointer;color:#0D5EAF;font:600 14px Arial,sans-serif}
+.gr-box{background:#eef4fb;border-left:5px solid #0D5EAF;border-radius:12px;padding:16px 20px;margin:20px 0}
+.gr-cta{text-align:center;background:linear-gradient(135deg,#eaf3fc,#f7fbff 50%,#fdf3ea);border-radius:24px;padding:26px 18px;margin:34px 0}
+.gr-btn{display:inline-block;background:#0D5EAF;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 14px rgba(13,94,175,.3);margin:6px}
+.gr-btn.pink{background:#c0577f;box-shadow:0 6px 14px rgba(192,87,127,.3)}
+</style>
+<div class="gr-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-travel-egypt-hero.jpg" alt="Let's travel to Egypt fun facts for kids printable" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Pack your imagination, little travelers, because today we're flying to Egypt! Egypt is a sunny desert country full of giant pyramids, mysterious pharaohs, camels, the long Nile River and some of the oldest wonders in the world.</p>
+<p>Below you'll find <b>12 fun facts about Egypt for kids</b>, Arabic words to learn with easy pronunciation, how to count to 10, famous places, yummy foods, fun traditions and a little quiz at the end.</p>
+<!--more-->
+<div class="gr-box"><b>Want to make it a real "trip"?</b> My printable <b>Let's Travel to Egypt</b> pack has a kids passport, fact pages, a flag to color, a Egypt quiz, a travel journal and a passport stamp to cut out. <a href="https://payhip.com/b/OCvRr" target="_blank" rel="noopener">See the printable pack</a>.</div>
+<h2>Egypt at a Glance</h2>
+<ul><li><b>Capital:</b> Cairo</li><li><b>Continent:</b> Africa</li><li><b>Language:</b> Arabic</li><li><b>Money:</b> Egyptian pound (E£)</li><li><b>People:</b> About 110 million</li><li><b>Famous for:</b> Pyramids, the Sphinx and the Nile</li></ul>
+<p>The Egyptian flag has three stripes: red on top, white in the middle and black at the bottom. In the center there is a golden eagle, called the Eagle of Saladin, a symbol of strength.</p>
+<h2>12 Fun Facts About Egypt for Kids</h2>
+<div class="gr-grid"><div class="gr-card"><span>🏙️</span><div><b>Fact 1</b><p>The capital of Egypt is Cairo. It is one of the biggest cities in Africa.</p></div></div><div class="gr-card"><span>🔺</span><div><b>Fact 2</b><p>The Great Pyramid of Giza is more than 4,500 years old. For thousands of years it was the tallest building in the world!</p></div></div><div class="gr-card"><span>🌊</span><div><b>Fact 3</b><p>The Nile is one of the longest rivers in the world. Most people in Egypt live close to it.</p></div></div><div class="gr-card"><span>🏜️</span><div><b>Fact 4</b><p>Most of Egypt is desert. The big Sahara Desert covers a lot of the country.</p></div></div><div class="gr-card"><span>🦁</span><div><b>Fact 5</b><p>The Great Sphinx has the body of a lion and the head of a person. It guards the pyramids.</p></div></div><div class="gr-card"><span>📜</span><div><b>Fact 6</b><p>Ancient Egyptians wrote with picture symbols called hieroglyphs.</p></div></div><div class="gr-card"><span>📄</span><div><b>Fact 7</b><p>They made a kind of paper called papyrus from a plant that grows by the Nile.</p></div></div><div class="gr-card"><span>👑</span><div><b>Fact 8</b><p>The kings of ancient Egypt were called pharaohs. Tutankhamun became pharaoh when he was about 9 years old!</p></div></div><div class="gr-card"><span>🐈</span><div><b>Fact 9</b><p>Ancient Egyptians loved cats and believed they brought good luck to the home.</p></div></div><div class="gr-card"><span>🐪</span><div><b>Fact 10</b><p>Camels are great desert helpers. They can walk a long way without drinking water.</p></div></div><div class="gr-card"><span>🌡️</span><div><b>Fact 11</b><p>Egypt is very sunny and hot. In some desert places it almost never rains.</p></div></div><div class="gr-card"><span>🇪🇬</span><div><b>Fact 12</b><p>The Egyptian flag has red, white and black stripes with a golden eagle in the middle.</p></div></div></div>
+<h2>Say It in Arabic!</h2>
+<p>People in Egypt speak Arabic, which is written from right to left! These words are easy to try. Read the "say" part out loud. The capital letters show which part to say a little louder.</p>
+<div class="gr-words"><div class="gr-word"><small>Hello</small><big>Marhaban</big><em>say: MAR-ha-ban</em></div><div class="gr-word"><small>Peace be with you (hello)</small><big>As-salamu alaykum</big><em>say: as-sa-LAA-mu a-LAY-kum</em></div><div class="gr-word"><small>Thank you</small><big>Shukran</big><em>say: SHOOK-ran</em></div><div class="gr-word"><small>Please</small><big>Min fadlak</big><em>say: min FAD-lak</em></div><div class="gr-word"><small>Yes</small><big>Aywa</big><em>say: AY-wa</em></div><div class="gr-word"><small>No</small><big>La</big><em>say: laa</em></div><div class="gr-word"><small>Friend</small><big>Sadiq</big><em>say: sa-DEEK</em></div><div class="gr-word"><small>Good morning</small><big>Sabah el kheir</big><em>say: sa-BAH el KHAYR</em></div><div class="gr-word"><small>Goodbye</small><big>Ma'a salama</big><em>say: MAA-a sa-LAA-ma</em></div><div class="gr-word"><small>Delicious!</small><big>Lazeez!</big><em>say: la-ZEEZ</em></div></div>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-egypt-words-page.jpg" alt="Printable Arabic words for kids page" style="width:100%;max-width:760px;height:auto;border-radius:16px" loading="lazy"></p>
+<h2>Count to 10 in Arabic</h2>
+<p>Here are the numbers from 1 to 10 in Arabic, with how to say them. Can you count your fingers in Arabic?</p>
+<div class="gr-alpha"><div>1<small>wahid · WAA-hid</small></div><div>2<small>itnein · it-NAYN</small></div><div>3<small>talata · ta-LAA-ta</small></div><div>4<small>arba'a · AR-ba-a</small></div><div>5<small>khamsa · KHAM-sa</small></div><div>6<small>sitta · SIT-ta</small></div><div>7<small>sab'a · SAB-a</small></div><div>8<small>tamanya · ta-MAN-ya</small></div><div>9<small>tis'a · TIS-a</small></div><div>10<small>ashara · A-sha-ra</small></div></div>
+<h2>Famous Places in Egypt</h2>
+<div class="gr-grid"><div class="gr-card"><span>🔺</span><div><b>The Pyramids of Giza</b><p>Three giant pyramids built as tombs for pharaohs long, long ago.</p></div></div><div class="gr-card"><span>🦁</span><div><b>The Great Sphinx</b><p>A huge stone lion with a human face, right next to the pyramids.</p></div></div><div class="gr-card"><span>🏛️</span><div><b>Karnak Temple</b><p>A giant temple in Luxor with rows of tall stone columns.</p></div></div><div class="gr-card"><span>👑</span><div><b>Valley of the Kings</b><p>A valley full of hidden tombs where pharaohs were buried.</p></div></div><div class="gr-card"><span>⛵</span><div><b>The Nile River</b><p>People sail on boats called feluccas along the long, blue river.</p></div></div><div class="gr-card"><span>🐠</span><div><b>The Red Sea</b><p>Clear water and colorful coral reefs full of tropical fish.</p></div></div></div>
+<h2>Yummy Egyptian Food to Try</h2>
+<p>Egyptian food is warm and filling, with beans, lentils, rice and fresh flatbread. Before eating, people say "Bil hana wel shefa!" Here are some favorites kids love:</p>
+<div class="gr-grid"><div class="gr-card"><span>🍲</span><div><b>Koshari</b><p>A favorite dish of rice, pasta and lentils with tomato sauce and crispy onions.</p></div></div><div class="gr-card"><span>🧆</span><div><b>Ta'ameya</b><p>Egyptian falafel made from fava beans, crunchy outside and soft inside.</p></div></div><div class="gr-card"><span>🫘</span><div><b>Ful Medames</b><p>Warm, mashed fava beans, often eaten for breakfast with bread.</p></div></div><div class="gr-card"><span>🫓</span><div><b>Aish Baladi</b><p>Round, puffy flatbread that is eaten with almost every meal.</p></div></div><div class="gr-card"><span>🌴</span><div><b>Dates</b><p>Sweet fruits from palm trees, a yummy and healthy snack.</p></div></div><div class="gr-card"><span>🥮</span><div><b>Basbousa</b><p>A sweet semolina cake soaked in syrup.</p></div></div></div>
+<h2>Special Egyptian Traditions</h2>
+<p>Egypt has many special traditions. Here are four that kids love to learn about:</p>
+<div class="gr-grid"><div class="gr-card"><span>🏮</span><div><b>Ramadan Lanterns</b><p>During Ramadan, streets glow with colorful lanterns called fanous.</p></div></div><div class="gr-card"><span>🌸</span><div><b>Sham el-Nessim</b><p>A spring holiday when families have picnics and decorate eggs.</p></div></div><div class="gr-card"><span>⛵</span><div><b>Felucca Rides</b><p>Sailing on the Nile in a wooden boat with a big white sail.</p></div></div><div class="gr-card"><span>☕</span><div><b>Tea Time</b><p>Friends and families share sweet mint tea and chat together.</p></div></div></div>
+<h2>Quick Egypt Quiz</h2>
+<p>How much do you remember? Think of your answer, then tap to check.</p>
+<div class="gr-q"><p style="margin:0">What is the capital of Egypt?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Cairo</b></p></details></div><div class="gr-q"><p style="margin:0">How do you say "thank you" in Arabic?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Shukran</b></p></details></div><div class="gr-q"><p style="margin:0">What long river runs through Egypt?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>The Nile</b></p></details></div><div class="gr-q"><p style="margin:0">What has a lion's body and a human head?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>The Great Sphinx</b></p></details></div><div class="gr-q"><p style="margin:0">What were the kings of ancient Egypt called?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Pharaohs</b></p></details></div><div class="gr-q"><p style="margin:0">What did ancient Egyptians write with?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Hieroglyphs</b></p></details></div><div class="gr-q"><p style="margin:0">What colors are on the Egyptian flag?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Red, white and black</b></p></details></div><div class="gr-q"><p style="margin:0">What desert animal can walk far without water?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>A camel</b></p></details></div>
+<h2>Fun Ways to Learn About Egypt at Home</h2>
+<ul>
+<li><b>Find it on a map:</b> look for Egypt in the top right corner of Africa and follow the Nile with your finger.</li>
+<li><b>Cook together:</b> try a simple koshari or dip flatbread in hummus.</li>
+<li><b>Arabic thank you:</b> say "Shukran" every time someone helps you this week.</li>
+<li><b>Hieroglyph names:</b> write your name with picture symbols like the ancient Egyptians.</li>
+<li><b>Build a pyramid:</b> stack sugar cubes or blocks into your own Great Pyramid.</li>
+</ul>
+<h2>FAQ</h2>
+<h3>What age is this for?</h3>
+<p>The facts and activities are written for kids ages 5 to 10. Younger kids enjoy them read aloud.</p>
+<h3>Is this good for homeschool or a classroom?</h3>
+<p>Yes. It works well for a geography unit, a countries around the world theme or an international day at school.</p>
+<h3>What is in the printable pack?</h3>
+<p>The pack is a 15-page US Letter PDF with a kids passport, Egypt at a glance, 12 fun facts, Arabic words, counting to 10, famous places, food, traditions, a flag to color, a quiz, a travel journal and a passport stamp. It is a digital download, so no physical item is shipped.</p>
+<div class="gr-cta">
+<h2 style="margin-top:0">Get the Printable "Let's Travel to Egypt" Pack</h2>
+<p>15 pages with a passport, fact pages, Arabic words, a quiz and a passport stamp.</p>
+<a class="gr-btn" href="https://payhip.com/b/OCvRr" target="_blank" rel="noopener">Get the Printable Pack</a>
+<a class="gr-btn pink" href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_189.html">Travel to China Too</a>
+</div>
+<p>Ma'a salama, little travelers! Where should we travel next?</p>
+</div>
