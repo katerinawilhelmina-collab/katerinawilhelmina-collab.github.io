@@ -56,7 +56,14 @@ let stars = 0, got = {}, cur = 'start', autoRead = false;
 const $ = id => document.getElementById(id);
 function starBar(){ $('stars').innerHTML = [0,1,2].map(i => '<span class="' + (i < stars ? 'on' : 'off') + '">' + ICON + '</span>').join(''); }
 function endingText(){ return stars === 3 ? {img: CFG.endImg, text: CFG.endBest} : {img: CFG.endImg, text: CFG.endOk.map(t => t.replace('{n}', stars))}; }
-function say(text){ try{ speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.rate = .92; u.pitch = 1.08; speechSynthesis.speak(u);}catch(e){} }
+let VOICE = null;
+function pickVoice(){ try{ const vs = speechSynthesis.getVoices(); if (!vs.length) return;
+  const en = vs.filter(v => /^en[-_]US/i.test(v.lang)); const enAny = vs.filter(v => /^en/i.test(v.lang));
+  const pref = ['Google US English','Microsoft Aria','Microsoft Jenny','Microsoft Ana','Samantha','Microsoft Zira','Ava','Allison','Google UK English Female'];
+  for (const n of pref){ const v = (en.length ? en : enAny).find(v => v.name.indexOf(n) === 0) || enAny.find(v => v.name.indexOf(n) === 0); if (v){ VOICE = v; return; } }
+  VOICE = en[0] || enAny[0] || null; }catch(e){} }
+try{ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }catch(e){}
+function say(text){ try{ speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; if (!VOICE) pickVoice(); if (VOICE) u.voice = VOICE; u.rate = .92; u.pitch = 1.08; speechSynthesis.speak(u);}catch(e){} }
 function show(id){
   cur = id; const p = P[id];
   let img = p.img, text = p.text;
