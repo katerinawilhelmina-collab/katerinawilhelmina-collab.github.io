@@ -1,0 +1,183 @@
+:: StoryTitle
+Help Sparky Find His Way Home
+
+:: StoryData
+{
+ "ifid": "6B1C2E3A-9F4D-4C8B-A2E5-5D7F1A9C3B21",
+ "format": "SugarCube",
+ "format-version": "2.36.1",
+ "start": "start"
+}
+
+:: StoryInit
+<<set $stars to 0>>
+
+:: start
+[img["sparky.webp"]]
+
+This is Sparky, a little green dragon who loves the stars more than anything.
+
+One night, a shooting star zoomed across the sky. Sparky flapped his small wings and chased it, faster and faster, over hills and woods... until the star was gone. And so was the way home!
+
+Sparky's home is on Dragon Hill, where a purple lantern glows by his cave. "Will you help me find my way home?" he asks you with a little sniff.
+
+[[Fly over the Whispering Woods|woods]]
+[[Follow the sparkly river|river]]
+
+:: woods
+[img["hazel.webp"]]
+
+The trees are tall and the leaves whisper shhh, shhh. On a branch sits Hazel the owl, reading a tiny book.
+
+"Lost, little dragon?" Hazel smiles. "Dragon Hill is to the north. Travelers find north by looking up at one special star. Which one should we look for?"
+
+[[The brightest star that stays still, the North Star|woods_yes]]
+[[The star that moves the fastest|woods_no]]
+
+:: woods_no
+[img["hazel.webp"]]
+
+"Hoo hoo, good guess!" says Hazel kindly. "But a moving light might be an airplane, or another shooting star, and they won't stay still to show us the way."
+
+"We need a star that stays in the same place all night long. Let's look again."
+
+[[Try again|woods]]
+
+:: woods_yes
+[img["hazel.webp"]]
+
+<<set $stars to $stars + 1>>★ You found a star piece! (<<print $stars>> of 3)
+
+"Hoo-ray! The North Star!" Hazel claps her wings. "It sits still above the north, so it always points the way."
+
+Something twinkles in Hazel's nest. "This fell from the sky tonight," she says. It is a glowing star piece! A piece of the shooting star Sparky chased.
+
+Sparky follows the North Star until the trees open into a moonlit meadow.
+
+[[Fly into the meadow|meadow]]
+
+:: river
+[img["sprinkle.webp"]]
+
+The river sparkles like spilled glitter. On the other side, Sprinkle the unicorn waves her tail.
+
+"Hop across on the magic stepping stones!" she calls. "But only the right colors are safe. Look at the pattern: pink, blue, pink, blue... Which stone comes next?"
+
+[[A pink stone|river_yes]]
+[[A green stone|river_no]]
+[[A blue stone|river_no]]
+
+:: river_no
+[img["sprinkle.webp"]]
+
+SPLASH! Sparky slips into the water, and it is very cold!
+
+Sprinkle giggles and swishes her rainbow tail, and a warm breeze dries Sparky in a second. "Let's say the pattern out loud together," she says. "Pink, blue, pink, blue..."
+
+[[Try again|river]]
+
+:: river_yes
+[img["sprinkle.webp"]]
+
+<<set $stars to $stars + 1>>★ You found a star piece! (<<print $stars>> of 3)
+
+Hop, hop, hop! Sparky crosses the river without a single splash. "You are a pattern expert!" says Sprinkle.
+
+Under the last stone, something glows. It is a star piece! A piece of the shooting star Sparky chased.
+
+"Dragon Hill is past the meadow," says Sprinkle, and she trots along with him for a while.
+
+[[Walk to the meadow|meadow]]
+
+:: meadow
+[img["milo.webp"]]
+
+In the middle of the meadow, Milo the little wizard is practicing spells. Poof! A daisy turns into a butterfly.
+
+"I can make you a magic map," says Milo, "but my map spell only works if you finish the rhyme. Ready?"
+
+"Twinkle, twinkle, near and ___, show this dragon where you are!"
+
+[[far|meadow_yes]]
+[[moon|meadow_no]]
+[[tree|meadow_no]]
+
+:: meadow_no
+[img["milo.webp"]]
+
+POOF! The spell goes a little wrong, and Sparky's tail is covered in purple polka dots!
+
+Milo laughs and waves his wand to fix it. "Rhyming words sound the same at the end, like star and car. Let's try once more."
+
+[[Try the rhyme again|meadow]]
+
+:: meadow_yes
+[img["milo.webp"]]
+
+<<set $stars to $stars + 1>>★ You found a star piece! (<<print $stars>> of 3)
+
+"Near and far!" ZING! A golden map unrolls in the air, and at the top shines a tiny drawing of Dragon Hill.
+
+Milo also gives Sparky a little lantern. "For dark places," he winks. And tucked inside the lantern, glowing softly, is a star piece!
+
+The map shows two ways to Dragon Hill.
+
+[[Take the shortcut through the Crystal Cave|cave]]
+[[Wave to Cosmo, who is flying by on his moon scooter|cosmo]]
+
+:: cave
+[img["beep.webp"]]
+
+The Crystal Cave is dark, but Milo's lantern makes the crystals shine pink, blue and gold.
+
+Beep, beep... boop. In the corner sits Beep the little robot. His lights are blinking slowly. "My battery is low," he beeps. "I need a crystal with three sides and three corners to charge up."
+
+Which crystal should Sparky bring to Beep?
+
+[[The triangle crystal|cave_yes]]
+[[The square crystal|cave_no]]
+[[The circle crystal|cave_no]]
+
+:: cave_no
+[img["beep.webp"]]
+
+Beep looks at the crystal and his screen shows a tiny question mark. "Let's count the sides together," he says. "Three sides. Three corners."
+
+Sparky takes a closer look at the crystals.
+
+[[Try again|cave]]
+
+:: cave_yes
+[img["beep.webp"]]
+
+<<set $stars to $stars + 1>>★ You found a star piece! (<<print $stars>> of 3)
+
+BEEP BEEP! Beep's lights flash bright green. "Fully charged! Thank you, friend!"
+
+From a little door in his tummy, Beep takes out something glowing. "I found this on the cave floor tonight." It is a star piece!
+
+Beep lights up the tunnel all the way out, and there, just ahead, is Dragon Hill.
+
+[[Fly up Dragon Hill|ending]]
+
+:: cosmo
+[img["cosmo.webp"]]
+
+"Hello down there!" Cosmo the little astronaut zooms down on his moon scooter.
+
+"From up high I can see everything," he says. "Your hill is next to a lake shaped like a heart. Follow me!"
+
+Sparky flies behind Cosmo's scooter, through the cool night air, and soon he sees a heart-shaped lake shining below.
+
+[[Fly up Dragon Hill|ending]]
+
+:: ending
+[img["wilhelmina.webp"]]
+
+At the bottom of Dragon Hill, Wilhelmina the fairy is waiting with her sparkly wand. "Sparky! Everyone has been looking for you!"
+
+<<if $stars is 3>>"And look, you found all 3 star pieces!" The pieces click together and become one shining star again. The star stretches into a glittering bridge up to Sparky's cave, and he runs straight into a big dragon hug. That night, the little star sleeps above his bed as his very own nightlight. The End.<<else>>She waves her wand, and a path of tiny lights twinkles up the hill. Sparky flies home into a big dragon hug. The End.
+
+You found <<print $stars>> of 3 star pieces. Play again to find them all!<</if>>
+
+[[Play again|start][$stars to 0]]

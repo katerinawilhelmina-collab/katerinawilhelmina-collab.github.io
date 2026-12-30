@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help Sparky Find His Way Home! An Interactive Story for Kids</title>
+<meta name="description" content="A free choose-your-path story for kids ages 4 to 8. Help Sparky the little dragon find his way home with Hazel, Sprinkle, Milo, Beep, Cosmo and Wilhelmina.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:Lora,Georgia,serif;color:#2f3346;background:linear-gradient(175deg,#1f2a4d 0%,#3a3f73 38%,#8b7fb8 75%,#f3d9c9 100%);min-height:100vh;display:flex;justify-content:center;padding:18px 12px 30px}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.sky i{position:absolute;border-radius:50%;background:#fff8dc;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+.book{position:relative;z-index:1;width:100%;max-width:640px;background:#fffaf2;border-radius:28px;box-shadow:0 18px 50px rgba(20,20,60,.35);overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#f6ecdf;font:600 13px Poppins,Arial,sans-serif;letter-spacing:.08em;color:#8a6d55}
+.stars{font-size:22px;letter-spacing:4px}
+.stars .on{color:#f2b92a;text-shadow:0 0 8px rgba(242,185,42,.8)}
+.stars .off{color:#d9cbb8}
+.pic{height:230px;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(circle at 50% 70%,#fde9d4 0%,#f7efe6 55%,#fffaf2 75%)}
+.pic img{max-height:215px;max-width:80%;filter:drop-shadow(0 8px 12px rgba(90,60,40,.18));animation:pop .5s ease}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.who{text-align:center;font:700 12px Poppins,Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#c0573f;margin-top:10px}
+.txt{padding:6px 26px 4px;font-size:20px;line-height:1.6}
+.txt p{margin:12px 0}
+.ch{padding:8px 22px 22px;display:flex;flex-direction:column;gap:10px}
+.ch button{font:600 17px Poppins,Arial,sans-serif;color:#fff;background:#6f5aa8;border:0;border-radius:18px;padding:14px 18px;text-align:left;cursor:pointer;box-shadow:0 5px 0 #4e3d80;transition:transform .1s}
+.ch button:nth-child(2){background:#3d8f8a;box-shadow:0 5px 0 #2a6662}
+.ch button:nth-child(3){background:#c0573f;box-shadow:0 5px 0 #8f3d2b}
+.ch button:active{transform:translateY(3px);box-shadow:0 2px 0 #4e3d80}
+.ch button:before{content:"\2726  "}
+.bar{display:flex;gap:8px;justify-content:center;padding:0 0 18px}
+.bar button{font:600 13px Poppins,Arial,sans-serif;background:#f1e6d8;color:#7a5f48;border:0;border-radius:30px;padding:9px 16px;cursor:pointer}
+.bar button.on{background:#f2b92a;color:#3a2a10}
+.foot{text-align:center;font:500 12px Poppins,Arial,sans-serif;letter-spacing:.15em;color:#a08a74;padding:0 0 16px}
+.foot a{color:#a08a74}
+.gotstar{margin:10px 26px 0;background:#fff3c4;border:2px dashed #f2b92a;border-radius:16px;padding:10px 14px;font:600 15px Poppins,Arial,sans-serif;color:#7a5a10;text-align:center;animation:pop .6s ease}
+.end{background:linear-gradient(175deg,#fdf0d5,#f6e2f4)}
+@media(max-width:480px){.txt{font-size:18px;padding:4px 18px}.pic{height:190px}.pic img{max-height:180px}}
+</style></head><body>
+<div class="sky" id="sky"></div>
+<div class="book" id="book">
+ <div class="top"><span>HELP SPARKY FIND HIS WAY HOME</span><span class="stars" id="stars"></span></div>
+ <div class="pic"><img id="img" alt=""></div>
+ <div class="who" id="who"></div>
+ <div id="got"></div>
+ <div class="txt" id="txt"></div>
+ <div class="ch" id="ch"></div>
+ <div class="bar"><button id="read" type="button">&#128264; Read to me</button><button id="restart" type="button">&#8635; Start over</button></div>
+ <div class="foot">A Wilhelmina Digital Studio story &middot; <a href="https://www.wilhelminadigitalstudio.com/" target="_top">wilhelminadigitalstudio.com</a></div>
+</div>
+<script>
+const P = {"start": {"img": "sparky", "text": ["This is Sparky, a little green dragon who loves the stars more than anything.", "One night, a shooting star zoomed across the sky. Sparky flapped his small wings and chased it, faster and faster, over hills and woods... until the star was gone. And so was the way home!", "Sparky's home is on Dragon Hill, where a purple lantern glows by his cave. \"Will you help me find my way home?\" he asks you with a little sniff."], "choices": [["Fly over the Whispering Woods", "woods"], ["Follow the sparkly river", "river"]], "gain": null}, "woods": {"img": "hazel", "text": ["The trees are tall and the leaves whisper shhh, shhh. On a branch sits Hazel the owl, reading a tiny book.", "\"Lost, little dragon?\" Hazel smiles. \"Dragon Hill is to the north. Travelers find north by looking up at one special star. Which one should we look for?\""], "choices": [["The brightest star that stays still, the North Star", "woods_yes"], ["The star that moves the fastest", "woods_no"]], "gain": null}, "woods_no": {"img": "hazel", "text": ["\"Hoo hoo, good guess!\" says Hazel kindly. \"But a moving light might be an airplane, or another shooting star, and they won't stay still to show us the way.\"", "\"We need a star that stays in the same place all night long. Let's look again.\""], "choices": [["Try again", "woods"]], "gain": null}, "woods_yes": {"img": "hazel", "text": ["\"Hoo-ray! The North Star!\" Hazel claps her wings. \"It sits still above the north, so it always points the way.\"", "Something twinkles in Hazel's nest. \"This fell from the sky tonight,\" she says. It is a glowing star piece! A piece of the shooting star Sparky chased.", "Sparky follows the North Star until the trees open into a moonlit meadow."], "choices": [["Fly into the meadow", "meadow"]], "gain": "star"}, "river": {"img": "sprinkle", "text": ["The river sparkles like spilled glitter. On the other side, Sprinkle the unicorn waves her tail.", "\"Hop across on the magic stepping stones!\" she calls. \"But only the right colors are safe. Look at the pattern: pink, blue, pink, blue... Which stone comes next?\""], "choices": [["A pink stone", "river_yes"], ["A green stone", "river_no"], ["A blue stone", "river_no"]], "gain": null}, "river_no": {"img": "sprinkle", "text": ["SPLASH! Sparky slips into the water, and it is very cold!", "Sprinkle giggles and swishes her rainbow tail, and a warm breeze dries Sparky in a second. \"Let's say the pattern out loud together,\" she says. \"Pink, blue, pink, blue...\""], "choices": [["Try again", "river"]], "gain": null}, "river_yes": {"img": "sprinkle", "text": ["Hop, hop, hop! Sparky crosses the river without a single splash. \"You are a pattern expert!\" says Sprinkle.", "Under the last stone, something glows. It is a star piece! A piece of the shooting star Sparky chased.", "\"Dragon Hill is past the meadow,\" says Sprinkle, and she trots along with him for a while."], "choices": [["Walk to the meadow", "meadow"]], "gain": "star"}, "meadow": {"img": "milo", "text": ["In the middle of the meadow, Milo the little wizard is practicing spells. Poof! A daisy turns into a butterfly.", "\"I can make you a magic map,\" says Milo, \"but my map spell only works if you finish the rhyme. Ready?\"", "\"Twinkle, twinkle, near and ___, show this dragon where you are!\""], "choices": [["far", "meadow_yes"], ["moon", "meadow_no"], ["tree", "meadow_no"]], "gain": null}, "meadow_no": {"img": "milo", "text": ["POOF! The spell goes a little wrong, and Sparky's tail is covered in purple polka dots!", "Milo laughs and waves his wand to fix it. \"Rhyming words sound the same at the end, like star and car. Let's try once more.\""], "choices": [["Try the rhyme again", "meadow"]], "gain": null}, "meadow_yes": {"img": "milo", "text": ["\"Near and far!\" ZING! A golden map unrolls in the air, and at the top shines a tiny drawing of Dragon Hill.", "Milo also gives Sparky a little lantern. \"For dark places,\" he winks. And tucked inside the lantern, glowing softly, is a star piece!", "The map shows two ways to Dragon Hill."], "choices": [["Take the shortcut through the Crystal Cave", "cave"], ["Wave to Cosmo, who is flying by on his moon scooter", "cosmo"]], "gain": "star"}, "cave": {"img": "beep", "text": ["The Crystal Cave is dark, but Milo's lantern makes the crystals shine pink, blue and gold.", "Beep, beep... boop. In the corner sits Beep the little robot. His lights are blinking slowly. \"My battery is low,\" he beeps. \"I need a crystal with three sides and three corners to charge up.\"", "Which crystal should Sparky bring to Beep?"], "choices": [["The triangle crystal", "cave_yes"], ["The square crystal", "cave_no"], ["The circle crystal", "cave_no"]], "gain": null}, "cave_no": {"img": "beep", "text": ["Beep looks at the crystal and his screen shows a tiny question mark. \"Let's count the sides together,\" he says. \"Three sides. Three corners.\"", "Sparky takes a closer look at the crystals."], "choices": [["Try again", "cave"]], "gain": null}, "cave_yes": {"img": "beep", "text": ["BEEP BEEP! Beep's lights flash bright green. \"Fully charged! Thank you, friend!\"", "From a little door in his tummy, Beep takes out something glowing. \"I found this on the cave floor tonight.\" It is a star piece!", "Beep lights up the tunnel all the way out, and there, just ahead, is Dragon Hill."], "choices": [["Fly up Dragon Hill", "ending"]], "gain": "star"}, "cosmo": {"img": "cosmo", "text": ["\"Hello down there!\" Cosmo the little astronaut zooms down on his moon scooter.", "\"From up high I can see everything,\" he says. \"Your hill is next to a lake shaped like a heart. Follow me!\"", "Sparky flies behind Cosmo's scooter, through the cool night air, and soon he sees a heart-shaped lake shining below."], "choices": [["Fly up Dragon Hill", "ending"]], "gain": null}, "ending": {"img": "wilhelmina", "text": [], "choices": [], "gain": null}};
+const NAMES = {"sparky": "Sparky", "hazel": "Hazel", "sprinkle": "Sprinkle", "milo": "Milo", "beep": "Beep", "cosmo": "Cosmo", "wilhelmina": "Wilhelmina"};
+let stars = 0, got = {}, cur = 'start', autoRead = false;
+const $ = id => document.getElementById(id);
+function starBar(){ $('stars').innerHTML = [0,1,2].map(i => '<span class="' + (i < stars ? 'on' : 'off') + '">\u2605</span>').join(''); }
+function endingText(){
+  if (stars === 3) return {img:'wilhelmina', text:[
+    "At the bottom of Dragon Hill, Wilhelmina the fairy is waiting with her sparkly wand. \"Sparky! Everyone has been looking for you!\"",
+    "\"And look, you found all 3 star pieces!\" The pieces float out of Sparky's paws, click together, and become one shining star again.",
+    "The star stretches into a glittering bridge, all the way up to Sparky's cave. Sparky runs across it, straight into a big dragon hug from his mama and papa.",
+    "That night, the little star sleeps above Sparky's bed as his very own nightlight. And all his new friends wave goodnight from below. The End. \u2605"]};
+  return {img:'wilhelmina', text:[
+    "At the bottom of Dragon Hill, Wilhelmina the fairy is waiting with her sparkly wand. \"Sparky! Everyone has been looking for you!\"",
+    "She waves her wand, and a path of tiny lights twinkles all the way up the hill. Sparky flies home, into a big dragon hug from his mama and papa.",
+    "\"Thank you for helping me,\" Sparky yawns as he curls up in bed. The End. \u2605",
+    "You found " + stars + " of 3 star pieces. Play again and try a different path to find them all, and see the secret star ending!"]};
+}
+function say(text){ try{ speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.rate = .92; u.pitch = 1.08; speechSynthesis.speak(u);}catch(e){} }
+function show(id){
+  cur = id; const p = P[id];
+  let img = p.img, text = p.text;
+  if (id === 'ending'){ const e = endingText(); img = e.img; text = e.text; }
+  $('got').innerHTML = '';
+  if (p.gain === 'star' && !got[id]){ got[id] = 1; stars = Math.min(3, stars + 1); $('got').innerHTML = '<div class="gotstar">\u2605 You found a star piece! (' + stars + ' of 3)</div>'; }
+  starBar();
+  const im = $('img'); im.style.animation = 'none'; im.offsetHeight; im.style.animation = '';
+  im.src = img + '.webp'; im.alt = NAMES[img];
+  $('who').textContent = NAMES[img];
+  $('txt').innerHTML = text.map(t => '<p>' + t + '</p>').join('');
+  const ch = $('ch'); ch.innerHTML = '';
+  const choices = id === 'ending' ? [["Play again", 'start']] : p.choices;
+  choices.forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = c[0]; b.onclick = () => { if (c[1] === 'start') reset(); else show(c[1]); }; ch.appendChild(b); });
+  $('book').classList.toggle('end', id === 'ending');
+  if (autoRead) say(text.join(' ') + ' ' + choices.map(c => c[0]).join('. Or, '));
+  try{ window.scrollTo({top:0,behavior:'smooth'}); parent.postMessage({sparkyHeight: document.body.scrollHeight}, '*'); }catch(e){}
+}
+function reset(){ stars = 0; got = {}; show('start'); }
+$('restart').onclick = reset;
+$('read').onclick = () => { autoRead = !autoRead; $('read').classList.toggle('on', autoRead); if (autoRead){ const p = P[cur]; const t = cur === 'ending' ? endingText().text : p.text; say(t.join(' ')); } else { try{speechSynthesis.cancel();}catch(e){} } };
+if (!('speechSynthesis' in window)) $('read').style.display = 'none';
+const sky = $('sky'); for (let i = 0; i < 60; i++){ const s = document.createElement('i'); const z = Math.random()*2.5 + 1; s.style.cssText = 'left:' + Math.random()*100 + '%;top:' + Math.random()*70 + '%;width:' + z + 'px;height:' + z + 'px;animation-delay:' + Math.random()*3 + 's'; sky.appendChild(s); }
+['sparky','hazel','sprinkle','milo','beep','cosmo','wilhelmina'].forEach(n => { const i = new Image(); i.src = n + '.webp'; });
+show('start');
+</script></body></html>
