@@ -1,0 +1,96 @@
+<style>
+.wc-wrap{font-family:Georgia,serif;color:#2b3a4a;font-size:18px;line-height:1.75}
+.wc-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#2f6aa3}
+.wc-wrap h3{color:#c0573f;font-size:21px;margin:22px 0 4px}
+.wc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0}
+.wc-card{background:#eef5fb;border-radius:18px;padding:14px 16px}
+.wc-card b{display:block;color:#2f6aa3;font:700 15px Arial,sans-serif;letter-spacing:.5px}
+.wc-card b span{display:inline-block;background:#3d7bb8;color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;text-align:center;margin-right:6px}
+.wc-card p{margin:4px 0 0;font-size:16.5px;line-height:1.5}
+.wc-box{background:#f7f3ea;border-left:5px solid #3d7bb8;border-radius:12px;padding:16px 20px;margin:20px 0}
+.wc-q{background:#f7f3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.wc-q summary{cursor:pointer;color:#2f6aa3;font:600 15px Arial,sans-serif}
+.wc-cta{text-align:center;background:linear-gradient(175deg,#d7e8f7,#eef5fb 55%,#f7f3ea);border-radius:24px;padding:28px 18px;margin:34px 0}
+.wc-cta h3{margin-top:0}
+.wc-btn{display:inline-block;background:#3d7bb8;color:#fff !important;text-decoration:none !important;font:700 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 16px rgba(61,123,184,.3);margin:6px}
+.wc-btn.alt{background:#c0573f;box-shadow:0 6px 16px rgba(192,87,63,.3)}
+.wc-free{text-align:center;background:#eef5fb;border:2px dashed #b9cfe6;border-radius:22px;padding:22px 18px;margin:30px 0}
+</style>
+<div class="wc-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-water-cycle-hero.jpg" alt="Water cycle printable poster for kids with evaporation, condensation, precipitation and collection" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Where does rain come from? Why do puddles disappear on a sunny day? And where does all that water go? Kids ask the best questions, and the water cycle answers so many of them at once. In this post I'm sharing the 4 steps of the water cycle explained for kids, some fun water facts, an easy experiment you can do on your window today, and a free water cycle coloring poster.</p>
+<p>I also made a cozy printable <b>Water Cycle Poster Pack</b>, with a watercolor poster, fact cards and activities. Hazel the owl is our guide this time. She knows a lot about rainy days!</p>
+
+<h2>The Water Cycle for Kids: 4 Steps</h2>
+<p>The water cycle is the journey water takes again and again, from the ground up to the sky and back down. Water never really disappears. It just keeps moving and changing form, from liquid to gas and back again.</p>
+<div class="wc-grid">
+<div class="wc-card"><b><span>1</span>Evaporation</b><p>The Sun warms water in oceans, lakes, rivers and even puddles. The water turns into an invisible gas called water vapor and rises into the air.</p></div>
+<div class="wc-card"><b><span>2</span>Condensation</b><p>High in the sky the air is cooler. The water vapor cools down and turns back into tiny drops of water. Millions of these drops together make a cloud.</p></div>
+<div class="wc-card"><b><span>3</span>Precipitation</b><p>The tiny drops bump into each other and join. When they get too heavy to float, they fall back to Earth as rain, snow, sleet or hail.</p></div>
+<div class="wc-card"><b><span>4</span>Collection</b><p>The water gathers in oceans, lakes and rivers, or soaks into the ground as groundwater. Then the Sun warms it, and the cycle starts all over again.</p></div>
+</div>
+<div class="wc-box"><b>See it at home:</b> pour a cold drink into a glass and wait a few minutes. The little drops on the outside of the glass come from water vapor in the air. That is condensation, the same thing that makes clouds!</div>
+
+<h2>Fun Water Cycle Facts for Kids</h2>
+<ul>
+<li><b>Plants help too.</b> Water also rises from the leaves of plants. Scientists call this transpiration.</li>
+<li><b>Clouds are heavy!</b> A fluffy cloud can weigh about 1.1 million pounds, about as much as 100 elephants. It floats because its water is spread out into tiny drops over a huge space.</li>
+<li><b>Raindrops are not tear-shaped.</b> Small raindrops are round, and bigger ones get flat on the bottom, a bit like a hamburger bun.</li>
+<li><b>Most water is salty.</b> About 97 percent of the water on Earth is salty ocean water. Only a small part is fresh water we can drink.</li>
+<li><b>Very old water.</b> The water on Earth has been going around the water cycle for millions of years, so a sip of water today may hold drops that dinosaurs once drank!</li>
+</ul>
+
+<h2>What Is Inside the Water Cycle Poster Pack</h2>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-water-cycle-inside.jpg" alt="Water cycle fact cards for kids, evaporation and condensation" style="width:100%;max-width:700px;height:auto;border-radius:16px"></p>
+<ul>
+<li><b>The water cycle poster in 3 styles:</b> a sky watercolor version, a low-ink version and a color-it-yourself version.</li>
+<li><b>4 fact cards:</b> evaporation, condensation, precipitation and collection, each with a wow fact.</li>
+<li><b>Cut and paste activity:</b> kids color the 4 steps, cut them out and glue them in order.</li>
+<li><b>Label the Water Cycle:</b> a labeling page with a word bank and an answer key.</li>
+<li><b>Water Cycle in a Bag:</b> step by step instructions and an observation page for the experiment below.</li>
+<li><b>Large poster sizes:</b> A4, 11 x 17 in and 18 x 24 in, ready for a print shop.</li>
+</ul>
+<div class="wc-cta"><h3>Water Cycle Poster Pack</h3><p>A cozy science poster, fact cards and a hands-on experiment for kids ages 5 to 10.</p>
+<a class="wc-btn" href="https://payhip.com/b/LqcB2">Get the Poster Pack</a></div>
+
+<h2>Easy Experiment: Water Cycle in a Bag</h2>
+<p>This is my favorite way to show the water cycle, because kids can watch all of it happen right on the window.</p>
+<ol>
+<li>Draw a sun, a cloud and some waves on a zip-top bag with a permanent marker.</li>
+<li>Pour about 1/4 cup of water into the bag. Add a drop of blue food coloring if you like.</li>
+<li>Seal the bag tightly and tape it to a sunny window.</li>
+<li>Check it every few hours. Soon you will see drops at the top of the bag and little drips running down the sides.</li>
+</ol>
+<p><b>What is happening?</b> The Sun warms the water and it evaporates. The vapor cools at the top of the bag and condenses into drops. When the drops get heavy, they fall back down, just like rain. That is the whole water cycle in one little bag!</p>
+
+<h2>5 More Water Cycle Activities for Kids</h2>
+<h3>1. Make it rain in a jar</h3>
+<p>Fill a jar with water and top it with a layer of shaving cream for the cloud. Drip blue colored water onto the cream with a dropper. When the cloud gets too full, the color rains down into the jar. Little ones love it!</p>
+<h3>2. Chase a puddle</h3>
+<p>After a rainy day, draw around a puddle with chalk. Check it every hour and draw a new line. Where did the water go? Evaporation!</p>
+<h3>3. Be a raindrop</h3>
+<p>Ask kids to tell or draw the story of one raindrop: it falls on a mountain, rolls into a river, reaches the sea, then floats up into a cloud again. Story time and science in one.</p>
+<h3>4. Make a rain gauge</h3>
+<p>Mark lines on a clear plastic cup with a ruler and put it outside in an open spot. After it rains, check how much water you collected and write it down.</p>
+<h3>5. Order the steps</h3>
+<p>Use the cut and paste page from the pack: kids color the four steps, cut them out and glue them in the right order. It is a quick way to check what they remember.</p>
+
+<div class="wc-free"><h3 style="margin-top:0">Free Printable: Water Cycle Coloring Poster</h3>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/free-water-cycle-coloring-poster.jpg" alt="Free water cycle coloring poster for kids" style="width:100%;max-width:340px;height:auto;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.12)"></p>
+<p>Print this free color-it-yourself poster with all 4 steps of the water cycle. It is my gift to you and your little scientists.</p>
+<a class="wc-btn alt" href="https://katerinawilhelmina-collab.github.io/free-water-cycle-coloring-poster.pdf">Download the Free Coloring Poster</a>
+<p style="font-size:15px;margin-top:14px">Want a new free printable every week? <a href="https://wilhelminadigitalstudio.substack.com/subscribe">Join my free newsletter</a>.</p></div>
+
+<h2>More Science for Curious Kids</h2>
+<p>This post is part of my <b>Science and Geography for Kids</b> series. Watch a caterpillar become a butterfly in the <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_554.html">Butterfly Life Cycle for Kids</a> post, or take a trip around the Sun with <a href="https://www.wilhelminadigitalstudio.com/2026/12/asolar-system-for-kids.html">Solar System for Kids</a>. Both have a free coloring poster too.</p>
+
+<h2>Water Cycle Questions Kids Ask</h2>
+<details class="wc-q"><summary>What are the 4 steps of the water cycle?</summary><p>Evaporation, condensation, precipitation and collection.</p></details>
+<details class="wc-q"><summary>Why does a puddle disappear on a sunny day?</summary><p>The Sun warms the water and it slowly evaporates into the air as water vapor. You can't see the vapor, but the water is still there, floating up toward the clouds.</p></details>
+<details class="wc-q"><summary>Why are some clouds gray?</summary><p>Gray clouds are thick and full of water drops, so less sunlight shines through them. They are often the ones that bring rain.</p></details>
+<details class="wc-q"><summary>Does the water cycle ever stop?</summary><p>No. As long as the Sun keeps warming the Earth, water keeps moving around the cycle, day and night, all over the world.</p></details>
+<details class="wc-q"><summary>What age is the poster pack for?</summary><p>It is made for kids about 5 to 10 years old. Younger kids enjoy the coloring and cut and paste pages, and older kids love the labeling page and the experiment.</p></details>
+
+<div class="wc-cta"><h3>Ready to follow a raindrop?</h3><p>Print the poster, the fact cards and the experiment page in a few minutes.</p>
+<a class="wc-btn" href="https://payhip.com/b/LqcB2">Get the Poster Pack</a></div>
+</div>
