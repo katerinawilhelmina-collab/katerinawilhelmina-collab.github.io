@@ -1,0 +1,103 @@
+<style>
+.ss-wrap{font-family:Georgia,serif;color:#2b2f4a;font-size:18px;line-height:1.75}
+.ss-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#24305a}
+.ss-wrap h3{color:#c0573f;font-size:21px;margin:22px 0 4px}
+.ss-disc{font-size:14px;color:#7a6a80;font-style:italic;background:#f6f2fa;border-radius:10px;padding:8px 14px}
+.ss-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0}
+.ss-card{background:#f1f3fa;border-radius:18px;padding:14px 16px}
+.ss-card b{display:block;color:#24305a;font:700 15px Arial,sans-serif;letter-spacing:.5px}
+.ss-card b span{display:inline-block;background:#ffd166;color:#24305a;border-radius:50%;width:26px;height:26px;line-height:26px;text-align:center;margin-right:6px}
+.ss-card p{margin:4px 0 0;font-size:16.5px;line-height:1.5}
+.ss-box{background:#fbf6ec;border-left:5px solid #c0573f;border-radius:12px;padding:16px 20px;margin:20px 0}
+.ss-trick{text-align:center;font-size:24px;color:#24305a;background:#f1f3fa;border-radius:18px;padding:18px;margin:16px 0}
+.ss-trick b{color:#c0573f;font-size:30px}
+.ss-q{background:#fbf6ec;border-radius:14px;padding:10px 18px;margin:10px 0}
+.ss-q summary{cursor:pointer;color:#24305a;font:600 15px Arial,sans-serif}
+.ss-cta{text-align:center;background:radial-gradient(ellipse at 30% 0%,#3b4a7a,#24305a 55%,#18203f);color:#fdf6e9;border-radius:24px;padding:28px 18px;margin:34px 0}
+.ss-cta h3{color:#ffd166;margin-top:0}
+.ss-btn{display:inline-block;background:#ffd166;color:#24305a !important;text-decoration:none !important;font:700 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 16px rgba(0,0,0,.25);margin:6px}
+.ss-btn.alt{background:#fff}
+.ss-btn.dark{background:#24305a;color:#fff !important}
+.ss-free{text-align:center;background:#f1f3fa;border:2px dashed #b8c2e0;border-radius:22px;padding:22px 18px;margin:30px 0}
+</style>
+<div class="ss-wrap">
+<p class="ss-disc">This post contains an Amazon link. As an Amazon Associate I earn from qualifying purchases.</p>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-solar-system-hero.jpg" alt="Our Solar System printable poster for kids with all 8 planets" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Has your little one ever looked up at the night sky and asked, "What's out there?" That question is the perfect start to a space unit. In this post I'm sharing a simple guide to the 8 planets for kids, an easy memory trick for the planet order, six fun solar system activities you can do at home or in class, and a free coloring poster you can print today.</p>
+<p>I also made a cozy printable <b>Our Solar System Poster Pack</b>, with a beautiful planet poster, planet fact cards and activities. Cosmo, our little astronaut, is coming along for the ride!</p>
+
+<h2>The 8 Planets for Kids, in Order</h2>
+<p>Our solar system is the Sun and everything that travels around it: 8 planets, their moons, dwarf planets like Pluto, asteroids and comets. Here are the planets in order, starting with the one closest to the Sun.</p>
+<div class="ss-grid">
+<div class="ss-card"><b><span>1</span>Mercury</b><p>The smallest planet and the closest to the Sun. A year on Mercury lasts only 88 Earth days.</p></div>
+<div class="ss-card"><b><span>2</span>Venus</b><p>The hottest planet, even hotter than Mercury, because thick clouds trap the heat. It spins backwards!</p></div>
+<div class="ss-card"><b><span>3</span>Earth</b><p>Our home, and the only planet we know with living things. About 71 percent of it is covered by water.</p></div>
+<div class="ss-card"><b><span>4</span>Mars</b><p>The Red Planet. Its rusty red dust gives it its color, and it has the tallest volcano in the solar system.</p></div>
+<div class="ss-card"><b><span>5</span>Jupiter</b><p>The biggest planet. Its Great Red Spot is a giant storm that is bigger than Earth.</p></div>
+<div class="ss-card"><b><span>6</span>Saturn</b><p>Famous for its bright rings made of ice and rock. It has more moons than any other planet.</p></div>
+<div class="ss-card"><b><span>7</span>Uranus</b><p>An icy blue-green planet that is tipped over on its side, so it rolls around the Sun like a ball.</p></div>
+<div class="ss-card"><b><span>8</span>Neptune</b><p>The farthest planet, deep blue and very windy. Its winds are the fastest in the solar system.</p></div>
+</div>
+<div class="ss-box"><b>Rocky or giant?</b> The first four planets (Mercury, Venus, Earth and Mars) are small rocky planets. Jupiter and Saturn are gas giants, and Uranus and Neptune are ice giants. A fun way to remember it: small and rocky close to the Sun, big and puffy far away.</div>
+
+<h2>An Easy Trick to Remember the Planet Order</h2>
+<p>Kids love silly sentences, and this one has helped generations of children remember the planets. The first letter of each word is the first letter of a planet:</p>
+<div class="ss-trick"><b>M</b>y <b>V</b>ery <b>E</b>ducated <b>M</b>other <b>J</b>ust <b>S</b>erved <b>U</b>s <b>N</b>achos</div>
+<p>Even better: ask your kids to make up their own sentence! "My Velvet Elephant Makes Jelly Sandwiches Under Napkins" is a lot more fun to remember when they wrote it themselves. The poster pack has a page just for this, with a line for every letter.</p>
+
+<h2>What Is Inside the Solar System Poster Pack</h2>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-solar-system-inside.jpg" alt="Solar system planet fact cards for kids, Mercury and Venus" style="width:100%;max-width:700px;height:auto;border-radius:16px"></p>
+<ul>
+<li><b>The Solar System poster in 3 styles:</b> a cozy night sky version, a low-ink cream version, and a color-it-yourself version.</li>
+<li><b>8 planet fact cards:</b> type of planet, how long a day and a year last, number of moons, size, and a wow fact.</li>
+<li><b>Remember the Planet Order page,</b> plus space to write your own silly sentence.</li>
+<li><b>Cut and paste activity:</b> color the planets, cut them out and glue them in order.</li>
+<li><b>Large poster sizes:</b> A4, 11 x 17 in and 18 x 24 in, so you can print a big poster at a print shop.</li>
+</ul>
+<div class="ss-cta"><h3>Our Solar System Poster Pack</h3><p>A cozy space poster, planet fact cards and activities for kids ages 5 to 10.</p>
+<a class="ss-btn" href="https://katerinawilhelmina.gumroad.com/l/solar-system-poster-kids">Get the Poster Pack</a> <a class="ss-btn alt" href="https://payhip.com/b/Zomlw">Buy on Payhip</a></div>
+
+<h2>6 Fun Solar System Activities for Kids</h2>
+<h3>1. Take a planet walk</h3>
+<p>Space is huge, and a walk helps kids feel it. Put a ball for the Sun at one end of your hallway or backyard. Then place the planets along the way: the four rocky planets very close to the Sun, and the giants far, far away. Kids are always amazed at how much empty space there is past Mars!</p>
+<h3>2. Build planets from the fruit bowl</h3>
+<p>Compare planet sizes with food. If Earth were a pea, Mars would be a peppercorn, Neptune and Uranus would be about the size of a lime, Saturn a small orange, and Jupiter a grapefruit. Line them up on the table, then eat the evidence.</p>
+<h3>3. Make a paper plate Saturn</h3>
+<p>Paint a small paper plate yellow for Saturn and cut a ring from a bigger plate. Slide the ring around the planet and hang it from the ceiling. Add glitter if you are brave!</p>
+<h3>4. Play "Guess the Planet"</h3>
+<p>Print the planet fact cards, read one clue at a time and let kids guess. "I have the biggest storm in the solar system..." Jupiter! This works great as a quick classroom game or a car ride game.</p>
+<h3>5. Spot a planet in the night sky</h3>
+<p>Some planets are easy to see without a telescope. Venus and Jupiter often look like very bright stars that don't twinkle. Look up together on a clear evening and talk about which planet it could be. A free sky app can help you check.</p>
+<h3>6. Color and order the planets</h3>
+<p>Use the cut and paste page from the pack: kids color the 8 planets, cut them out and glue each one on its number. It's a simple way to check the planet order, and little hands love the cutting part.</p>
+
+<div class="ss-free"><h3 style="margin-top:0">Free Printable: Solar System Coloring Poster</h3>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/free-solar-system-coloring-poster.jpg" alt="Free solar system coloring poster for kids" style="width:100%;max-width:340px;height:auto;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.12)"></p>
+<p>Print this free color-it-yourself poster with all 8 planets and their facts. It is my gift to you and your little astronauts.</p>
+<a class="ss-btn dark" href="https://katerinawilhelmina-collab.github.io/free-solar-system-coloring-poster.pdf">Download the Free Coloring Poster</a>
+<p style="font-size:15px;margin-top:14px">Want a new free printable every week? <a href="https://wilhelminadigitalstudio.substack.com/subscribe">Join my free newsletter</a>.</p></div>
+
+<h2>Ways to Use the Poster</h2>
+<ul>
+<li><b>Homeschool:</b> put it up at the start of your space unit and add one planet fact card each day.</li>
+<li><b>Classroom:</b> print the 18 x 24 in version for your science corner, and use the cut and paste page as an exit activity.</li>
+<li><b>Kids rooms:</b> the night sky poster looks lovely in a frame, especially next to a glow-in-the-dark star ceiling.</li>
+<li><b>Busy bags:</b> the fact cards and the planet order page are perfect for quiet time or travel.</li>
+</ul>
+
+<h2>Want More Space Facts?</h2>
+<p>If your kids love "Did you know?" facts, my book <b>Weird and Wacky Fun Facts for Kids</b> has a whole chapter on outer space, plus facts about the human body, animals, food and more, and a Fact or Fake quiz at the end.</p>
+<p style="text-align:center"><a class="ss-btn dark" href="https://www.amazon.com/dp/B0HY17CMZ8?tag=wilhelminastu-20" rel="nofollow sponsored">See Weird and Wacky Fun Facts on Amazon</a></p>
+<p>And if your little traveler would rather stay on Earth for now, take a look at my <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_330.html">Let's Travel Around the World</a> bundle, with 10 printable country studies for kids.</p>
+
+<h2>Solar System Questions Kids Ask</h2>
+<details class="ss-q"><summary>How many planets are in our solar system?</summary><p>There are 8 planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.</p></details>
+<details class="ss-q"><summary>Why is Pluto not a planet anymore?</summary><p>In 2006, astronomers decided that a planet must clear its path around the Sun of other objects. Pluto shares its neighborhood with many icy objects, so it is now called a dwarf planet.</p></details>
+<details class="ss-q"><summary>Which planet is the hottest?</summary><p>Venus. It is not the closest to the Sun, but its thick clouds trap heat like a blanket, so it is even hotter than Mercury.</p></details>
+<details class="ss-q"><summary>Which planet has the most moons?</summary><p>Saturn. Scientists keep finding new small moons, and Saturn has more than 270 known moons, more than any other planet.</p></details>
+<details class="ss-q"><summary>What age is the poster pack for?</summary><p>It is made for kids about 5 to 10 years old. Younger kids enjoy the coloring and cut and paste pages, and older kids love the fact cards.</p></details>
+
+<div class="ss-cta"><h3>Ready for a trip around the Sun?</h3><p>Print the poster, the planet fact cards and the activities in a few minutes.</p>
+<a class="ss-btn" href="https://katerinawilhelmina.gumroad.com/l/solar-system-poster-kids">Get the Poster Pack</a> <a class="ss-btn alt" href="https://payhip.com/b/Zomlw">Buy on Payhip</a></div>
+<p class="ss-disc">As an Amazon Associate I earn from qualifying purchases.</p>
+</div>
