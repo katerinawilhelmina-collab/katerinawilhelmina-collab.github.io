@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hazel and the Lost Story Pages! An Interactive Story for Kids</title>
+<meta name="description" content="A free choose-your-path story for kids ages 4 to 8. Help Hazel the little owl find the lost pages of her storybook, with Sparky, Sprinkle, Milo, Beep, Cosmo and Wilhelmina.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:Lora,Georgia,serif;color:#2f3346;background:linear-gradient(175deg,#1f2a4d 0%,#3a3f73 38%,#8b7fb8 75%,#f3d9c9 100%);min-height:100vh;display:flex;justify-content:center;padding:18px 12px 30px}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.sky i{position:absolute;border-radius:50%;background:#fff8dc;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+.book{position:relative;z-index:1;width:100%;max-width:640px;background:#fffaf2;border-radius:28px;box-shadow:0 18px 50px rgba(20,20,60,.35);overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#f6ecdf;font:600 13px Poppins,Arial,sans-serif;letter-spacing:.08em;color:#8a6d55}
+.stars{font-size:22px;letter-spacing:4px}
+.stars .on{color:#f2b92a;text-shadow:0 0 8px rgba(242,185,42,.8)}
+.stars .off{color:#d9cbb8;filter:grayscale(1);opacity:.35}
+.pic{height:230px;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(circle at 50% 70%,#fde9d4 0%,#f7efe6 55%,#fffaf2 75%)}
+.pic img{max-height:215px;max-width:80%;filter:drop-shadow(0 8px 12px rgba(90,60,40,.18));animation:pop .5s ease}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.who{text-align:center;font:700 12px Poppins,Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#c0573f;margin-top:10px}
+.txt{padding:6px 26px 4px;font-size:20px;line-height:1.6}
+.txt p{margin:12px 0}
+.ch{padding:8px 22px 22px;display:flex;flex-direction:column;gap:10px}
+.ch button{font:600 17px Poppins,Arial,sans-serif;color:#fff;background:#6f5aa8;border:0;border-radius:18px;padding:14px 18px;text-align:left;cursor:pointer;box-shadow:0 5px 0 #4e3d80;transition:transform .1s}
+.ch button:nth-child(2){background:#3d8f8a;box-shadow:0 5px 0 #2a6662}
+.ch button:nth-child(3){background:#c0573f;box-shadow:0 5px 0 #8f3d2b}
+.ch button:active{transform:translateY(3px);box-shadow:0 2px 0 #4e3d80}
+.ch button:before{content:"\2726  "}
+.bar{display:flex;gap:8px;justify-content:center;padding:0 0 18px}
+.bar button{font:600 13px Poppins,Arial,sans-serif;background:#f1e6d8;color:#7a5f48;border:0;border-radius:30px;padding:9px 16px;cursor:pointer}
+.bar button.on{background:#f2b92a;color:#3a2a10}
+.foot{text-align:center;font:500 12px Poppins,Arial,sans-serif;letter-spacing:.15em;color:#a08a74;padding:0 0 16px}
+.foot a{color:#a08a74}
+.gotstar{margin:10px 26px 0;background:#fff3c4;border:2px dashed #f2b92a;border-radius:16px;padding:10px 14px;font:600 15px Poppins,Arial,sans-serif;color:#7a5a10;text-align:center;animation:pop .6s ease}
+.end{background:linear-gradient(175deg,#fdf0d5,#f6e2f4)}
+@media(max-width:480px){.txt{font-size:18px;padding:4px 18px}.pic{height:190px}.pic img{max-height:180px}}
+</style></head><body>
+<div class="sky" id="sky"></div>
+<div class="book" id="book">
+ <div class="top"><span>HAZEL AND THE LOST STORY PAGES</span><span class="stars" id="stars"></span></div>
+ <div class="pic"><img id="img" alt=""></div>
+ <div class="who" id="who"></div>
+ <div id="got"></div>
+ <div class="txt" id="txt"></div>
+ <div class="ch" id="ch"></div>
+ <div class="bar"><button id="read" type="button">&#128264; Read to me</button><button id="restart" type="button">&#8635; Start over</button></div>
+ <div class="foot">A Wilhelmina Digital Studio story &middot; <a href="https://www.wilhelminadigitalstudio.com/" target="_top">wilhelminadigitalstudio.com</a></div>
+</div>
+<script>
+const P = {"start": {"img": "hazel", "text": ["This is Hazel, a little owl with round glasses who loves books more than anything. Every full moon, she reads a story to all her friends at the Moonlight Library.", "But tonight, just before storytime, a big gust of wind blew through the window. WHOOSH! Three pages flew out of Hazel's favorite storybook and floated away into the night.", "\"Oh no! The story won't make sense without them,\" says Hazel. \"Will you help me find my lost pages?\""], "choices": [["Follow the wind up Windy Hill", "hill"], ["Look down by the Lily Pond", "pond"]], "gain": null}, "hill": {"img": "sparky", "text": ["On top of Windy Hill, Sparky the little dragon is watching the stars. \"Hazel! I saw a page fly by,\" he says. \"It got stuck at the very top of the tallest tree.\"", "\"I can fly up to get it,\" says Sparky, \"but then I have to come back. What is the opposite of up?\""], "choices": [["Down", "hill_yes"], ["Over", "hill_no"], ["Fast", "hill_no"]], "gain": null}, "hill_no": {"img": "sparky", "text": ["Sparky tilts his head. \"Hmm, opposites are words that mean the very different thing, like hot and cold, or big and little.\"", "\"If I go up the tree, which way do I come back?\""], "choices": [["Try again", "hill"]], "gain": null}, "hill_yes": {"img": "sparky", "text": ["\"Down! Of course!\" Sparky flaps up, up, up to the treetop and then glides down, down, down, holding the page gently in his claws.", "Hazel hugs the page. It is page one, where the story begins!", "\"Good luck finding the others,\" says Sparky, and Hazel flies on toward the glowing windows of Milo's little tower."], "choices": [["Fly to Milo's tower", "milo"]], "gain": "star"}, "pond": {"img": "sprinkle", "text": ["The Lily Pond is full of frogs singing ribbit, ribbit. Sprinkle the unicorn is splashing her hooves at the water's edge.", "\"I saw your page land on the pond!\" she says. \"It is resting on something that starts with the letter B. Can you find it?\""], "choices": [["A little boat", "pond_yes"], ["A lily pad", "pond_no"], ["A frog", "pond_no"]], "gain": null}, "pond_no": {"img": "sprinkle", "text": ["Sprinkle giggles. \"Close! Let's say the sound of B together: b, b, b. Like ball, bear and banana.\"", "\"Which thing on the pond starts with that sound?\""], "choices": [["Try again", "pond"]], "gain": null}, "pond_yes": {"img": "sprinkle", "text": ["\"B, b, boat!\" Sprinkle wades out and gently brings back the little toy boat. On its sail is the lost page, only a tiny bit wet.", "It is page one, where the story begins! Hazel dries it with a flap of her soft wings.", "\"Milo might help with the next one,\" says Sprinkle, pointing to a little tower with glowing windows."], "choices": [["Fly to Milo's tower", "milo"]], "gain": "star"}, "milo": {"img": "milo", "text": ["Milo the little wizard is sitting in his tower, holding a page. \"Hazel! This flew in through my window,\" he says, \"but a spell went wrong and mixed up the pictures!\"", "The page shows a little owl getting ready for bed: brushing her beak, putting on pajamas and falling asleep. \"Which picture should come last?\""], "choices": [["Falling asleep", "milo_yes"], ["Brushing her beak", "milo_no"], ["Putting on pajamas", "milo_no"]], "gain": null}, "milo_no": {"img": "milo", "text": ["POOF! Milo's hat turns into a teapot! He laughs and fixes it with a wave of his wand.", "\"Let's think about bedtime,\" he says. \"What do you do at the very, very end, after everything else?\""], "choices": [["Try again", "milo"]], "gain": null}, "milo_yes": {"img": "milo", "text": ["\"Falling asleep comes last!\" ZING! The pictures jump back into the right order.", "Milo hands Hazel the page. It is page two, the middle of the story!", "\"One page is still missing,\" says Milo, looking at his magic map. \"I see a light at the Lighthouse, and I see Cosmo flying overhead.\""], "choices": [["Visit Beep at the Lighthouse", "beep"], ["Wave to Cosmo", "cosmo"]], "gain": "star"}, "beep": {"img": "beep", "text": ["At the Lighthouse, Beep the little robot is tidying his bookshelf. Beep, boop! \"A page landed on my shelf,\" he says, \"but it is hiding between my books.\"", "\"To find it, I need to know how many books I have. There are 2 red books and 3 blue books. How many books is that altogether?\""], "choices": [["5 books", "beep_yes"], ["4 books", "beep_no"], ["6 books", "beep_no"]], "gain": null}, "beep_no": {"img": "beep", "text": ["Beep's screen shows a tiny question mark. \"Let's count together,\" he beeps. \"Red books: one, two. Blue books: three, four, five...\"", "\"Now try again!\""], "choices": [["Try again", "beep"]], "gain": null}, "beep_yes": {"img": "beep", "text": ["BEEP BEEP! \"5 books! Correct!\" Beep slides out the page that was hiding behind the fifth book.", "It is the last page, where the story ends! Now Hazel has the whole story again.", "The Lighthouse beam swings around and lights up the path to the Moonlight Library."], "choices": [["Fly to the Moonlight Library", "ending"]], "gain": "star"}, "cosmo": {"img": "cosmo", "text": ["\"Hi, Hazel!\" Cosmo zooms down on his moon scooter. \"I'm on my way to storytime too! Hop on, it's faster.\"", "Hazel holds on tight to her pages, and whoosh, they fly over the treetops. Soon the glowing windows of the Moonlight Library appear below."], "choices": [["Land at the Moonlight Library", "ending"]], "gain": null}, "ending": {"img": "wilhelmina", "text": [], "choices": [], "gain": null}};
+const NAMES = {"sparky": "Sparky", "hazel": "Hazel", "sprinkle": "Sprinkle", "milo": "Milo", "beep": "Beep", "cosmo": "Cosmo", "wilhelmina": "Wilhelmina"};
+const CFG = {"title": "Hazel and the Lost Story Pages", "desc": "A free choose-your-path story for kids ages 4 to 8. Help Hazel the little owl find the lost pages of her storybook, with Sparky, Sprinkle, Milo, Beep, Cosmo and Wilhelmina.", "icon": "\ud83d\udcd6", "foundText": "You found a lost page!", "endImg": "wilhelmina", "endBest": ["At the Moonlight Library, Wilhelmina the fairy has lit a hundred tiny candles. All of Hazel's friends are sitting on soft cushions, waiting.", "\"You found all 3 pages!\" says Wilhelmina, and she taps the storybook with her wand. The pages fly back into their places and the book sparkles like new.", "Hazel opens it and reads the whole story, from the very first page to the very last. Everyone listens, and at the end, everyone claps.", "\"The best stories,\" says Hazel happily, \"are the ones we share with friends.\" The End. \ud83d\udcd6"], "endOk": ["At the Moonlight Library, Wilhelmina the fairy has lit a hundred tiny candles. All of Hazel's friends are sitting on soft cushions, waiting.", "One page is still missing, so Wilhelmina waves her wand and the friends help Hazel make up the missing part together. It turns out to be the funniest part of all!", "\"The best stories,\" says Hazel happily, \"are the ones we share with friends.\" The End. \ud83d\udcd6", "You found {n} of 3 lost pages. Play again and try a different path to find them all, and hear the whole story!"]};
+const ICON = CFG.icon;
+let stars = 0, got = {}, cur = 'start', autoRead = false;
+const $ = id => document.getElementById(id);
+function starBar(){ $('stars').innerHTML = [0,1,2].map(i => '<span class="' + (i < stars ? 'on' : 'off') + '">' + ICON + '</span>').join(''); }
+function endingText(){ return stars === 3 ? {img: CFG.endImg, text: CFG.endBest} : {img: CFG.endImg, text: CFG.endOk.map(t => t.replace('{n}', stars))}; }
+function say(text){ try{ speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.rate = .92; u.pitch = 1.08; speechSynthesis.speak(u);}catch(e){} }
+function show(id){
+  cur = id; const p = P[id];
+  let img = p.img, text = p.text;
+  if (id === 'ending'){ const e = endingText(); img = e.img; text = e.text; }
+  $('got').innerHTML = '';
+  if (p.gain === 'star' && !got[id]){ got[id] = 1; stars = Math.min(3, stars + 1); $('got').innerHTML = '<div class="gotstar">' + ICON + ' ' + CFG.foundText + ' (' + stars + ' of 3)</div>'; }
+  starBar();
+  const im = $('img'); im.style.animation = 'none'; im.offsetHeight; im.style.animation = '';
+  im.src = img + '.webp'; im.alt = NAMES[img];
+  $('who').textContent = NAMES[img];
+  $('txt').innerHTML = text.map(t => '<p>' + t + '</p>').join('');
+  const ch = $('ch'); ch.innerHTML = '';
+  const choices = id === 'ending' ? [["Play again", 'start']] : p.choices;
+  choices.forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = c[0]; b.onclick = () => { if (c[1] === 'start') reset(); else show(c[1]); }; ch.appendChild(b); });
+  $('book').classList.toggle('end', id === 'ending');
+  if (autoRead) say(text.join(' ') + ' ' + choices.map(c => c[0]).join('. Or, '));
+  try{ window.scrollTo({top:0,behavior:'smooth'}); parent.postMessage({storyHeight: document.body.scrollHeight}, '*'); }catch(e){}
+}
+function reset(){ stars = 0; got = {}; show('start'); }
+$('restart').onclick = reset;
+$('read').onclick = () => { autoRead = !autoRead; $('read').classList.toggle('on', autoRead); if (autoRead){ const p = P[cur]; const t = cur === 'ending' ? endingText().text : p.text; say(t.join(' ')); } else { try{speechSynthesis.cancel();}catch(e){} } };
+if (!('speechSynthesis' in window)) $('read').style.display = 'none';
+const sky = $('sky'); for (let i = 0; i < 60; i++){ const s = document.createElement('i'); const z = Math.random()*2.5 + 1; s.style.cssText = 'left:' + Math.random()*100 + '%;top:' + Math.random()*70 + '%;width:' + z + 'px;height:' + z + 'px;animation-delay:' + Math.random()*3 + 's'; sky.appendChild(s); }
+['sparky','hazel','sprinkle','milo','beep','cosmo','wilhelmina'].forEach(n => { const i = new Image(); i.src = n + '.webp'; });
+show('start');
+</script></body></html>

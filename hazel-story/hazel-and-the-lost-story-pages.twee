@@ -1,0 +1,174 @@
+:: StoryTitle
+Hazel and the Lost Story Pages
+
+:: StoryData
+{
+ "ifid": "B98A8775-D0B9-4E9D-9930-466EB7785EF4",
+ "format": "SugarCube",
+ "format-version": "2.36.1",
+ "start": "start"
+}
+
+:: StoryInit
+<<set $found to 0>>
+
+:: start
+[img["hazel.webp"]]
+
+This is Hazel, a little owl with round glasses who loves books more than anything. Every full moon, she reads a story to all her friends at the Moonlight Library.
+
+But tonight, just before storytime, a big gust of wind blew through the window. WHOOSH! Three pages flew out of Hazel's favorite storybook and floated away into the night.
+
+"Oh no! The story won't make sense without them," says Hazel. "Will you help me find my lost pages?"
+
+[[Follow the wind up Windy Hill|hill]]
+[[Look down by the Lily Pond|pond]]
+
+:: hill
+[img["sparky.webp"]]
+
+On top of Windy Hill, Sparky the little dragon is watching the stars. "Hazel! I saw a page fly by," he says. "It got stuck at the very top of the tallest tree."
+
+"I can fly up to get it," says Sparky, "but then I have to come back. What is the opposite of up?"
+
+[[Down|hill_yes]]
+[[Over|hill_no]]
+[[Fast|hill_no]]
+
+:: hill_no
+[img["sparky.webp"]]
+
+Sparky tilts his head. "Hmm, opposites are words that mean the very different thing, like hot and cold, or big and little."
+
+"If I go up the tree, which way do I come back?"
+
+[[Try again|hill]]
+
+:: hill_yes
+[img["sparky.webp"]]
+
+<<set $found to $found + 1>>📖 You found a lost page! (<<print $found>> of 3)
+
+"Down! Of course!" Sparky flaps up, up, up to the treetop and then glides down, down, down, holding the page gently in his claws.
+
+Hazel hugs the page. It is page one, where the story begins!
+
+"Good luck finding the others," says Sparky, and Hazel flies on toward the glowing windows of Milo's little tower.
+
+[[Fly to Milo's tower|milo]]
+
+:: pond
+[img["sprinkle.webp"]]
+
+The Lily Pond is full of frogs singing ribbit, ribbit. Sprinkle the unicorn is splashing her hooves at the water's edge.
+
+"I saw your page land on the pond!" she says. "It is resting on something that starts with the letter B. Can you find it?"
+
+[[A little boat|pond_yes]]
+[[A lily pad|pond_no]]
+[[A frog|pond_no]]
+
+:: pond_no
+[img["sprinkle.webp"]]
+
+Sprinkle giggles. "Close! Let's say the sound of B together: b, b, b. Like ball, bear and banana."
+
+"Which thing on the pond starts with that sound?"
+
+[[Try again|pond]]
+
+:: pond_yes
+[img["sprinkle.webp"]]
+
+<<set $found to $found + 1>>📖 You found a lost page! (<<print $found>> of 3)
+
+"B, b, boat!" Sprinkle wades out and gently brings back the little toy boat. On its sail is the lost page, only a tiny bit wet.
+
+It is page one, where the story begins! Hazel dries it with a flap of her soft wings.
+
+"Milo might help with the next one," says Sprinkle, pointing to a little tower with glowing windows.
+
+[[Fly to Milo's tower|milo]]
+
+:: milo
+[img["milo.webp"]]
+
+Milo the little wizard is sitting in his tower, holding a page. "Hazel! This flew in through my window," he says, "but a spell went wrong and mixed up the pictures!"
+
+The page shows a little owl getting ready for bed: brushing her beak, putting on pajamas and falling asleep. "Which picture should come last?"
+
+[[Falling asleep|milo_yes]]
+[[Brushing her beak|milo_no]]
+[[Putting on pajamas|milo_no]]
+
+:: milo_no
+[img["milo.webp"]]
+
+POOF! Milo's hat turns into a teapot! He laughs and fixes it with a wave of his wand.
+
+"Let's think about bedtime," he says. "What do you do at the very, very end, after everything else?"
+
+[[Try again|milo]]
+
+:: milo_yes
+[img["milo.webp"]]
+
+<<set $found to $found + 1>>📖 You found a lost page! (<<print $found>> of 3)
+
+"Falling asleep comes last!" ZING! The pictures jump back into the right order.
+
+Milo hands Hazel the page. It is page two, the middle of the story!
+
+"One page is still missing," says Milo, looking at his magic map. "I see a light at the Lighthouse, and I see Cosmo flying overhead."
+
+[[Visit Beep at the Lighthouse|beep]]
+[[Wave to Cosmo|cosmo]]
+
+:: beep
+[img["beep.webp"]]
+
+At the Lighthouse, Beep the little robot is tidying his bookshelf. Beep, boop! "A page landed on my shelf," he says, "but it is hiding between my books."
+
+"To find it, I need to know how many books I have. There are 2 red books and 3 blue books. How many books is that altogether?"
+
+[[5 books|beep_yes]]
+[[4 books|beep_no]]
+[[6 books|beep_no]]
+
+:: beep_no
+[img["beep.webp"]]
+
+Beep's screen shows a tiny question mark. "Let's count together," he beeps. "Red books: one, two. Blue books: three, four, five..."
+
+"Now try again!"
+
+[[Try again|beep]]
+
+:: beep_yes
+[img["beep.webp"]]
+
+<<set $found to $found + 1>>📖 You found a lost page! (<<print $found>> of 3)
+
+BEEP BEEP! "5 books! Correct!" Beep slides out the page that was hiding behind the fifth book.
+
+It is the last page, where the story ends! Now Hazel has the whole story again.
+
+The Lighthouse beam swings around and lights up the path to the Moonlight Library.
+
+[[Fly to the Moonlight Library|ending]]
+
+:: cosmo
+[img["cosmo.webp"]]
+
+"Hi, Hazel!" Cosmo zooms down on his moon scooter. "I'm on my way to storytime too! Hop on, it's faster."
+
+Hazel holds on tight to her pages, and whoosh, they fly over the treetops. Soon the glowing windows of the Moonlight Library appear below.
+
+[[Land at the Moonlight Library|ending]]
+
+:: ending
+[img["wilhelmina.webp"]]
+
+<<if $found is 3>>At the Moonlight Library, Wilhelmina the fairy has lit a hundred tiny candles. All of Hazel's friends are sitting on soft cushions, waiting. "You found all 3 pages!" says Wilhelmina, and she taps the storybook with her wand. The pages fly back into their places and the book sparkles like new. Hazel opens it and reads the whole story, from the very first page to the very last. Everyone listens, and at the end, everyone claps. "The best stories," says Hazel happily, "are the ones we share with friends." The End. 📖<<else>>At the Moonlight Library, Wilhelmina the fairy has lit a hundred tiny candles. All of Hazel's friends are sitting on soft cushions, waiting. One page is still missing, so Wilhelmina waves her wand and the friends help Hazel make up the missing part together. It turns out to be the funniest part of all! "The best stories," says Hazel happily, "are the ones we share with friends." The End. 📖 You found <<print $found>> of 3 lost pages. Play again and try a different path to find them all, and hear the whole story!<</if>>
+
+[[Play again|start][$found to 0]]
