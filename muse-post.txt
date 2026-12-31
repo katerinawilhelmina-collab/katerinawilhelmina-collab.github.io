@@ -1,0 +1,161 @@
+<style>
+.mp-wrap{font-family:Georgia,serif;color:#4a2c45;font-size:18px;line-height:1.75}
+.mp-wrap h2{font-family:'Gilda Display',Georgia,serif;color:#6e3c82;font-size:30px;margin:34px 0 10px}
+.mp-wrap h3{color:#3f8f7d;font-size:22px;margin:24px 0 8px}
+.mp-box{background:#fbf1f5;border-left:5px solid #c98aa8;border-radius:12px;padding:16px 20px;margin:20px 0}
+.mp-tip{background:#eef8f4;border-left:5px solid #3f8f7d;border-radius:12px;padding:16px 20px;margin:20px 0}
+.mp-wrap table{border-collapse:collapse;width:100%;margin:16px 0;font-size:16px}
+.mp-wrap th,.mp-wrap td{border:1px solid #ead7e1;padding:10px;text-align:left;vertical-align:top}
+.mp-wrap th{background:#fbe3ea;color:#7a2f5a}
+.mp-cta{text-align:center;background:linear-gradient(135deg,#fde7ef,#f3e9fb 55%,#e4f5ef);border-radius:24px;padding:26px 18px;margin:34px 0}
+.mp-btn{display:inline-block;background:#6e3c82;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 34px;border-radius:40px;box-shadow:0 6px 14px rgba(110,60,130,.3);margin:6px}
+.mp-btn.mint{background:#3f8f7d;box-shadow:0 6px 14px rgba(63,143,125,.3)}
+</style>
+<div class="mp-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-muse-pomelli-hero.jpg" alt="Meta Muse vs Google Pomelli for small creators" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+
+<p>I wish someone had told me this before I tried both: <b>Meta Muse and Google Pomelli are not really competitors.</b> Everyone online puts them side by side because they are both new, both free to start and both made by giant tech companies. But after using them for my own small printables business, I can tell you they do two very different jobs. One thinks and plans with you. The other makes pretty, on-brand marketing images for you.</p>
+
+<p>In this honest comparison I will explain what each tool is, how I actually used them, what they are good at, what to be careful about, and which one I would open first depending on what you need this week.</p>
+
+<!--more-->
+
+<div class="mp-box"><b>Quick answer:</b> If you need <b>ideas, a plan or help with tasks</b>, start with Muse. If you need <b>social media images that match your brand</b>, start with Pomelli. Most small creators will get the best results by using them together: Muse for the strategy, Pomelli for the visuals.</div>
+
+<h2>What Is Meta Muse?</h2>
+
+<p>Muse is Meta's new personal AI agent, launched in September 2026. Meta's big idea is that Muse is not just a chatbot that answers questions. You give it a job, and it works on that job for you. You talk to it just like you message a friend, either in the Muse app, on the web or directly inside WhatsApp.</p>
+
+<p>What makes it different from a normal chatbot:</p>
+<ul>
+<li><b>It can keep working after you close the app.</b> For longer tasks, it comes back when something changes or when it needs your approval.</li>
+<li><b>It asks before big actions.</b> Meta says Muse checks with you before things like sending an email or making a purchase.</li>
+<li><b>It can connect to your apps.</b> You can link services like email and calendars, so it can help with real tasks, not only advice.</li>
+<li><b>It remembers.</b> It keeps details you mention, so you do not have to explain your business from zero every time.</li>
+</ul>
+
+<p>Muse is free to download, with in-app purchases, and you must be 18 or older to use it.</p>
+
+<h2>What Is Google Pomelli?</h2>
+
+<p>Pomelli is a free AI marketing experiment from Google Labs, made together with Google DeepMind. You give it your website address, and it studies your brand: your colors, fonts, tagline, values and tone of voice. Then it uses that profile to create ready-to-post marketing images, styled product photos, short animations and even a simple brand book.</p>
+
+<p>I already wrote a full step-by-step guide with screenshots of what Pomelli made for my own blog: <a href="https://www.wilhelminadigitalstudio.com/2026/12/google-pomelli-for-creators.html">Google Pomelli for Creators: How I Use It Plus 10 Free Hacks That Save Hours</a>. If you are mostly curious about Pomelli, start there.</p>
+
+<h2>Muse vs Pomelli at a Glance</h2>
+
+<table>
+<tr><th></th><th>Meta Muse</th><th>Google Pomelli</th></tr>
+<tr><td><b>What it is</b></td><td>A personal AI agent that plans and does tasks</td><td>An AI marketing tool that makes on-brand visuals</td></tr>
+<tr><td><b>Best for</b></td><td>Ideas, strategy, research, to-do tasks</td><td>Social posts, product photos, campaign images</td></tr>
+<tr><td><b>How you use it</b></td><td>Chat in the app, on the web or in WhatsApp</td><td>Web app: type your website, pick a campaign</td></tr>
+<tr><td><b>What you get</b></td><td>Answers, plans, drafts and finished tasks</td><td>Images, short animations, a brand book</td></tr>
+<tr><td><b>Price</b></td><td>Free to start, with in-app purchases</td><td>Free experiment, with a generation limit</td></tr>
+<tr><td><b>Learns your brand from</b></td><td>Your conversations and connected apps</td><td>Your website</td></tr>
+<tr><td><b>Watch out for</b></td><td>How much access you give it</td><td>Double-check every image and every word</td></tr>
+</table>
+
+<h2>How I Used Muse in My Business</h2>
+
+<p>I opened a Muse account in December, out of curiosity and because I kept seeing ads for it everywhere. I did not want to test it with silly questions, so I gave it a real problem I had: <b>how to get more subscribers on my Substack.</b></p>
+
+<p>I explained what I make: cozy printables, kids activities and my "Let's Travel" country packs for kids. Muse suggested something I had not thought about: instead of random posts, a weekly series called <b>"Take Your Kids to [Country] This Week"</b>. Each post would have a little story, a free printable and a small link to the full product. It also suggested that my Substack description should match my Pinterest bio, so people recognize me everywhere.</p>
+
+<p>I liked the idea so much that I went with it. My weekly country posts are now part of my Substack plan.</p>
+
+<p>Then I asked Muse to look at my blog, too. Following its advice, I made three small changes. I added the line "Cozy printables for families and teachers" to my homepage welcome, so new visitors know right away who my printables are for. I moved my kids and holidays section to the top of my "What brings you here today?" menu. And I turned my free gift into "A Free Printable Trip Every Week", which leads straight to my Substack.</p>
+
+<p>It also suggested something I would never have thought of on my own: sharing other people's helpful articles on Flipboard, about three for every one of my own, so my magazines feel useful and not salesy. I tried it the same day.</p>
+
+<div class="mp-tip"><b>What I learned:</b> Muse was most useful when I treated it like a business friend I could think out loud with. The more I told it about my real products and my real readers, the better its ideas became. Short, vague questions gave short, vague answers.</div>
+
+<h2>How I Used Pomelli in My Business</h2>
+
+<p>With Pomelli the experience was completely different. There was almost no conversation. I typed in my blog address, and a few moments later Pomelli showed me a profile of my brand, with my soft cream and brown colors, my fonts and a tagline that honestly sounded like me. Then it made campaign images I could edit and download.</p>
+
+<p>It felt like having a little design assistant who already knows your style. But just like Pomelli itself reminds you on screen, it can make mistakes, so I treat everything it makes as a first draft and check it carefully before posting. You can see all the real results in my <a href="https://www.wilhelminadigitalstudio.com/2026/12/google-pomelli-for-creators.html">Pomelli guide</a>.</p>
+
+<h2>What Each Tool Is Best At</h2>
+
+<h3>Choose Muse when you need to...</h3>
+<ul>
+<li>Brainstorm a new product, series or blog article</li>
+<li>Plan a launch week or a content calendar</li>
+<li>Find a fresh angle for an old product</li>
+<li>Research a topic before you write about it</li>
+<li>Get help with small online tasks, with your approval</li>
+</ul>
+
+<h3>Choose Pomelli when you need to...</h3>
+<ul>
+<li>Make a set of social media images quickly</li>
+<li>Turn one plain product photo into styled photos</li>
+<li>Keep every post in the same colors and fonts</li>
+<li>Create a short animated version of an image</li>
+<li>See your brand the way a designer would describe it</li>
+</ul>
+
+<h2>Pros and Cons (Honestly)</h2>
+
+<h3>Meta Muse</h3>
+<ul>
+<li><b>Pros:</b> very easy to talk to, gives real business ideas, can remember your business, works in WhatsApp too, can do tasks and not only give advice.</li>
+<li><b>Cons:</b> it asks for a lot of access to your personal apps and data, so you need to think about privacy. Some websites may block it from doing tasks. And like every AI, its ideas still need your own judgment.</li>
+</ul>
+
+<h3>Google Pomelli</h3>
+<ul>
+<li><b>Pros:</b> learns your brand from your website in minutes, makes ready-to-post images, completely free while it is an experiment, no design skills needed.</li>
+<li><b>Cons:</b> it is still an experiment, so features and limits can change. It works in English only. The images need checking, especially if they show your real products.</li>
+</ul>
+
+<div class="mp-box"><b>A friendly privacy tip:</b> with any AI agent, start small. Connect only what a task really needs, read what it asks permission for, and never let it send messages or buy anything without your final OK. You can always give it more access later, once you trust how it works.</div>
+
+<h2>How to Use Muse and Pomelli Together</h2>
+
+<p>This is the workflow I would recommend to any small creator who sells printables, planners, print on demand designs or books:</p>
+<ol>
+<li><b>Plan with Muse.</b> Tell it about your shop and ask for a content idea for the week, for example a theme, a freebie and three post ideas.</li>
+<li><b>Write the words.</b> Ask Muse for short captions in your own style, then edit them so they sound like you.</li>
+<li><b>Design with Pomelli.</b> Create a campaign with your brand colors and the theme Muse suggested.</li>
+<li><b>Check everything.</b> Read every word and look at every image before you post.</li>
+<li><b>Post and repeat.</b> Share on Pinterest, Instagram or Facebook, and next week ask Muse what to improve.</li>
+</ol>
+
+<p>Want your AI tools to give you better answers from the very first message? Read my guide <a href="https://www.wilhelminadigitalstudio.com/2026/12/how-to-train-ai-tools-small-business.html">How to Train AI Tools to Help You Run Your Small Business</a>. It works with Muse too. And if you are still deciding which AI chatbot to try, my <a href="https://www.wilhelminadigitalstudio.com/2026/12/what-is-grok-beginners-guide.html">beginner's guide to Grok</a> may help.</p>
+
+<h2>So, Which One Should You Choose?</h2>
+
+<p>If you can only try one this week, ask yourself one question: <b>"Do I need a plan, or do I need pictures?"</b></p>
+<ul>
+<li>If you are stuck, tired or out of ideas, open <b>Muse</b>.</li>
+<li>If you know what to post but have nothing pretty to post with, open <b>Pomelli</b>.</li>
+</ul>
+<p>For me, the honest winner is using both. Muse helped me find a Substack idea I am really excited about and gave my homepage a clearer message, and Pomelli helps me make my marketing look like one cozy brand. Neither one replaces you, your taste or your heart for your customers. They simply give a one-person business a little more time.</p>
+
+<h2>FAQ</h2>
+
+<h3>Is Meta Muse free?</h3>
+<p>Muse is free to download and start using, and it has in-app purchases. Check the app for the current plans.</p>
+
+<h3>Is Google Pomelli free?</h3>
+<p>Yes, while it is a Google Labs experiment it is free to use, with a limit on how many images and videos you can generate. Google can change this, so check the Pomelli Help Center for the latest details.</p>
+
+<h3>Can Muse make images like Pomelli?</h3>
+<p>Muse is built mainly as an agent that plans and does tasks. For marketing images that match your brand, Pomelli is the tool made for that job.</p>
+
+<h3>Do I need to connect my email to Muse?</h3>
+<p>No. You can use it just by chatting. Connect apps only when a task really needs them and you are comfortable with the access it asks for.</p>
+
+<h3>Can I use these tools from Europe?</h3>
+<p>Pomelli is available in many countries, including the European Union, in English. Muse availability can change by country, so check the app store in your region.</p>
+
+<div class="mp-cta">
+<h2 style="margin-top:0">Get My Weekly Free Printable</h2>
+<p>Join my free newsletter for cozy printables, kids activities and honest notes on the tools I use to run my small business.</p>
+<a class="mp-btn" href="https://wilhelminadigitalstudio.substack.com/subscribe" target="_blank" rel="noopener">Join for Free</a>
+<a class="mp-btn mint" href="https://www.wilhelminadigitalstudio.com/p/shop.html">Visit the Shop</a>
+</div>
+
+<p>Have you tried Muse or Pomelli yet? I would love to know which one surprised you more.</p>
+</div>
