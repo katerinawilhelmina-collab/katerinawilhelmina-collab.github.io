@@ -1,0 +1,77 @@
+<style>
+.wc-wrap{font-family:Georgia,serif;color:#2b3a4a;font-size:18px;line-height:1.75}
+.wc-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#4a5a8c}
+.wc-wrap h3{color:#c0573f;font-size:21px;margin:22px 0 4px}
+.wc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0}
+.wc-card{background:#eeedf7;border-radius:18px;padding:14px 16px;border-top:6px solid var(--c)}
+.wc-card b{display:block;color:#2f3346;font:700 16px Arial,sans-serif;letter-spacing:.5px}
+.wc-card p{margin:4px 0 0;font-size:16.5px;line-height:1.5}
+.wc-box{background:#f7f3ea;border-left:5px solid #4a5a8c;border-radius:12px;padding:16px 20px;margin:20px 0}
+.wc-q{background:#f7f3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.wc-q summary{cursor:pointer;color:#4a5a8c;font:600 15px Arial,sans-serif}
+.wc-cta{text-align:center;background:linear-gradient(175deg,#dcdcef,#eeedf7 55%,#f7f3ea);border-radius:24px;padding:28px 18px;margin:34px 0}
+.wc-cta h3{margin-top:0}
+.wc-btn{display:inline-block;background:#4a5a8c;color:#fff !important;text-decoration:none !important;font:700 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 16px rgba(74,90,140,.3);margin:6px}
+.wc-btn.alt{background:#c0573f;box-shadow:0 6px 16px rgba(192,87,63,.3)}
+.wc-free{text-align:center;background:#eeedf7;border:2px dashed #c3c7e3;border-radius:22px;padding:22px 18px;margin:30px 0}
+</style>
+<div class="wc-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-science-geography-bundle-hero.jpg" alt="Science and Geography for Kids printable poster bundle" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>If your little one never stops asking why the Moon changes shape, where rain comes from or how a caterpillar becomes a butterfly, this one is for you. Over the past weeks I created a whole series of cozy printable posters called <b>Science and Geography for Kids</b>, and now all 7 packs are together in one money-saving bundle, with bonus pages you can only get here.</p>
+<p>Each topic also has its own free guide on the blog with simple explanations, easy activities and a free coloring poster, so you can start learning today even before you print anything.</p>
+
+<h2>What Is in the Science and Geography for Kids Bundle?</h2>
+<p>Seven complete poster packs, each made for kids ages 4 to 9 with soft watercolor art and friendly guides like Sprinkle the unicorn, Hazel the owl and Cosmo the little astronaut:</p>
+<div class="wc-grid"><div class="wc-card" style="--c:#2b3350"><b>1. Our Solar System</b><p>The 8 planets in order, an easy memory trick and fun planet facts. <a href="https://www.wilhelminadigitalstudio.com/2026/12/asolar-system-for-kids.html">Read the free guide</a>.</p></div><div class="wc-card" style="--c:#e7a64a"><b>2. The Butterfly Life Cycle</b><p>Egg, caterpillar, chrysalis and butterfly, with a cut and paste activity. <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_554.html">Read the free guide</a>.</p></div><div class="wc-card" style="--c:#5b9bd5"><b>3. The Water Cycle</b><p>Evaporation, condensation, precipitation and collection, plus a water cycle in a bag experiment. <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_549.html">Read the free guide</a>.</p></div><div class="wc-card" style="--c:#79b55e"><b>4. The 7 Continents</b><p>A world map, continent fact cards and map games. <a href="https://www.wilhelminadigitalstudio.com/2026/12/7-continents-for-kids.html">Read the free guide</a>.</p></div><div class="wc-card" style="--c:#4c8a3f"><b>5. The Life Cycle of a Plant</b><p>Seed to flower, the parts of a plant and a grow a bean in a jar experiment. <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_31.html">Read the free guide</a>.</p></div><div class="wc-card" style="--c:#3f7f8c"><b>6. The Four Seasons</b><p>One cozy tree through the whole year, a seasons matching page and a nature walk. <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_353.html">Read the free guide</a>.</p></div><div class="wc-card" style="--c:#9aa6cf"><b>7. Phases of the Moon</b><p>All 8 moon phases, a memory trick and a 4-week moon journal. <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_188.html">Read the free guide</a>.</p></div></div>
+
+<h2>What Every Pack Includes</h2>
+<ul>
+<li><b>The poster in 3 styles:</b> a full-color watercolor version, a low-ink version that is kind to your printer, and a color-it-yourself version.</li>
+<li><b>Fact cards</b> with simple facts and a wow fact for each stage or topic.</li>
+<li><b>Hands-on activities:</b> cut and paste pages, labeling pages with word banks and answer keys.</li>
+<li><b>An experiment or journal page</b> to learn by doing and observing.</li>
+<li><b>Large poster sizes:</b> A4, 11 x 17 in and 18 x 24 in, ready for a print shop if you want a big poster for the wall.</li>
+</ul>
+
+<h2>Bundle-Only Bonus Pages</h2>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/science-geography-bundle-bonus.jpg" alt="My Science Adventures binder cover, checklist and Little Scientist certificate" style="width:100%;max-width:900px;height:auto;border-radius:14px"></p>
+<ul>
+<li><b>My Science Adventures binder cover:</b> print it, slip it into a binder and turn all the packs into your child's own science book.</li>
+<li><b>Science Adventure Checklist:</b> kids check off each of the 7 topics as they finish it. Little ones love seeing their progress!</li>
+<li><b>Little Scientist Award:</b> a certificate to celebrate when all 7 topics are done, in color and printer-friendly versions.</li>
+</ul>
+<div class="wc-box"><b>The numbers:</b> 69 printable US Letter pages plus 63 large poster pages in 15 PDF files. Bought one by one, the 7 packs add up to almost 35. The bundle is just 14.99, so you save more than half.</div>
+<div class="wc-cta"><h3>Science and Geography for Kids Bundle</h3><p>All 7 poster packs plus the bonus pages, for kids ages 4 to 9.</p>
+<a class="wc-btn" href="https://katerinawilhelmina.gumroad.com/l/science-geography-kids-bundle">Get the Bundle</a> <a class="wc-btn alt" href="https://payhip.com/b/jmI3F">Buy on Payhip</a></div>
+
+<h2>Who Is This Bundle For?</h2>
+<ul>
+<li><b>Homeschool families</b> who want a gentle, ready-to-go science and geography plan.</li>
+<li><b>Preschool and kindergarten teachers</b> looking for classroom posters and simple activities for science corners.</li>
+<li><b>Parents and grandparents</b> who love learning together at the kitchen table.</li>
+<li><b>Curious kids</b> who ask big questions about the world around them.</li>
+</ul>
+
+<h2>An Easy Way to Use It: One Topic a Month</h2>
+<p>Here is a simple plan you can follow from January to July. Hang the poster for the month, read the facts together, do one activity a week and check it off on the Science Adventure Checklist.</p>
+<ol>
+<li><b>January:</b> Phases of the Moon. Long winter nights are perfect for moon watching!</li>
+<li><b>February:</b> Our Solar System.</li>
+<li><b>March:</b> The Four Seasons, as winter turns into spring.</li>
+<li><b>April:</b> The Life Cycle of a Plant. Start your bean jar!</li>
+<li><b>May:</b> The Butterfly Life Cycle, when caterpillars appear.</li>
+<li><b>June:</b> The Water Cycle.</li>
+<li><b>July:</b> The 7 Continents, a great summer travel theme. Then print the Little Scientist Award!</li>
+</ol>
+
+<h2>Bundle Questions</h2>
+<details class="wc-q"><summary>Is this a physical product?</summary><p>No, it is a digital download. You get 15 PDF files right after your purchase and can print them at home or at a print shop.</p></details>
+<details class="wc-q"><summary>What paper size are the files?</summary><p>The main packs are US Letter and print well on A4 at "Fit to page". The large poster files include A4, 11 x 17 in and 18 x 24 in.</p></details>
+<details class="wc-q"><summary>Can I use it in my classroom?</summary><p>Yes! The bundle is for personal and classroom use, so you can print it for your own students as many times as you need.</p></details>
+<details class="wc-q"><summary>I already bought one of the packs. Is the bundle still worth it?</summary><p>If you love one pack, the other six plus the bonus pages are still a great deal at the bundle price.</p></details>
+<details class="wc-q"><summary>What age is it for?</summary><p>It is made for kids about 4 to 9 years old. Younger kids enjoy the coloring and cut and paste pages, and older kids love the fact cards, labeling pages and experiments.</p></details>
+
+<div class="wc-cta"><h3>Ready for a year of science adventures?</h3><p>Seven poster packs and bonus pages, ready to print in minutes.</p>
+<a class="wc-btn" href="https://katerinawilhelmina.gumroad.com/l/science-geography-kids-bundle">Get the Bundle</a> <a class="wc-btn alt" href="https://payhip.com/b/jmI3F">Buy on Payhip</a></div>
+<p style="font-size:15px;text-align:center">Want a new free printable every week? <a href="https://wilhelminadigitalstudio.substack.com/subscribe">Join my free newsletter</a>.</p>
+</div>
