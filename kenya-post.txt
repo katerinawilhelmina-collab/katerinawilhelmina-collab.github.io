@@ -1,0 +1,77 @@
+<style>
+.gr-wrap{font-family:Georgia,serif;color:#23395b;font-size:18px;line-height:1.75}
+.gr-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#1f4e8c}
+.gr-wrap h3{color:#c0577f;font-size:21px;margin:22px 0 4px}
+.gr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:16px 0}
+.gr-card{background:#eef4fb;border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.gr-card span{font-size:34px;line-height:1.1}
+.gr-card b{display:block;color:#0D5EAF;font:700 14px Arial,sans-serif;letter-spacing:.5px}
+.gr-card p{margin:2px 0 0;font-size:16.5px;line-height:1.5}
+.gr-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.gr-word{background:#fff;border:2px solid #dbe7f5;border-radius:16px;padding:12px;text-align:center}
+.gr-word small{display:block;font:700 12px Arial,sans-serif;color:#c0577f;letter-spacing:1px;text-transform:uppercase}
+.gr-word big{display:block;font-size:26px;color:#1f4e8c;margin:4px 0}
+.gr-word em{font-size:15px;color:#5b6b85}
+.gr-alpha{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:8px;margin:14px 0}
+.gr-alpha div{background:#eef4fb;border-radius:12px;padding:8px 4px;text-align:center;font-size:24px;color:#1f4e8c}
+.gr-alpha small{display:block;font:600 12px Arial,sans-serif;color:#c0577f}
+.gr-q{background:#fdf3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.gr-q summary{cursor:pointer;color:#0D5EAF;font:600 14px Arial,sans-serif}
+.gr-box{background:#eef4fb;border-left:5px solid #0D5EAF;border-radius:12px;padding:16px 20px;margin:20px 0}
+.gr-cta{text-align:center;background:linear-gradient(135deg,#eaf3fc,#f7fbff 50%,#fdf3ea);border-radius:24px;padding:26px 18px;margin:34px 0}
+.gr-btn{display:inline-block;background:#0D5EAF;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 14px rgba(13,94,175,.3);margin:6px}
+.gr-btn.pink{background:#c0577f;box-shadow:0 6px 14px rgba(192,87,127,.3)}
+</style>
+<div class="gr-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-travel-kenya-hero.jpg" alt="Let's travel to Kenya fun facts for kids printable" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Pack your imagination, little travelers, because today we're flying to Kenya! Kenya is a sunny country in East Africa, full of lions, elephants, giraffes and zebras, snowy mountains, pink flamingo lakes and some of the fastest runners in the world.</p>
+<p>Below you'll find <b>12 fun facts about Kenya for kids</b>, Swahili words to learn with easy pronunciation, how to count to 10, famous places, yummy foods, fun traditions and a little quiz at the end.</p>
+<!--more-->
+<div class="gr-box"><b>Want to make it a real "trip"?</b> My printable <b>Let's Travel to Kenya</b> pack has a kids passport, fact pages, a flag to color, a Kenya quiz, a travel journal and a passport stamp to cut out. <a href="https://payhip.com/b/epFZG" target="_blank" rel="noopener">See the printable pack</a>.</div>
+<h2>Kenya at a Glance</h2>
+<ul><li><b>Capital:</b> Nairobi</li><li><b>Continent:</b> Africa</li><li><b>Language:</b> Swahili and English</li><li><b>Money:</b> Kenyan shilling (KSh)</li><li><b>People:</b> About 55 million</li><li><b>Famous for:</b> Safaris, wild animals and great runners</li></ul>
+<p>The Kenyan flag has stripes of black, red and green, with thin white stripes in between. Black stands for the people, red for the struggle for freedom, green for the land and white for peace. In the middle there is a Maasai shield with two spears, a symbol of protecting the country.</p>
+<h2>12 Fun Facts About Kenya for Kids</h2>
+<div class="gr-grid"><div class="gr-card"><span>🏙️</span><div><b>Fact 1</b><p>The capital of Kenya is Nairobi. It has a national park right next to the city, where giraffes, lions and rhinos live!</p></div></div><div class="gr-card"><span>🌍</span><div><b>Fact 2</b><p>The equator, the imaginary line around the middle of the Earth, runs right through Kenya.</p></div></div><div class="gr-card"><span>⛰️</span><div><b>Fact 3</b><p>Mount Kenya is the second-highest mountain in Africa. The country is named after it.</p></div></div><div class="gr-card"><span>🦓</span><div><b>Fact 4</b><p>Every year, more than a million wildebeest and zebras cross the Mara River in the Great Migration.</p></div></div><div class="gr-card"><span>🦁</span><div><b>Fact 5</b><p>You can see the Big Five in Kenya: lions, leopards, elephants, rhinos and buffaloes.</p></div></div><div class="gr-card"><span>🏃</span><div><b>Fact 6</b><p>Kenyan runners are famous around the world and have won many Olympic medals in long races.</p></div></div><div class="gr-card"><span>🌊</span><div><b>Fact 7</b><p>Lake Victoria, the biggest lake in Africa, is shared by Kenya, Uganda and Tanzania.</p></div></div><div class="gr-card"><span>🦩</span><div><b>Fact 8</b><p>Some Kenyan lakes turn pink when huge flocks of flamingos come to eat there.</p></div></div><div class="gr-card"><span>🗣️</span><div><b>Fact 9</b><p>People in Kenya speak Swahili and English, plus more than 40 other local languages.</p></div></div><div class="gr-card"><span>😊</span><div><b>Fact 10</b><p>Hakuna matata is a real Swahili phrase. It means no worries!</p></div></div><div class="gr-card"><span>🌳</span><div><b>Fact 11</b><p>Wangari Maathai from Kenya started a movement that planted millions of trees. She won the Nobel Peace Prize.</p></div></div><div class="gr-card"><span>🫖</span><div><b>Fact 12</b><p>Kenya grows lots of tea on green hills and sends it all over the world.</p></div></div></div>
+<h2>Say It in Swahili!</h2>
+<p>People in Kenya speak Swahili and English. Swahili (also called Kiswahili) is spoken by millions of people across East Africa, and you might already know a few words from movies! Try these Swahili words. Read the "say" part out loud. The capital letters show which part to say a little louder.</p>
+<div class="gr-words"><div class="gr-word"><small>Hello</small><big>Jambo</big><em>say: JAHM-boh</em></div><div class="gr-word"><small>How are you?</small><big>Habari?</big><em>say: hah-BAH-ree</em></div><div class="gr-word"><small>Thank you</small><big>Asante</big><em>say: ah-SAHN-teh</em></div><div class="gr-word"><small>Please</small><big>Tafadhali</big><em>say: tah-fah-THAH-lee</em></div><div class="gr-word"><small>Yes</small><big>Ndiyo</big><em>say: n-DEE-yoh</em></div><div class="gr-word"><small>No</small><big>Hapana</big><em>say: hah-PAH-nah</em></div><div class="gr-word"><small>Friend</small><big>Rafiki</big><em>say: rah-FEE-kee</em></div><div class="gr-word"><small>Welcome</small><big>Karibu</big><em>say: kah-REE-boo</em></div><div class="gr-word"><small>Goodbye</small><big>Kwaheri</big><em>say: kwah-HEH-ree</em></div><div class="gr-word"><small>No worries</small><big>Hakuna matata</big><em>say: hah-KOO-nah mah-TAH-tah</em></div></div>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-kenya-words-page.jpg" alt="Printable Swahili words for kids page" style="width:100%;max-width:760px;height:auto;border-radius:16px" loading="lazy"></p>
+<h2>Count to 10 in Swahili</h2>
+<p>Here are the numbers from 1 to 10 in Swahili, with how to say them. Can you count your fingers in Swahili?</p>
+<div class="gr-alpha"><div>1<small>moja · MOH-jah</small></div><div>2<small>mbili · m-BEE-lee</small></div><div>3<small>tatu · TAH-too</small></div><div>4<small>nne · n-NEH</small></div><div>5<small>tano · TAH-noh</small></div><div>6<small>sita · SEE-tah</small></div><div>7<small>saba · SAH-bah</small></div><div>8<small>nane · NAH-neh</small></div><div>9<small>tisa · TEE-sah</small></div><div>10<small>kumi · KOO-mee</small></div></div>
+<h2>Famous Places in Kenya</h2>
+<div class="gr-grid"><div class="gr-card"><span>🦁</span><div><b>Maasai Mara</b><p>A huge grassy reserve full of lions, cheetahs, elephants and the Great Migration.</p></div></div><div class="gr-card"><span>⛰️</span><div><b>Mount Kenya</b><p>A tall mountain with snowy peaks, even though it is close to the equator.</p></div></div><div class="gr-card"><span>🐘</span><div><b>Amboseli National Park</b><p>Herds of elephants walk here, with snowy Mount Kilimanjaro in the distance.</p></div></div><div class="gr-card"><span>🦩</span><div><b>Lake Nakuru</b><p>A lake famous for pink flamingos, with rhinos and giraffes nearby.</p></div></div><div class="gr-card"><span>🫏</span><div><b>Lamu Old Town</b><p>An old Swahili town by the sea where people get around by donkey instead of by car.</p></div></div><div class="gr-card"><span>🏖️</span><div><b>Diani Beach</b><p>Soft white sand and warm, turquoise water on the Indian Ocean.</p></div></div></div>
+<h2>Yummy Kenyan Food to Try</h2>
+<p>Kenyan food is simple and filling, made with corn, beans, leafy greens, rice and lots of tea. Families often share food from the same big plate. Here are some favorites kids love:</p>
+<div class="gr-grid"><div class="gr-card"><span>🍚</span><div><b>Ugali</b><p>A thick, soft cornmeal dish eaten with your hands, together with stew or greens.</p></div></div><div class="gr-card"><span>🍖</span><div><b>Nyama Choma</b><p>Grilled meat shared with family and friends. The name means roasted meat.</p></div></div><div class="gr-card"><span>🥬</span><div><b>Sukuma Wiki</b><p>Cooked leafy greens. The name means push the week!</p></div></div><div class="gr-card"><span>🫓</span><div><b>Chapati</b><p>A soft, flaky flatbread that kids love to tear and dip.</p></div></div><div class="gr-card"><span>🍩</span><div><b>Mandazi</b><p>Puffy, sweet fried dough, a bit like a donut, often eaten with tea.</p></div></div><div class="gr-card"><span>🫖</span><div><b>Chai</b><p>Kenyan tea boiled together with milk and a little sugar.</p></div></div></div>
+<h2>Special Kenyan Traditions</h2>
+<p>Kenya has many colorful traditions. Here are four that kids love to learn about:</p>
+<div class="gr-grid"><div class="gr-card"><span>🕺</span><div><b>Maasai Jumping Dance</b><p>Young Maasai men take turns jumping as high as they can while others sing.</p></div></div><div class="gr-card"><span>📿</span><div><b>Maasai Beadwork</b><p>Colorful bead necklaces and collars, where each color has a special meaning.</p></div></div><div class="gr-card"><span>🎉</span><div><b>Jamhuri Day</b><p>On December 12, Kenyans celebrate their country's independence with music and parades.</p></div></div><div class="gr-card"><span>🚙</span><div><b>Safari</b><p>Safari is a Swahili word that means journey. Today it means a trip to see wild animals!</p></div></div></div>
+<div class="gr-box"><b>Did you know?</b> The word <b>safari</b> comes from Swahili and means journey. So every time you say "let's go on a safari", you are speaking a little Swahili!</div>
+<h2>Quick Kenya Quiz</h2>
+<p>How much do you remember? Think of your answer, then tap to check.</p>
+<div class="gr-q"><p style="margin:0">What is the capital of Kenya?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Nairobi</b></p></details></div><div class="gr-q"><p style="margin:0">How do you say "hello" in Swahili?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Jambo</b></p></details></div><div class="gr-q"><p style="margin:0">What imaginary line runs through Kenya?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>The equator</b></p></details></div><div class="gr-q"><p style="margin:0">What does the Swahili word safari mean?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Journey</b></p></details></div><div class="gr-q"><p style="margin:0">Which mountain is the country named after?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Mount Kenya</b></p></details></div><div class="gr-q"><p style="margin:0">What is in the middle of the Kenyan flag?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>A shield and two spears</b></p></details></div><div class="gr-q"><p style="margin:0">Which animals cross the river in the Great Migration?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Wildebeest and zebras</b></p></details></div><div class="gr-q"><p style="margin:0">What does hakuna matata mean?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>No worries</b></p></details></div>
+<h2>Fun Ways to Learn About Kenya at Home</h2>
+<ul>
+<li><b>Find it on a map:</b> look for Kenya in East Africa, right on the equator, with the Indian Ocean on its coast.</li>
+<li><b>Cook together:</b> make soft chapati flatbread or try a cup of milky chai.</li>
+<li><b>Swahili hello:</b> say "Jambo" to everyone at breakfast for a week, and answer "Asante" for thank you.</li>
+<li><b>Living room safari:</b> hide toy animals around the house, make paper binoculars and go spotting the Big Five.</li>
+<li><b>Running race:</b> have a backyard race and talk about the famous Kenyan runners who win marathons all over the world.</li>
+</ul>
+<h2>FAQ</h2>
+<h3>What age is this for?</h3>
+<p>The facts and activities are written for kids ages 5 to 10. Younger kids enjoy them read aloud.</p>
+<h3>Is this good for homeschool or a classroom?</h3>
+<p>Yes. It works well for a geography unit, a countries around the world theme or an international day at school.</p>
+<h3>What is in the printable pack?</h3>
+<p>The pack is a 15-page US Letter PDF with a kids passport, Kenya at a glance, 12 fun facts, Swahili words, counting to 10, famous places, food, traditions, a flag to color, a quiz, a travel journal and a passport stamp. It is a digital download, so no physical item is shipped.</p>
+<div class="gr-cta">
+<h2 style="margin-top:0">Get the Printable "Let's Travel to Kenya" Pack</h2>
+<p>15 pages with a passport, fact pages, Swahili words, a quiz and a passport stamp.</p>
+<a class="gr-btn" href="https://payhip.com/b/epFZG" target="_blank" rel="noopener">Get the Printable Pack</a>
+<a class="gr-btn pink" href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_652.html">Travel to Egypt Too</a>
+</div>
+<p>Kwaheri, little travelers! Where should we travel next?</p>
+</div>
