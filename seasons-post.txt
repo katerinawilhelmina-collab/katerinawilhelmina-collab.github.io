@@ -1,0 +1,82 @@
+<style>
+.wc-wrap{font-family:Georgia,serif;color:#2b3a4a;font-size:18px;line-height:1.75}
+.wc-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#3f7f8c}
+.wc-wrap h3{color:#c0573f;font-size:21px;margin:22px 0 4px}
+.wc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0}
+.wc-card{background:#eaf3f5;border-radius:18px;padding:14px 16px;border-top:6px solid var(--c)}
+.wc-card b{display:block;color:#2f3346;font:700 16px Arial,sans-serif;letter-spacing:.5px}
+.wc-card p{margin:4px 0 0;font-size:16.5px;line-height:1.5}
+.wc-box{background:#f7f3ea;border-left:5px solid #3f7f8c;border-radius:12px;padding:16px 20px;margin:20px 0}
+.wc-q{background:#f7f3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.wc-q summary{cursor:pointer;color:#3f7f8c;font:600 15px Arial,sans-serif}
+.wc-cta{text-align:center;background:linear-gradient(175deg,#d3e7ea,#eaf3f5 55%,#f7f3ea);border-radius:24px;padding:28px 18px;margin:34px 0}
+.wc-cta h3{margin-top:0}
+.wc-btn{display:inline-block;background:#3f7f8c;color:#fff !important;text-decoration:none !important;font:700 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 16px rgba(63,127,140,.3);margin:6px}
+.wc-btn.alt{background:#c0573f;box-shadow:0 6px 16px rgba(192,87,63,.3)}
+.wc-free{text-align:center;background:#eaf3f5;border:2px dashed #b5d3d8;border-radius:22px;padding:22px 18px;margin:30px 0}
+</style>
+<div class="wc-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-four-seasons-hero.jpg" alt="The four seasons for kids, printable watercolor poster" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Why is it cold in winter and hot in summer? Why do leaves turn orange and fall? Kids notice the seasons changing all around them, and it is one of the easiest and most fun science topics to explore together. In this post I'm sharing the four seasons explained in kid-friendly words, why we have seasons at all, easy seasonal activities and a free printable coloring poster.</p>
+<p>I also made a cozy printable <b>Four Seasons Poster Pack</b> that follows one tree through the whole year, with fact cards and hands-on activities. Hazel the owl, who lives in that very tree, is our guide.</p>
+
+<h2>What Are the Four Seasons?</h2>
+<p>A year is split into four seasons: winter, spring, summer and autumn (also called fall). Each season has its own kind of weather, and plants, animals and people change what they do to match it. Then the seasons go around again, year after year, like a big circle.</p>
+
+<h2>The Four Seasons for Kids</h2>
+<div class="wc-grid">
+<div class="wc-card" style="--c:#8fb4cf"><b>Winter</b><p>The coldest season. Days are short and nights are long. Trees are bare, and in many places it snows. Some animals, like bears and hedgehogs, sleep through most of the winter.</p></div>
+<div class="wc-card" style="--c:#f2a7b8"><b>Spring</b><p>The world wakes up! Days get longer and warmer, rain showers help seeds sprout, trees grow new leaves and blossoms, and baby animals are born.</p></div>
+<div class="wc-card" style="--c:#79b55e"><b>Summer</b><p>The warmest season. The sun shines the longest, trees are full and green, and fruits like strawberries and peaches grow and ripen.</p></div>
+<div class="wc-card" style="--c:#eaa04a"><b>Autumn</b><p>Days get cooler and shorter. Leaves turn red, orange and yellow and fall to the ground, and squirrels gather nuts to save for winter.</p></div>
+</div>
+<div class="wc-box"><b>Did you know?</b> When it is summer in the United States, it is winter in Australia! The top and bottom halves of the world always have opposite seasons.</div>
+
+<h2>Why Do We Have Seasons?</h2>
+<p>Earth travels all the way around the Sun once every year. But Earth is a little bit tilted, like a spinning top leaning to one side. During part of the year, our half of Earth leans toward the Sun, so we get more sunlight and longer days. That is summer. Half a year later, our half leans away from the Sun, the sunlight is weaker and the days are short. That is winter. Spring and autumn are the in-between times.</p>
+<p>A fun way to show this: use a lamp as the Sun and an orange as Earth. Push a pencil through the orange, tilt it a little and walk it slowly around the lamp. Kids can see which side gets more light!</p>
+
+<h2>What Is Inside the Four Seasons Poster Pack</h2>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-four-seasons-inside.jpg" alt="Four seasons fact cards for kids, winter and spring" style="width:100%;max-width:700px;height:auto;border-radius:16px"></p>
+<ul>
+<li><b>The four seasons poster in 3 styles:</b> a watercolor version, a low-ink version and a color-it-yourself version.</li>
+<li><b>4 fact cards:</b> winter, spring, summer and autumn, each with weather, tree and animal facts plus a wow fact.</li>
+<li><b>Cut and paste:</b> put the seasons in order.</li>
+<li><b>Which Season Is It?</b> A draw-a-line matching page with an answer key.</li>
+<li><b>My Favorite Season:</b> a drawing and writing page, plus a seasons nature walk checklist.</li>
+<li><b>Large poster sizes:</b> A4, 11 x 17 in and 18 x 24 in, ready for a print shop.</li>
+</ul>
+<div class="wc-cta"><h3>Four Seasons Poster Pack</h3><p>A cozy watercolor poster, fact cards and seasonal activities for kids ages 4 to 9.</p>
+<a class="wc-btn" href="https://katerinawilhelmina.gumroad.com/l/four-seasons-poster-kids">Get the Poster Pack</a> <a class="wc-btn alt" href="https://payhip.com/b/xXjSe">Buy on Payhip</a></div>
+
+<h2>5 Easy Seasons Activities for Kids</h2>
+<h3>1. Adopt a tree</h3>
+<p>Pick one tree near your home or school and visit it once a month. Take a photo or draw it each time. By the end of the year you have your very own four seasons book!</p>
+<h3>2. Seasons dress-up sort</h3>
+<p>Pile up clothes like a scarf, mittens, sunglasses, a raincoat and a sun hat. Ask your child which season each one is for, and sort them into four groups.</p>
+<h3>3. Weather chart</h3>
+<p>Draw a simple chart with a sun, a cloud, rain and snow. Each morning, look outside and add a sticker or a check. At the end of the month, count which weather happened most.</p>
+<h3>4. Leaf and nature collage</h3>
+<p>Collect leaves, flowers, twigs or pinecones on a walk and glue them onto paper. Talk about which season you found them in and why they look the way they do.</p>
+<h3>5. Seasons snack</h3>
+<p>Eat a fruit from each season: oranges in winter, strawberries in spring, watermelon in summer and apples in autumn. Ask which one tastes like their favorite season!</p>
+
+<div class="wc-free"><h3 style="margin-top:0">Free Printable: Four Seasons Coloring Poster</h3>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/free-four-seasons-coloring-poster.jpg" alt="Free four seasons coloring poster printable for kids" style="width:100%;max-width:340px;height:auto;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.12)"></p>
+<p>Print this free color-it-yourself four seasons poster, plus the Which Season Is It? matching page. It is my gift to you and your little ones.</p>
+<a class="wc-btn alt" href="https://katerinawilhelmina-collab.github.io/free-four-seasons-coloring-poster.pdf">Download the Free Coloring Poster</a>
+<p style="font-size:15px;margin-top:14px">Want a new free printable every week? <a href="https://wilhelminadigitalstudio.substack.com/subscribe">Join my free newsletter</a>.</p></div>
+
+<h2>More Science and Geography for Curious Kids</h2>
+<p>This post is part of my <b>Science and Geography for Kids</b> series. Watch a seed grow in <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_31.html">The Life Cycle of a Plant for Kids</a>, see a caterpillar change in the <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_554.html">Butterfly Life Cycle for Kids</a>, follow a raindrop in <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_549.html">The Water Cycle for Kids</a>, take a trip around the Sun with <a href="https://www.wilhelminadigitalstudio.com/2026/12/asolar-system-for-kids.html">Solar System for Kids</a>, or explore the world with <a href="https://www.wilhelminadigitalstudio.com/2026/12/7-continents-for-kids.html">The 7 Continents for Kids</a>. Each one has a free coloring poster too.</p>
+
+<h2>Seasons Questions Kids Ask</h2>
+<details class="wc-q"><summary>How long is each season?</summary><p>Each season lasts about 3 months, so four seasons make one whole year of 12 months.</p></details>
+<details class="wc-q"><summary>Why are days longer in summer?</summary><p>In summer our half of Earth leans toward the Sun, so the Sun rises earlier, climbs higher in the sky and sets later.</p></details>
+<details class="wc-q"><summary>Do all places have four seasons?</summary><p>No! Places near the equator, the middle of the Earth, stay warm all year and often have a rainy season and a dry season instead.</p></details>
+<details class="wc-q"><summary>Why do leaves change color in autumn?</summary><p>Leaves are green because of chlorophyll, which helps them make food from sunlight. In autumn trees stop making it, so the yellow and orange colors that were hiding underneath finally show.</p></details>
+<details class="wc-q"><summary>What age is the poster pack for?</summary><p>It is made for kids about 4 to 9 years old. Younger kids enjoy the coloring, cut and paste and matching pages, and older kids love the fact cards, the writing page and the nature walk.</p></details>
+
+<div class="wc-cta"><h3>Ready to explore the seasons?</h3><p>Print the poster, the fact cards and the activities in a few minutes.</p>
+<a class="wc-btn" href="https://katerinawilhelmina.gumroad.com/l/four-seasons-poster-kids">Get the Poster Pack</a> <a class="wc-btn alt" href="https://payhip.com/b/xXjSe">Buy on Payhip</a></div>
+</div>
