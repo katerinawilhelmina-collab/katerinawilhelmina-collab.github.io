@@ -1,0 +1,95 @@
+<style>
+.wc-wrap{font-family:Georgia,serif;color:#33402c;font-size:18px;line-height:1.75}
+.wc-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#4c8a3f}
+.wc-wrap h3{color:#c0573f;font-size:21px;margin:22px 0 4px}
+.wc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0}
+.wc-card{background:#eef5e8;border-radius:18px;padding:14px 16px;border-top:6px solid var(--c)}
+.wc-card b{display:block;color:#2f3346;font:700 16px Arial,sans-serif;letter-spacing:.5px}
+.wc-card p{margin:4px 0 0;font-size:16.5px;line-height:1.5}
+.wc-box{background:#f7f3ea;border-left:5px solid #4c8a3f;border-radius:12px;padding:16px 20px;margin:20px 0}
+.wc-q{background:#f7f3ea;border-radius:14px;padding:10px 18px;margin:10px 0}
+.wc-q summary{cursor:pointer;color:#4c8a3f;font:600 15px Arial,sans-serif}
+.wc-cta{text-align:center;background:linear-gradient(175deg,#dcebd0,#eef5e8 55%,#f7f3ea);border-radius:24px;padding:28px 18px;margin:34px 0}
+.wc-cta h3{margin-top:0}
+.wc-btn{display:inline-block;background:#4c8a3f;color:#fff !important;text-decoration:none !important;font:700 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 16px rgba(76,138,63,.3);margin:6px}
+.wc-btn.alt{background:#c0573f;box-shadow:0 6px 16px rgba(192,87,63,.3)}
+.wc-free{text-align:center;background:#eef5e8;border:2px dashed #c4dcb5;border-radius:22px;padding:22px 18px;margin:30px 0}
+</style>
+<div class="wc-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-plant-life-cycle-hero.jpg" alt="The life cycle of a plant for kids, printable watercolor poster" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>How does a tiny seed turn into a tall plant with flowers? Watching something grow is one of the most magical things kids can see, and the plant life cycle is the perfect first science lesson for spring. In this post I'm sharing the 4 stages of a plant's life cycle in kid-friendly words, the parts of a plant, an easy grow-a-bean experiment you can start today, and a free printable coloring poster.</p>
+<p>I also made a cozy printable <b>Plant Life Cycle Poster Pack</b>, with a watercolor garden poster, fact cards and hands-on activities. Sprinkle the unicorn, who loves her magic garden, is our guide this time.</p>
+
+<h2>What Is a Life Cycle?</h2>
+<p>A life cycle is the set of changes a living thing goes through as it grows. Plants, animals and people all have one. A plant's life cycle is a circle: a seed grows into a plant, the plant makes flowers, the flowers make new seeds, and the new seeds start the cycle all over again.</p>
+
+<h2>The 4 Stages of a Plant's Life Cycle</h2>
+<div class="wc-grid">
+<div class="wc-card" style="--c:#d9a55b"><b>1. Seed</b><p>A tiny seed rests in the soil. Inside it is a baby plant and a little packed lunch of food to help it start growing. It needs water, warmth and air to wake up.</p></div>
+<div class="wc-card" style="--c:#8cc084"><b>2. Sprout</b><p>With water and warmth the seed cracks open. A root grows down first, then a little shoot pushes up toward the light. This is called germination.</p></div>
+<div class="wc-card" style="--c:#5e9e45"><b>3. Seedling</b><p>The young plant grows new leaves. The leaves use sunlight, air and water to make food for the plant, and the roots drink water from the soil.</p></div>
+<div class="wc-card" style="--c:#f2a7b8"><b>4. Flowering Plant</b><p>The grown plant makes flowers. Bees and butterflies visit them, and the flowers make new seeds. When the seeds fall, the cycle starts again!</p></div>
+</div>
+<div class="wc-box"><b>Did you know?</b> Every apple, bean and strawberry you eat started as a tiny seed. Next time you eat fruit, look for the seeds hiding inside!</div>
+
+<h2>The Parts of a Plant</h2>
+<ul>
+<li><b>Roots</b> hold the plant in the soil and drink up water.</li>
+<li><b>Stem</b> holds the plant up and carries water to the leaves, like a straw.</li>
+<li><b>Leaves</b> catch sunlight and make food for the plant.</li>
+<li><b>Flower</b> attracts bees and butterflies and makes seeds.</li>
+<li><b>Seeds</b> hold baby plants, ready to grow into new plants.</li>
+</ul>
+
+<h2>What Is Inside the Plant Life Cycle Poster Pack</h2>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-plant-life-cycle-inside.jpg" alt="Plant life cycle fact cards for kids, seed and sprout" style="width:100%;max-width:700px;height:auto;border-radius:16px"></p>
+<ul>
+<li><b>The plant life cycle poster in 3 styles:</b> a garden watercolor version, a low-ink version and a color-it-yourself version.</li>
+<li><b>4 fact cards:</b> seed, sprout, seedling and flowering plant, each with simple facts and a wow fact.</li>
+<li><b>Cut and paste:</b> put the plant life cycle in order.</li>
+<li><b>Label the Parts of a Plant:</b> with a word bank and an answer key.</li>
+<li><b>Grow a Bean in a Jar:</b> an easy experiment with a 4-day growing journal.</li>
+<li><b>Large poster sizes:</b> A4, 11 x 17 in and 18 x 24 in, ready for a print shop.</li>
+</ul>
+<div class="wc-cta"><h3>Plant Life Cycle Poster Pack</h3><p>A cozy garden poster, fact cards and a growing experiment for kids ages 4 to 9.</p>
+<a class="wc-btn" href="https://katerinawilhelmina.gumroad.com/l/plant-life-cycle-poster-kids">Get the Poster Pack</a> <a class="wc-btn alt" href="https://payhip.com/b/SZsH9">Buy on Payhip</a></div>
+
+<h2>Try It: Grow a Bean in a Jar</h2>
+<p>This is the classic first science experiment, and kids love it because they can see everything happening through the glass.</p>
+<ol>
+<li>Fold a paper towel and press it against the inside of a clear jar.</li>
+<li>Slide 2 or 3 dry beans between the glass and the paper towel, so you can see them. Lima or kidney beans work well.</li>
+<li>Add a little water to the bottom of the jar to keep the paper towel damp, not soaking.</li>
+<li>Put the jar in a warm, bright spot and check your beans every day. Add a splash of water when it gets dry.</li>
+</ol>
+<p>In 2 to 5 days the bean cracks open, a root grows down and a shoot grows up toward the light. Ask your child to draw what they see each day. The poster pack has a growing journal page for this.</p>
+
+<h2>4 More Plant Activities for Kids</h2>
+<h3>1. Seed hunt in the kitchen</h3>
+<p>Cut open an apple, a tomato, a pepper and a strawberry. Count the seeds and compare them. Which fruit has the most?</p>
+<h3>2. Celery color experiment</h3>
+<p>Put a celery stalk in a glass of water with a few drops of food coloring. The next day the leaves change color, showing how the stem carries water up, just like a straw.</p>
+<h3>3. Grow grass hair</h3>
+<p>Draw a face on a paper cup, fill it with soil and sprinkle grass seeds on top. In about a week, your cup person grows green hair you can give a haircut!</p>
+<h3>4. Flower walk</h3>
+<p>Go on a short walk and look for flowers, seeds and seed pods. Take photos or draw them, then talk about which stage of the life cycle each plant is in.</p>
+
+<div class="wc-free"><h3 style="margin-top:0">Free Printable: Plant Life Cycle Coloring Poster</h3>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/free-plant-life-cycle-coloring-poster.jpg" alt="Free plant life cycle coloring poster printable for kids" style="width:100%;max-width:340px;height:auto;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.12)"></p>
+<p>Print this free color-it-yourself plant life cycle poster, plus a Label the Parts of a Plant page with a word bank. It is my gift to you and your little gardeners.</p>
+<a class="wc-btn alt" href="https://katerinawilhelmina-collab.github.io/free-plant-life-cycle-coloring-poster.pdf">Download the Free Coloring Poster</a>
+<p style="font-size:15px;margin-top:14px">Want a new free printable every week? <a href="https://wilhelminadigitalstudio.substack.com/subscribe">Join my free newsletter</a>.</p></div>
+
+<h2>More Science and Geography for Curious Kids</h2>
+<p>This post is part of my <b>Science and Geography for Kids</b> series. Watch a caterpillar change in the <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_554.html">Butterfly Life Cycle for Kids</a>, follow a raindrop in <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_549.html">The Water Cycle for Kids</a>, take a trip around the Sun with <a href="https://www.wilhelminadigitalstudio.com/2026/12/asolar-system-for-kids.html">Solar System for Kids</a>, or explore the world with <a href="https://www.wilhelminadigitalstudio.com/2026/12/7-continents-for-kids.html">The 7 Continents for Kids</a>. Each one has a free coloring poster too.</p>
+
+<h2>Plant Questions Kids Ask</h2>
+<details class="wc-q"><summary>What do plants need to grow?</summary><p>Plants need sunlight, water, air and soil with nutrients. Seeds also need warmth to wake up and sprout.</p></details>
+<details class="wc-q"><summary>Which grows first, the root or the shoot?</summary><p>The root! It grows down first to hold the seed in place and drink water. Then the shoot grows up toward the light.</p></details>
+<details class="wc-q"><summary>How do plants eat?</summary><p>Plants make their own food. Their leaves use sunlight, air and water to make sugar. This is called photosynthesis.</p></details>
+<details class="wc-q"><summary>Why do bees visit flowers?</summary><p>Bees drink sweet nectar from flowers. While they visit, they carry pollen from flower to flower, which helps the flowers make seeds.</p></details>
+<details class="wc-q"><summary>What age is the poster pack for?</summary><p>It is made for kids about 4 to 9 years old. Younger kids enjoy the coloring and cut and paste pages, and older kids love the fact cards, the labeling page and the bean experiment.</p></details>
+
+<div class="wc-cta"><h3>Ready to grow something?</h3><p>Print the poster, the fact cards and the activities in a few minutes.</p>
+<a class="wc-btn" href="https://katerinawilhelmina.gumroad.com/l/plant-life-cycle-poster-kids">Get the Poster Pack</a> <a class="wc-btn alt" href="https://payhip.com/b/SZsH9">Buy on Payhip</a></div>
+</div>
