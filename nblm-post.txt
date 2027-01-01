@@ -1,0 +1,145 @@
+<style>
+.mp-wrap{font-family:Georgia,serif;color:#4a2c45;font-size:18px;line-height:1.75}
+.mp-wrap h2{font-family:'Gilda Display',Georgia,serif;color:#6e3c82;font-size:30px;margin:34px 0 10px}
+.mp-wrap h3{color:#3f8f7d;font-size:22px;margin:24px 0 8px}
+.mp-box{background:#fbf1f5;border-left:5px solid #c98aa8;border-radius:12px;padding:16px 20px;margin:20px 0}
+.mp-tip{background:#eef8f4;border-left:5px solid #3f8f7d;border-radius:12px;padding:16px 20px;margin:20px 0}
+.mp-wrap table{border-collapse:collapse;width:100%;margin:16px 0;font-size:16px}
+.mp-wrap th,.mp-wrap td{border:1px solid #ead7e1;padding:10px;text-align:left;vertical-align:top}
+.mp-wrap th{background:#fbe3ea;color:#7a2f5a}
+.mp-cta{text-align:center;background:linear-gradient(135deg,#fde7ef,#f3e9fb 55%,#e4f5ef);border-radius:24px;padding:26px 18px;margin:34px 0}
+.mp-btn{display:inline-block;background:#6e3c82;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 34px;border-radius:40px;box-shadow:0 6px 14px rgba(110,60,130,.3);margin:6px}
+.mp-btn.mint{background:#3f8f7d;box-shadow:0 6px 14px rgba(63,143,125,.3)}
+</style>
+<div class="mp-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-notebooklm-beginners-guide.jpg" alt="NotebookLM honest beginner's guide for creators, teachers and parents" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+
+<p>I wish someone had told me this when I started researching my blog posts and kids printables: <b>you do not need a fancy paid AI tool to organize your research. One of the most useful AI tools out there is free.</b> It is called NotebookLM, it is made by Google, and it works in a very different way from a normal chatbot. Instead of answering from the whole internet, it answers from the documents <i>you</i> give it.</p>
+
+<p>That makes it perfect for creators, teachers and homeschool parents who want answers they can trust and check. In this honest beginner's guide I will explain what NotebookLM is, what it can create for you, what is free and what is paid, what to be careful about, and the ways I think small creators can really use it.</p>
+
+<div class="mp-box"><b>Quick answer:</b> NotebookLM is a free AI research notebook from Google. You upload your own sources, like PDFs, Google Docs, websites or YouTube videos, and it helps you understand them with cited answers, summaries, podcast-style Audio Overviews, video explainers, mind maps, flashcards and quizzes. The free plan is enough for most people. Paid Google AI plans mainly give you higher limits.</div>
+
+<h2>What Is NotebookLM?</h2>
+
+<p>NotebookLM is an AI-powered notebook. You create a notebook for one topic, add your sources, and then you can chat with them. The big difference from tools like ChatGPT or Gemini is that NotebookLM stays <b>grounded in your sources</b>. When it answers, it shows citations, little numbers you can click to see exactly which part of your document the answer came from.</p>
+
+<p>The screen has three main parts:</p>
+
+<ul>
+<li><b>Sources:</b> where you add your material, like PDFs, notes, web pages, Google Docs or Slides, and YouTube links.</li>
+<li><b>Chat:</b> where you ask questions about your sources and get answers with citations.</li>
+<li><b>Studio:</b> where you turn your sources into new formats with one click.</li>
+</ul>
+
+<h3>What the Studio can create</h3>
+
+<ul>
+<li><b>Audio Overviews:</b> a podcast-style conversation between two AI hosts who discuss your sources. This is the feature that made NotebookLM famous.</li>
+<li><b>Video Overviews:</b> short explainer videos made from your material.</li>
+<li><b>Mind Maps:</b> a visual map of the main ideas and how they connect.</li>
+<li><b>Reports and study guides:</b> briefing documents, summaries and FAQs.</li>
+<li><b>Flashcards and quizzes:</b> great for students and for checking what you learned.</li>
+<li><b>Slide decks, infographics and data tables</b> in newer versions.</li>
+</ul>
+
+<p>Audio and Video Overviews are also available in many languages, which is wonderful if you create for an international audience or learn in more than one language.</p>
+
+<h2>Is NotebookLM Free? Free vs Paid</h2>
+
+<p>Yes. You only need a Google account. The free plan includes the core features: notebooks, source uploads, chat with citations, and the Studio tools like Audio and Video Overviews. What changes on paid plans is mostly <b>how much</b> you can use.</p>
+
+<table>
+<tr><th>Plan</th><th>What you get</th><th>Best for</th></tr>
+<tr><td><b>Free</b></td><td>Up to 100 notebooks and 50 sources per notebook, chat, Audio and Video Overviews, mind maps, flashcards and quizzes, with usage limits</td><td>Most creators, students and parents</td></tr>
+<tr><td><b>Google AI Plus / Pro</b></td><td>Higher limits, more notebooks and sources, more overviews, extra sharing and chat options</td><td>People who hit the free limits often</td></tr>
+<tr><td><b>Google AI Ultra</b></td><td>The highest limits and some new features first, like the more cinematic video overviews</td><td>Heavy daily users and professionals</td></tr>
+</table>
+
+<div class="mp-tip"><b>The detail most people miss:</b> every time you generate or regenerate an Audio Overview, video or quiz, it uses part of your allowance. When you get a result you like, download or save it instead of making it again and again.</div>
+
+<p>Google changes these plans and limits often, and some features are only for users 18 and older, so check the NotebookLM help pages for the current details in your country.</p>
+
+<h2>What to Be Careful About</h2>
+
+<ul>
+<li><b>It only knows what you give it:</b> if your sources are wrong or out of date, the answers will be too. Choose trusted sources.</li>
+<li><b>Still check the facts:</b> citations make checking easy, so click them, especially for health, money or school topics.</li>
+<li><b>Privacy:</b> do not upload private documents, passwords, client data or children's personal information.</li>
+<li><b>Copyright:</b> use NotebookLM to study and summarize, not to copy other people's books or courses and sell them as your own.</li>
+<li><b>AI voices are not people:</b> if you share an Audio Overview publicly, tell your audience it is AI-generated.</li>
+</ul>
+
+<h2>How Small Creators Can Use NotebookLM</h2>
+
+<ul>
+<li><b>Research blog posts faster:</b> add a few trusted articles and ask for the key points, common questions and facts to double-check.</li>
+<li><b>Plan printables for kids:</b> upload your notes about a country, a holiday or a science topic and ask for kid-friendly facts, vocabulary and quiz questions.</li>
+<li><b>Turn your own content into new formats:</b> upload one of your blog posts and create flashcards, a study guide or a short audio summary for your readers.</li>
+<li><b>Understand long documents:</b> platform terms, tax guides or course notes become much easier when you can ask questions and see exactly where the answer is.</li>
+<li><b>Homeschool and teaching:</b> make quizzes and study guides from lessons, or an Audio Overview for older kids and teens to listen to.</li>
+</ul>
+
+<p>This is exactly the kind of work behind my kids printables, where I research countries, holidays and science topics and turn them into simple fun facts. If you love creating with AI, you may also enjoy my guides to <a href="https://www.wilhelminadigitalstudio.com/2027/01/what-is-suno-ai-beginners-guide.html">Suno AI for music</a> and <a href="https://www.wilhelminadigitalstudio.com/2027/01/what-is-higgsfield-ai-beginners-guide.html">Higgsfield AI for video</a>.</p>
+
+<h2>How to Start With NotebookLM (Step by Step)</h2>
+
+<ol>
+<li><b>Go to notebooklm.google.com</b> and sign in with your Google account, or download the NotebookLM app.</li>
+<li><b>Create a new notebook</b> for one topic, for example "Canada for Kids" or "Blog Post Research".</li>
+<li><b>Add your sources:</b> upload PDFs, paste text, add website links or YouTube videos.</li>
+<li><b>Ask questions in the chat</b> and click the citation numbers to check each answer.</li>
+<li><b>Open the Studio</b> and create an Audio Overview, a mind map, flashcards or a quiz.</li>
+<li><b>Save or download</b> the results you like, so you do not use your limits twice.</li>
+</ol>
+
+<h3>5 prompt ideas you can copy</h3>
+
+<div class="mp-tip">
+<p>1. "List the 10 most important facts in these sources, in simple words for kids ages 6 to 10."</p>
+<p>2. "What questions would a beginner ask about this topic? Answer each one in two sentences."</p>
+<p>3. "Create a 10-question multiple choice quiz from these sources with the correct answers."</p>
+<p>4. "Summarize the main differences between these two documents in a simple table."</p>
+<p>5. "Which facts in these sources should I double-check before I publish a blog post?"</p>
+</div>
+
+<h2>NotebookLM Pros and Cons</h2>
+
+<table>
+<tr><th>What I like</th><th>What to watch out for</th></tr>
+<tr><td>Free with a Google account</td><td>Usage limits on the free plan</td></tr>
+<tr><td>Answers come from your own sources, with citations</td><td>Only as good as the sources you add</td></tr>
+<tr><td>Audio Overviews make learning fun</td><td>AI hosts can still misunderstand details</td></tr>
+<tr><td>Flashcards, quizzes and mind maps in one click</td><td>Plans and features change often</td></tr>
+<tr><td>Great for teachers, students and creators</td><td>Not for private or sensitive documents</td></tr>
+</table>
+
+<h2>Is NotebookLM Worth It? My Honest Take</h2>
+
+<p><b>Yes, and you can start for free.</b> For small creators, teachers and parents, NotebookLM is one of the easiest AI tools to recommend, because it helps you understand and organize information instead of inventing it. Its citations make it much easier to check facts, which matters a lot when you write for kids or share advice online.</p>
+
+<p>Stay on the free plan until you really feel the limits. Most people will not need to pay at all. And always remember that NotebookLM is a study partner: your own voice, experience and creativity are still what make your content special.</p>
+
+<h2>NotebookLM FAQ</h2>
+
+<h3>Is NotebookLM really free?</h3>
+<p>Yes. You need a Google account, and the free plan includes chat with citations, Audio and Video Overviews, mind maps, flashcards and quizzes, with usage limits.</p>
+
+<h3>What is a NotebookLM Audio Overview?</h3>
+<p>It is a podcast-style conversation where two AI hosts discuss your sources. You can listen to it to learn on the go.</p>
+
+<h3>Is NotebookLM different from ChatGPT or Gemini?</h3>
+<p>Yes. NotebookLM answers from the sources you upload and shows citations, while general chatbots answer from their own training and the web.</p>
+
+<h3>Can kids use NotebookLM?</h3>
+<p>Some features are only for users 18 and older, and Google has separate rules for school accounts. Parents and teachers can use it to prepare materials for kids.</p>
+
+<div class="mp-cta">
+<p style="font-size:22px;color:#6e3c82;margin:0 0 8px"><b>Exploring AI tools for your small business?</b></p>
+<p style="margin:0 0 14px">Read my other honest beginner guides next.</p>
+<a class="mp-btn" href="https://www.wilhelminadigitalstudio.com/2027/01/what-is-suno-ai-beginners-guide.html">Suno AI Guide</a>
+<a class="mp-btn mint" href="https://www.wilhelminadigitalstudio.com/2027/01/what-is-higgsfield-ai-beginners-guide.html">Higgsfield AI Guide</a>
+</div>
+
+<p style="font-size:15px;color:#7a6070"><i>Plan details were checked in late 2026 and can change at any time. This article is not sponsored by Google.</i></p>
+</div>
