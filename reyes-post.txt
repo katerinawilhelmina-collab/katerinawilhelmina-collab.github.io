@@ -1,0 +1,112 @@
+<style>
+.tk-wrap{font-family:Georgia,serif;color:#2d2a4a;font-size:18px;line-height:1.75}
+.tk-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#4b3a7a}
+.tk-wrap h3{color:#b94656;font-size:21px;margin:22px 0 4px}
+.tk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tk-card{background:#f4eefb;border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.tk-card span{font-size:34px;line-height:1.1}
+.tk-card b{display:block;color:#6a4a9a;font:700 14px Arial,sans-serif;letter-spacing:.5px}
+.tk-card p{margin:2px 0 0;font-size:16.5px;line-height:1.5}
+.tk-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.tk-word{background:#fff;border:2px solid #e6dcf3;border-radius:16px;padding:12px;text-align:center}
+.tk-word small{display:block;font:700 12px Arial,sans-serif;color:#b94656;letter-spacing:1px;text-transform:uppercase}
+.tk-word big{display:block;font-size:24px;color:#4b3a7a;margin:4px 0}
+.tk-word em{font-size:15px;color:#6b6585}
+.tk-q{background:#fdf5e6;border-radius:14px;padding:10px 18px;margin:10px 0}
+.tk-q summary{cursor:pointer;color:#6a4a9a;font:600 14px Arial,sans-serif}
+.tk-box{background:#fdf5e6;border-left:5px solid #d4a03c;border-radius:12px;padding:16px 20px;margin:20px 0}
+.tk-cta{text-align:center;background:linear-gradient(135deg,#f1e9fb,#fffaf2 50%,#fdf0e6);border-radius:24px;padding:26px 18px;margin:34px 0}
+.tk-btn{display:inline-block;background:#6a4a9a;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 14px rgba(106,74,154,.3);margin:6px}
+.tk-btn.gold{background:#c4903a;box-shadow:0 6px 14px rgba(196,144,58,.3)}
+</style>
+<div class="tk-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-three-kings-day-hero.jpg" alt="Three Kings Day traditions for kids with free printable" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Christmas is over, the tree is still twinkling, and in many homes around the world one more magical day is on its way. On January 6, families in Spain, Mexico, Puerto Rico and across Latin America celebrate <b>Three Kings Day</b>, or <b>Día de Reyes</b>. For many kids, this is the day the gifts arrive!</p>
+<p>In this cozy guide you will find <b>Three Kings Day explained for kids</b>: who the Three Kings were, why children leave their shoes out, what a Rosca de Reyes is, how the day is celebrated in different countries, a few easy Spanish words, fun activities and a <b>free printable</b> with a coloring page and a letter to the Three Kings.</p>
+<!--more-->
+<div class="tk-box"><b>Free printable below!</b> Scroll down for a 2-page PDF: a Three Kings Day coloring page and a "My Letter to the Three Kings" writing page. No email needed.</div>
+<h2>What Is Three Kings Day?</h2>
+<p>Three Kings Day is celebrated on <b>January 6</b>, twelve days after Christmas. It is also called <b>Epiphany</b>. The day remembers the story of the Wise Men, also called the Magi, who followed a bright star to find baby Jesus in Bethlehem. They brought him three gifts: <b>gold, frankincense and myrrh</b>.</p>
+<p>The Bible does not say how many Wise Men there were or what their names were. Over hundreds of years, a tradition grew that there were three kings, one for each gift, and they became known as <b>Melchior, Caspar (Gaspar) and Balthazar</b>. That is why kids today write their letters to "los Reyes Magos", the Three Wise Kings.</p>
+<h2>Three Kings Day at a Glance</h2>
+<ul><li><b>Date:</b> January 6 (the night of January 5 is the magical night)</li><li><b>Other names:</b> Día de Reyes, Epiphany, Twelfth Day</li><li><b>Celebrated in:</b> Spain, Mexico, Puerto Rico, much of Latin America and by many families in the United States</li><li><b>Famous treat:</b> Rosca de Reyes, a ring-shaped sweet bread</li><li><b>Kids do:</b> write a letter to the Kings and leave their shoes out at night</li></ul>
+<h2>12 Fun Facts About Three Kings Day for Kids</h2>
+<div class="tk-grid">
+<div class="tk-card"><span>⭐</span><div><b>Fact 1</b><p>The Wise Men followed a bright star to find baby Jesus. That is why stars are a big symbol of the day.</p></div></div>
+<div class="tk-card"><span>🎁</span><div><b>Fact 2</b><p>The three gifts were gold, frankincense and myrrh. Frankincense and myrrh are sweet-smelling tree resins.</p></div></div>
+<div class="tk-card"><span>👑</span><div><b>Fact 3</b><p>The Kings are traditionally called Melchior, Caspar and Balthazar, but their names are not in the Bible.</p></div></div>
+<div class="tk-card"><span>👟</span><div><b>Fact 4</b><p>In Spain and Mexico, children leave their shoes out on the night of January 5 so the Kings can leave gifts.</p></div></div>
+<div class="tk-card"><span>🌾</span><div><b>Fact 5</b><p>In Puerto Rico, kids fill a shoebox with grass or hay for the Kings' camels and slide it under the bed.</p></div></div>
+<div class="tk-card"><span>✉️</span><div><b>Fact 6</b><p>Kids write letters to the Three Kings, just like letters to Santa, telling them how they behaved and what they wish for.</p></div></div>
+<div class="tk-card"><span>🍩</span><div><b>Fact 7</b><p>The Rosca de Reyes is a ring-shaped sweet bread decorated with colorful candied fruit that looks like jewels on a crown.</p></div></div>
+<div class="tk-card"><span>👶</span><div><b>Fact 8</b><p>A tiny baby figure is hidden inside the Mexican rosca. Whoever finds it hosts a tamale party on February 2, Candlemas Day.</p></div></div>
+<div class="tk-card"><span>🎉</span><div><b>Fact 9</b><p>In Spain, big parades called Cabalgatas de Reyes fill the streets on the evening of January 5, and the Kings throw candy to the crowd.</p></div></div>
+<div class="tk-card"><span>🇫🇷</span><div><b>Fact 10</b><p>In France, families share a galette des rois. The person who finds the little charm inside becomes king or queen for the day and wears a paper crown.</p></div></div>
+<div class="tk-card"><span>🎭</span><div><b>Fact 11</b><p>In New Orleans, January 6 is the start of Carnival season, when people begin eating king cake.</p></div></div>
+<div class="tk-card"><span>📅</span><div><b>Fact 12</b><p>January 6 is a public holiday in Spain and Puerto Rico, so many kids have the day off school to play with their new gifts.</p></div></div>
+</div>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-three-kings-day-printable.jpg" alt="Free Three Kings Day coloring page and letter to the Three Kings printable" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<h2>Free Three Kings Day Printable</h2>
+<p>This free 2-page PDF is ready to print on US Letter paper:</p>
+<ul><li><b>Page 1:</b> a Three Kings Day coloring page with the guiding star, three crowns, three gifts and "Feliz Día de Reyes!" in bubble letters.</li><li><b>Page 2:</b> "My Letter to the Three Kings", a gentle writing page where kids share how they were kind, something new they learned, a wish for themselves and a wish for someone they love.</li></ul>
+<div class="tk-cta" style="margin:18px 0">
+<a class="tk-btn gold" href="https://katerinawilhelmina-collab.github.io/free-three-kings-day-printable.pdf" target="_blank" rel="noopener">Download the Free Printable (PDF)</a>
+<p style="margin:10px 0 0;font-size:15px">Free for personal and classroom use.</p>
+</div>
+<h2>Easy Spanish Words for Three Kings Day</h2>
+<div class="tk-words">
+<div class="tk-word"><small>Three Kings Day</small><big>Día de Reyes</big><em>DEE-ah deh RAY-ess</em></div>
+<div class="tk-word"><small>The Wise Kings</small><big>Los Reyes Magos</big><em>lohs RAY-ess MAH-gohs</em></div>
+<div class="tk-word"><small>Star</small><big>Estrella</big><em>ess-TRAY-yah</em></div>
+<div class="tk-word"><small>Crown</small><big>Corona</big><em>koh-ROH-nah</em></div>
+<div class="tk-word"><small>Gift</small><big>Regalo</big><em>reh-GAH-loh</em></div>
+<div class="tk-word"><small>Camel</small><big>Camello</big><em>kah-MAY-yoh</em></div>
+<div class="tk-word"><small>Letter</small><big>Carta</big><em>KAR-tah</em></div>
+<div class="tk-word"><small>Happy Three Kings Day!</small><big>¡Feliz Día de Reyes!</big><em>feh-LEES DEE-ah deh RAY-ess</em></div>
+</div>
+<h2>How Three Kings Day Is Celebrated Around the World</h2>
+<h3>Mexico</h3>
+<p>On the night of January 5, children leave their shoes by the door or near the nativity scene, sometimes with a letter to the Kings. On January 6, families share a Rosca de Reyes with hot chocolate. Everyone cuts their own slice, hoping (or hoping not!) to find the little baby figure, because that person hosts the tamale party on February 2. Want to learn more about Mexico? Take our <a href="https://www.wilhelminadigitalstudio.com/2026/12/lets-travel-to-mexico-fun-facts-for-kids.html">Let's Travel to Mexico trip for kids</a>.</p>
+<h3>Spain</h3>
+<p>Spain is famous for its colorful Cabalgatas de Reyes, evening parades with floats, music and Kings who throw candy to the children. Kids go to bed early, with their shoes ready, and wake up to gifts. The Spanish treat is called Roscón de Reyes, and it often hides a small figure and a dried bean inside.</p>
+<h3>Puerto Rico</h3>
+<p>Children collect fresh grass or hay and put it in a shoebox under their bed for the camels, who are very hungry after their long journey. In the morning, the grass is gone and gifts are in its place.</p>
+<h3>France</h3>
+<p>French families share a galette des rois, a flaky pastry cake with a small charm called a fève hidden inside. The youngest child often sits under the table and calls out who gets each slice, so no one can cheat!</p>
+<h3>United States</h3>
+<p>Many Hispanic families in the US celebrate Día de Reyes at home, with a rosca from a local bakery, a letter to the Kings and a small gift. In New Orleans, January 6 starts the king cake season that lasts until Mardi Gras.</p>
+<h2>7 Fun Three Kings Day Activities for Kids</h2>
+<ul>
+<li><b>Make paper crowns:</b> cut a crown from gold or yellow paper, decorate it with stickers or sequins as "jewels", and have a royal breakfast.</li>
+<li><b>Write a letter to the Kings:</b> use page 2 of the free printable and leave it by your shoes on the night of January 5.</li>
+<li><b>Shoebox for the camels:</b> fill a shoebox with grass, hay or shredded green paper, just like kids in Puerto Rico.</li>
+<li><b>Share a rosca:</b> buy one from a Mexican or Spanish bakery, or bake a simple ring-shaped sweet bread together and hide a small charm inside.</li>
+<li><b>Follow the star:</b> hide a paper star in the house with little clues, and let kids "follow the star" to a small surprise.</li>
+<li><b>Map the journey:</b> find Bethlehem, Spain, Mexico and Puerto Rico on a world map and talk about how each place celebrates.</li>
+<li><b>Color and display:</b> color page 1 of the printable and hang it next to your Christmas decorations until the tree comes down.</li>
+</ul>
+<h2>Quick Three Kings Day Quiz</h2>
+<p>How much do you remember? Think of your answer, then tap to check.</p>
+<div class="tk-q"><p style="margin:0">On what date is Three Kings Day?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>January 6</b></p></details></div>
+<div class="tk-q"><p style="margin:0">What did the Wise Men follow to find baby Jesus?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>A bright star</b></p></details></div>
+<div class="tk-q"><p style="margin:0">Name the three gifts.</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Gold, frankincense and myrrh</b></p></details></div>
+<div class="tk-q"><p style="margin:0">What do kids in Puerto Rico put in a shoebox for the camels?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>Grass or hay</b></p></details></div>
+<div class="tk-q"><p style="margin:0">What is hidden inside a Mexican Rosca de Reyes?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>A tiny baby figure</b></p></details></div>
+<div class="tk-q"><p style="margin:0">How do you say "Happy Three Kings Day" in Spanish?</p><details><summary>Tap to check</summary><p style="margin:4px 0 0"><b>¡Feliz Día de Reyes!</b></p></details></div>
+<h2>FAQ</h2>
+<h3>Is Three Kings Day the same as Epiphany?</h3>
+<p>Yes. Epiphany is the church name for January 6, the day that remembers the visit of the Wise Men. Three Kings Day and Día de Reyes are the names most families use.</p>
+<h3>Why do kids get gifts on Three Kings Day?</h3>
+<p>Because the Wise Men brought gifts to baby Jesus. In many Spanish-speaking countries, the Kings bring the main gifts, while in other families Santa comes on Christmas and the Kings bring a smaller gift on January 6.</p>
+<h3>What age is the free printable for?</h3>
+<p>The coloring page works for ages 3 and up. The letter page is best for kids ages 5 to 10, and younger kids can draw their wishes instead of writing.</p>
+<h3>Can I use the printable in my classroom?</h3>
+<p>Yes, you are welcome to print it for your own family or classroom. Please share the link to this post instead of the PDF file.</p>
+<div class="tk-cta">
+<h2 style="margin-top:0">Travel to Mexico Next!</h2>
+<p>Keep the fiesta going with my printable Let's Travel to Mexico pack: a kids passport, fun facts, Spanish words, a flag to color, a quiz and a passport stamp.</p>
+<a class="tk-btn" href="https://payhip.com/b/CIVoO" target="_blank" rel="noopener">See the Mexico Printable Pack</a>
+<a class="tk-btn gold" href="https://katerinawilhelmina-collab.github.io/free-three-kings-day-printable.pdf" target="_blank" rel="noopener">Free Printable PDF</a>
+</div>
+<p>¡Feliz Día de Reyes, little travelers! May your shoes be full of happy surprises.</p>
+</div>
