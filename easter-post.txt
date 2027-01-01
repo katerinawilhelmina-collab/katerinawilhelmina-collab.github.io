@@ -1,0 +1,109 @@
+<style>
+.eb-wrap{font-family:Georgia,serif;color:#3f3850;font-size:18px;line-height:1.75}
+.eb-wrap h2{font-family:'Gilda Display',Georgia,serif;color:#5e8c5c;font-size:30px;margin:36px 0 10px}
+.eb-wrap h3{color:#6b5a8a;font-size:22px;margin:22px 0 6px}
+.eb-disc{background:#f6f9f2;border:1px dashed #b9d3b0;border-radius:12px;padding:12px 16px;font-size:15px;color:#5a6a58;margin:16px 0}
+.eb-box{background:#f3f0fb;border-left:5px solid #a99bd6;border-radius:12px;padding:16px 20px;margin:20px 0}
+.eb-card{background:#fff;border:1px solid #dfe9d9;border-radius:20px;padding:18px 22px;margin:18px 0;box-shadow:0 6px 18px rgba(94,140,92,.08)}
+.eb-card .eb-tag{display:inline-block;background:#e8f2e3;color:#4d7a4b;font:600 13px Arial,sans-serif;letter-spacing:.5px;padding:4px 12px;border-radius:20px;margin-bottom:6px}
+.eb-btn{display:inline-block;background:linear-gradient(135deg,#86b57f,#5e8c5c);color:#fff !important;text-decoration:none !important;font:600 16px Arial,sans-serif;padding:12px 28px;border-radius:40px;box-shadow:0 6px 14px rgba(94,140,92,.3);margin-top:6px}
+.eb-btn:hover{opacity:.9}
+.eb-cta{text-align:center;background:linear-gradient(135deg,#eef6e9,#f6f1fb 55%,#fdf3ea);border-radius:24px;padding:26px 18px;margin:34px 0}
+.eb-cta .eb-btn2{display:inline-block;background:#6b5a8a;color:#fff !important;text-decoration:none !important;font:600 16px Arial,sans-serif;padding:12px 28px;border-radius:40px;margin:6px}
+</style>
+<div class="eb-wrap">
+<div class="eb-disc"><b>Disclosure:</b> This post contains Amazon affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</div>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-easter-basket-ideas-hero.jpg" alt="Easter basket ideas for kids 2027 with pastel eggs" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>An Easter basket doesn't need to be overflowing with candy to feel magical. Some of the sweetest baskets hold a soft bunny to cuddle, a book to read together, a little craft for a rainy afternoon and something that gets the kids outside on the first warm spring days.</p>
+<p>Easter 2027 falls on Sunday, March 28, so there is plenty of time to plan. I put together cozy, mostly screen-free Easter basket ideas for toddlers, little crafters and big kids, plus the basket itself and the filler to make it look full and pretty.</p>
+<!--more-->
+<div class="eb-box"><b>Quick tip:</b> Use a simple "something to hug, something to read, something to make, something to play" rule. It keeps the basket balanced, thoughtful and easy on the budget.</div>
+
+<h2>Easter Basket Ideas for Babies and Toddlers</h2>
+<p>Soft, sturdy and made for little hands. For children under 3, always choose age-appropriate toys and skip small items that could be a choking hazard.</p>
+<div class="eb-card"><span class="eb-tag">TO HUG</span>
+<h3>Melissa and Doug Plush Bunny</h3>
+<p>A soft, huggable stuffed bunny from Melissa and Doug, a brand many parents trust for classic toys. A sweet first Easter friend that can stay by their side long after the chocolate is gone.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B004N7NFSK?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+<div class="eb-card"><span class="eb-tag">TO READ</span>
+<h3>Llama Llama Easter Egg (Board Book)</h3>
+<p>A sturdy board book from the much-loved Llama Llama series by Anna Dewdney. The short, rhyming story and bright pictures are perfect for reading aloud on Easter morning.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/0451469828?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+<div class="eb-card"><span class="eb-tag">TO TOUCH AND READ</span>
+<h3>Biscuit's Pet and Play Easter</h3>
+<p>A touch-and-feel Easter book starring Biscuit, the friendly little puppy. Toddlers love feeling the different textures on each page while you read together.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/0061128392?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+
+<h2>Easter Basket Ideas for Little Crafters</h2>
+<p>For kids who love to color, paint, stick and create. These make a perfect Easter weekend activity at the kitchen table.</p>
+<div class="eb-card"><span class="eb-tag">EASTER CLASSIC</span>
+<h3>PAAS Egg Decorating Kit</h3>
+<p>PAAS has been an American Easter tradition for generations. This kit has everything you need to dye and decorate hard-boiled eggs with the kids. An adult should handle the hot eggs and help with the dye cups.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B007DC85BY?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+<div class="eb-card"><span class="eb-tag">TO MAKE</span>
+<h3>Imagimake Unicorn Suncatcher Painting Kit</h3>
+<p>A creative painting kit where kids color their own unicorn suncatchers. Hang the finished pieces in a sunny window and watch the colors glow all spring.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B0CDWPPDVD?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+<div class="eb-card"><span class="eb-tag">TO STICK</span>
+<h3>Easter Stickers for Kids</h3>
+<p>A set of cheerful Easter stickers for cards, crafts, journals and egg hunts. Stickers are one of the easiest ways to keep little hands busy, and they fit perfectly in a basket.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B0DTCQFKWC?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+
+<h2>Easter Basket Ideas for Outdoor Play</h2>
+<p>Spring is the perfect time to get outside. These classic fillers make the whole family want to go play in the sunshine.</p>
+<div class="eb-card"><span class="eb-tag">TO PLAY OUTSIDE</span>
+<h3>Washable Sidewalk Chalk</h3>
+<p>Non-toxic, washable sidewalk chalk for drawing bunnies, hopscotch and rainbows on the driveway. Tip: tuck it in next to the stickers for an all-day art afternoon.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B0DFHMBPN8?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+<div class="eb-card"><span class="eb-tag">TO BLOW</span>
+<h3>Bubble Wands for Kids</h3>
+<p>A bundle of bubble wands that are great as Easter basket stuffers, egg hunt prizes or party favors. One pack is enough to share with siblings and cousins.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B01FI4GSLM?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+
+<h2>Easter Basket Ideas for Big Kids</h2>
+<p>Older kids still love a basket! These keep them busy, focused and proud of what they built.</p>
+<div class="eb-card"><span class="eb-tag">TO BUILD</span>
+<h3>LEGO Easter Rabbits Display</h3>
+<p>A LEGO set with 288 pieces to build cute Easter bunnies and a spring display. A fun project for an Easter afternoon that looks lovely on a shelf afterward. It has small parts, so keep it away from little siblings.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B09RQ67B4T?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+<div class="eb-card"><span class="eb-tag">TO PUZZLE</span>
+<h3>Mini Easter Egg Puzzles (12 Pack)</h3>
+<p>A set of 12 small egg-shaped puzzles that work as basket stuffers, egg hunt surprises or classroom prizes. Quick to solve and fun to trade with friends.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B0FK5GBTXP?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+<div class="eb-card"><span class="eb-tag">TO FILL</span>
+<h3>Fillable Plastic Easter Eggs</h3>
+<p>A big pack of colorful plastic eggs you can open and fill with stickers, mini puzzles, coins or small treats. Perfect for the egg hunt and for filling out the basket.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B0795B8H6L?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+
+<h2>The Basket and the Filler</h2>
+<div class="eb-card"><span class="eb-tag">THE BASKET</span>
+<h3>Colorful Easter Baskets for Kids</h3>
+<p>Colorful plastic Easter baskets that are easy for little ones to carry on the egg hunt. Having one per child keeps everything fair and tidy.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B09NKV2G8Q?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+<div class="eb-card"><span class="eb-tag">THE FILLER</span>
+<h3>Crinkle Cut Paper Shred</h3>
+<p>Multi-color crinkle cut paper shred makes a soft, colorful bed for everything in the basket. Being paper, it is a nice alternative to plastic Easter grass.</p>
+<a class="eb-btn" href="https://www.amazon.com/dp/B0D93BZHZL?tag=wilhelminastu-20" target="_blank" rel="nofollow sponsored noopener">Check Price on Amazon</a></div>
+
+<h2>Add a Printable to the Basket</h2>
+<p>One of my favorite basket fillers costs almost nothing: a printable activity book! Print the pages, tie them with a ribbon and tuck them in next to the crayons. My Easter Activity Book is full of coloring pages, puzzles and games for a calm, screen-free Easter morning.</p>
+<div class="eb-cta">
+<h2 style="margin-top:0">Easter Activity Book for Kids</h2>
+<p>42 printable pages of Easter coloring, puzzles and games. Print at home in minutes and add it to every basket.</p>
+<a class="eb-btn" href="https://payhip.com/b/fljGT">Get the Activity Book</a>
+<a class="eb-btn2" href="https://www.wilhelminadigitalstudio.com/2026/12/easter-activities-for-kids.html">20 Easter Activities for Kids</a>
+</div>
+
+<h2>Easter Basket FAQ</h2>
+<h3>When is Easter 2027?</h3>
+<p>Easter Sunday is on March 28, 2027. If you are mailing baskets or ordering online, try to shop by mid-March.</p>
+<h3>What do you put in an Easter basket besides candy?</h3>
+<p>Books, stuffed animals, craft kits, stickers, sidewalk chalk, bubbles, puzzles, building sets and printable activity pages all make wonderful candy-free fillers.</p>
+<h3>How much should I spend on an Easter basket?</h3>
+<p>There is no right amount. A few thoughtful items, like a book, a small toy and an activity, feel just as special as a big basket. Printables and outdoor toys are budget-friendly ways to fill it up.</p>
+<h3>What is safe for a baby's Easter basket?</h3>
+<p>Choose soft toys and board books made for their age, and skip plastic eggs, small toys and hard candy. Always check the age label on each product.</p>
+
+<p>I hope these ideas help you put together a basket your kids will love. Happy Easter!</p>
+<div class="eb-disc"><b>Disclosure:</b> This post contains Amazon affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</div>
+</div>
