@@ -1,0 +1,79 @@
+<style>
+.vc-wrap{font-family:Georgia,serif;color:#4a2636;font-size:18px;line-height:1.75}
+.vc-wrap h2{font-family:'Gilda Display',Georgia,serif;font-size:30px;margin:38px 0 8px;color:#b0355f}
+.vc-wrap h3{color:#7a3e5c;font-size:21px;margin:22px 0 4px}
+.vc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:16px 0}
+.vc-card{background:#fdf0f4;border-radius:18px;padding:14px 16px;border-top:6px solid var(--c)}
+.vc-card b{display:block;color:#5a2a40;font:700 16px Arial,sans-serif}
+.vc-card p{margin:4px 0 0;font-size:16.5px;line-height:1.5}
+.vc-box{background:#fff5f8;border-left:5px solid #d9739a;border-radius:12px;padding:16px 20px;margin:20px 0}
+.vc-q{background:#fff5f8;border-radius:14px;padding:10px 18px;margin:10px 0}
+.vc-q summary{cursor:pointer;color:#b0355f;font:600 15px Arial,sans-serif}
+.vc-cta{text-align:center;background:linear-gradient(175deg,#fbd9e5,#fdf0f4 55%,#fff7f0);border-radius:24px;padding:28px 18px;margin:34px 0}
+.vc-cta h3{margin-top:0}
+.vc-btn{display:inline-block;background:linear-gradient(135deg,#d9739a,#b0355f);color:#fff !important;text-decoration:none !important;font:700 17px Arial,sans-serif;padding:14px 30px;border-radius:40px;box-shadow:0 6px 16px rgba(176,53,95,.3);margin:6px}
+.vc-btn.alt{background:#7a3e5c;box-shadow:0 6px 16px rgba(122,62,92,.3)}
+.vc-free{text-align:center;background:#fdf0f4;border:2px dashed #eab3c6;border-radius:22px;padding:22px 18px;margin:30px 0}
+</style>
+<div class="vc-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-classroom-valentine-cards-hero.jpg" alt="Printable classroom Valentine cards for kids with a fairy, owl, dragon and robot" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+<p>Here's a little secret for busy parents and teachers: kids don't need a perfect handmade card for every classmate. They need something cute, quick to sign and fun to hand out. That's exactly why I made these printable classroom Valentine cards.</p>
+<p>Wilhelmina and her friends, a tiny wizard, a happy dragon, a robot, an astronaut, a unicorn and a wise little owl, each bring a punny Valentine message to the class card exchange. Below you'll find the ideas behind each card, easy tips for the exchange and a <b>free page of color-your-own Valentine cards</b> you can print today.</p>
+<!--more-->
+<div class="vc-box"><b>Good to know:</b> Valentine's Day 2027 falls on Sunday, February 14, so many classes will celebrate on Friday, February 12. Print early and let the kids sign a few cards each evening.</div>
+
+<h2>The 8 Punny Card Designs</h2>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-classroom-valentine-cards-designs.jpg" alt="8 printable classroom Valentine card designs with punny messages" style="width:100%;max-width:700px;height:auto;border-radius:16px"></p>
+<div class="vc-grid">
+<div class="vc-card" style="--c:#c46fa8"><b>Wilhelmina the fairy</b><p>You're Magical, Valentine!</p></div>
+<div class="vc-card" style="--c:#d9739a"><b>Sprinkle the unicorn</b><p>There's no one quite as uni-que as you!</p></div>
+<div class="vc-card" style="--c:#9a6a8a"><b>Hazel the owl</b><p>Owl always be your friend!</p></div>
+<div class="vc-card" style="--c:#4f8a6e"><b>Milo the little wizard</b><p>You're spell-tacular!</p></div>
+<div class="vc-card" style="--c:#4f9a86"><b>Sparky the dragon</b><p>You're dragon-tastic!</p></div>
+<div class="vc-card" style="--c:#3f8f8a"><b>Beep the robot</b><p>You make my heart go beep!</p></div>
+<div class="vc-card" style="--c:#4a7fa8"><b>Cosmo the astronaut</b><p>You're out of this world!</p></div>
+<div class="vc-card" style="--c:#c0395f"><b>Classic hearts</b><p>Happy Valentine's Day, Friend!</p></div>
+</div>
+<p>Every card has lines for "To" and "From," so even little ones who are just learning to write can sign their own name.</p>
+
+<h2>What Is Inside the Printable Pack</h2>
+<ul>
+<li><b>40 color cards:</b> one page with all 8 designs and 4 pages with 2 designs each, 8 cards per page.</li>
+<li><b>8 color-your-own cards</b> with a big heart where kids can draw themselves.</li>
+<li><b>8 write-your-own cards</b> for a personal note to a best friend or teacher.</li>
+<li><b>12 round treat tags</b> for candy bags, pencils or small gifts.</li>
+<li><b>My Class Valentine List</b>, a checklist so nobody gets left out.</li>
+</ul>
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-classroom-valentine-treat-tags.jpg" alt="Printable Valentine treat tags for kids with cute characters" style="width:100%;max-width:520px;height:auto;border-radius:16px"></p>
+<p>That's 56 cards and 12 treat tags in one PDF, in US Letter size. Each card is 3.75 x 2.5 inches, about the size of a store-bought classroom Valentine.</p>
+<div class="vc-cta"><h3>Make the card exchange easy</h3><p>56 printable cards, 12 treat tags and a class list, ready to print tonight.</p>
+<a class="vc-btn" href="https://katerinawilhelmina.gumroad.com/l/magical-classroom-valentines">Get the Cards</a> <a class="vc-btn alt" href="https://payhip.com/b/38vus">Buy on Payhip</a> <a class="vc-btn alt" href="https://ko-fi.com/s/71a7f35348">Buy on Ko-fi</a></div>
+
+<h2>Free Printable: Color-Your-Own Valentine Cards</h2>
+<div class="vc-free"><p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-classroom-valentine-color-cards.jpg" alt="Free printable color your own Valentine cards for kids" style="width:100%;max-width:420px;height:auto;border-radius:14px"></p>
+<p>Print a free page of 8 black-and-white Valentine cards kids can color themselves, plus the class checklist. Perfect for a rainy afternoon or a quick classroom activity.</p>
+<a class="vc-btn" href="https://katerinawilhelmina-collab.github.io/free-valentine-color-your-own-cards.pdf">Download the Free Cards</a></div>
+
+<h2>How to Make Classroom Valentines Easy</h2>
+<ol>
+<li><b>Get the class list first.</b> Ask the teacher for first names, and check whether the class wants cards signed to everyone or left blank.</li>
+<li><b>Print on cardstock.</b> White cardstock (65 to 110 lb) makes the cards feel special and keeps them from bending in backpacks.</li>
+<li><b>Cut with a paper trimmer.</b> The dashed lines are straight, so a trimmer turns one page into 8 cards in a minute.</li>
+<li><b>Sign a few each day.</b> Five cards an evening is much easier for little hands than thirty in one night.</li>
+<li><b>Add a small treat.</b> Tape on a pencil, a sticker or a lollipop, or tie a treat tag to a small goodie bag.</li>
+</ol>
+<div class="vc-box"><b>Tip for teachers:</b> The color-your-own cards make a calm Valentine's activity for the whole class, and the finished cards can go home as a gift for families.</div>
+
+<h2>More Valentine Fun for Kids</h2>
+<p>Keep the Valentine's spirit going with my <a href="https://www.wilhelminadigitalstudio.com/2026/12/easy-valentine-crafts-for-kids.html">15 Easy Valentine Crafts for Kids</a>, try the <a href="https://www.wilhelminadigitalstudio.com/2026/12/blog-post_733.html">12 Valentine's Day Science Experiments for Kids</a>, or grab the <a href="https://payhip.com/b/PmExp">Valentine's Day Activity Book for Kids</a> with coloring pages, mazes and love coupons. Shopping for gifts? My <a href="https://www.wilhelminadigitalstudio.com/2027/01/valentines-day-gift-ideas.html">Valentine's Day Gift Ideas</a> guide has sweet finds for kids, friends and family.</p>
+<p>Prefer cute animals? I also have a <a href="https://katerinawilhelmina.gumroad.com/l/classroom-valentine-cards">24-card classroom Valentine set with bunnies, kittens and puppies</a> and pencil tags.</p>
+
+<h2>Classroom Valentine Questions</h2>
+<details class="vc-q"><summary>How many Valentine cards does my child need?</summary><p>Usually one for every classmate, plus one or two for the teacher. Most classes have 18 to 28 kids, so the 56 cards in this pack are plenty, with extras for friends and family.</p></details>
+<details class="vc-q"><summary>What paper should I print on?</summary><p>White cardstock gives the nicest result, but regular printer paper works too. Print at 100% scale (actual size) so the cards keep their size.</p></details>
+<details class="vc-q"><summary>Can kids who can't write yet still use them?</summary><p>Yes! They can trace their name, add a sticker or draw in the color-your-own heart. A grown-up can write the "To" line.</p></details>
+<details class="vc-q"><summary>Can I use the cards in my classroom?</summary><p>Yes, teachers can print them for their own class. Please don't share or resell the file.</p></details>
+
+<div class="vc-cta"><h3>Ready for the class party?</h3><p>Print the cards, sign them together and enjoy a sweet, stress-free Valentine's Day.</p>
+<a class="vc-btn" href="https://katerinawilhelmina.gumroad.com/l/magical-classroom-valentines">Get the Cards</a> <a class="vc-btn alt" href="https://payhip.com/b/38vus">Buy on Payhip</a> <a class="vc-btn alt" href="https://ko-fi.com/s/71a7f35348">Buy on Ko-fi</a></div>
+</div>
