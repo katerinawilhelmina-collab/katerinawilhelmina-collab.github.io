@@ -1,0 +1,131 @@
+<style>
+.mp-wrap{font-family:Georgia,serif;color:#4a2c45;font-size:18px;line-height:1.75}
+.mp-wrap h2{font-family:'Gilda Display',Georgia,serif;color:#6e3c82;font-size:30px;margin:34px 0 10px}
+.mp-wrap h3{color:#3f8f7d;font-size:22px;margin:24px 0 8px}
+.mp-box{background:#fbf1f5;border-left:5px solid #c98aa8;border-radius:12px;padding:16px 20px;margin:20px 0}
+.mp-tip{background:#eef8f4;border-left:5px solid #3f8f7d;border-radius:12px;padding:16px 20px;margin:20px 0}
+.mp-wrap table{border-collapse:collapse;width:100%;margin:16px 0;font-size:16px}
+.mp-wrap th,.mp-wrap td{border:1px solid #ead7e1;padding:10px;text-align:left;vertical-align:top}
+.mp-wrap th{background:#fbe3ea;color:#7a2f5a}
+.mp-cta{text-align:center;background:linear-gradient(135deg,#fde7ef,#f3e9fb 55%,#e4f5ef);border-radius:24px;padding:26px 18px;margin:34px 0}
+.mp-btn{display:inline-block;background:#6e3c82;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 34px;border-radius:40px;box-shadow:0 6px 14px rgba(110,60,130,.3);margin:6px}
+.mp-btn.mint{background:#3f8f7d;box-shadow:0 6px 14px rgba(63,143,125,.3)}
+</style>
+<div class="mp-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-leonardo-vs-midjourney.jpg" alt="Leonardo AI vs Midjourney honest comparison for small creators" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+
+<p>I wish someone had told me this before I started making AI images for my shop: <b>the best AI image generator is not the one with the prettiest examples online. It is the one whose free plan, privacy and license fit what you actually sell.</b> Leonardo AI and Midjourney are two of the most popular names, and small creators ask me all the time which one is better.</p>
+
+<p>The honest answer is that they are made for slightly different people. In this comparison I will explain what each tool is, what they cost in 2027, which one has a free plan, who owns the images, and which one I would pick for different kinds of small businesses, from printables and stickers to blog images and pins.</p>
+
+<div class="mp-box"><b>Quick answer:</b> Leonardo AI has a free plan with daily tokens and lots of extra tools, so it is the easier place to start. Midjourney has no free plan or free trial, but many people love its artistic image quality. On both, you should be on a paid plan if you want to sell what you make. On Midjourney, your images are public unless you pay for Pro or Mega.</div>
+
+<h2>What Is Leonardo AI?</h2>
+
+<p>Leonardo AI is an online AI creative studio for images, and more and more for video and design too. You type a prompt, choose a model and a style, and it creates images in seconds. Beyond simple image generation, it has many extra tools, like editing parts of an image, upscaling, removing backgrounds and creating consistent styles.</p>
+
+<p>Leonardo works with <b>tokens</b>. Every generation uses some tokens, and the amount depends on the model and settings you choose. Free users get a small number of tokens every day, and paid users get a bigger monthly amount. On paid plans, unused tokens can move into a rollover bank, with limits depending on the plan, and there is also a relaxed, slower mode on Leonardo's own models, so you can keep creating after your fast tokens run out.</p>
+
+<h2>What Is Midjourney?</h2>
+
+<p>Midjourney is an AI image generator famous for its artistic, painterly and cinematic results. Today you use it in your web browser at midjourney.com, and you can also use it through Discord. It can also create short videos from images.</p>
+
+<p>Midjourney works with <b>GPU time</b> instead of tokens. Each plan gives you a number of "Fast" hours per month. On Standard and higher plans, when your fast hours run out, you can keep generating images in Relax mode, a slower shared queue. The cheapest Basic plan has no Relax mode.</p>
+
+<h2>Prices Compared (2027)</h2>
+
+<table>
+<tr><th></th><th>Leonardo AI</th><th>Midjourney</th></tr>
+<tr><td><b>Free plan</b></td><td>Yes, 150 tokens a day (no rollover)</td><td>No free plan and no free trial</td></tr>
+<tr><td><b>Cheapest paid plan</b></td><td>Essential, $12 a month (about $10 billed yearly)</td><td>Basic, $10 a month</td></tr>
+<tr><td><b>Middle plan</b></td><td>Premium, $30 a month (about $24 billed yearly)</td><td>Standard, $30 a month</td></tr>
+<tr><td><b>Bigger plans</b></td><td>Ultimate, $60 a month (about $48 billed yearly)</td><td>Pro $60 and Mega $120 a month</td></tr>
+<tr><td><b>Yearly discount</b></td><td>About 20%</td><td>20%</td></tr>
+</table>
+
+<p>Prices are in US dollars before tax, as listed in late 2026. Always check the official pricing pages before you pay, because plans change often.</p>
+
+<h2>Commercial Use and Privacy</h2>
+
+<p>This is the part most beginners skip, and it matters a lot if you sell printables, stickers or wall art.</p>
+
+<h3>Leonardo AI</h3>
+<ul>
+<li><b>Paid plans:</b> include commercial rights for what you create.</li>
+<li><b>Free plan:</b> fine for learning and personal projects, but treat it as non-commercial. Your free images are also public, and Leonardo's terms give it rights to use public images. If you plan to sell, upgrade first.</li>
+<li><b>Private images:</b> on paid plans you can keep your creations private.</li>
+</ul>
+
+<h3>Midjourney</h3>
+<ul>
+<li><b>All paid plans:</b> include commercial use, and Midjourney says you own your images, even after you cancel.</li>
+<li><b>Big companies:</b> businesses earning more than $1,000,000 a year must use Pro or Mega. Small shops are fine on Basic or Standard.</li>
+<li><b>Privacy:</b> on Basic and Standard, your images appear in Midjourney's public gallery. Only Pro and Mega include Stealth Mode, which keeps them private. If you do not want others to see your product designs before you launch, keep that in mind.</li>
+</ul>
+
+<div class="mp-box">I am not a lawyer, and license terms change. Also remember that many print-on-demand sites and marketplaces have their own rules about AI art, so always read them before you upload.</div>
+
+<h2>Leonardo vs Midjourney: Side by Side</h2>
+
+<table>
+<tr><th></th><th>Leonardo AI</th><th>Midjourney</th></tr>
+<tr><td><b>Best for</b></td><td>Beginners, variety of tools, consistent styles</td><td>Artistic, high-end looking images</td></tr>
+<tr><td><b>Free to try</b></td><td>Yes</td><td>No</td></tr>
+<tr><td><b>Extra tools</b></td><td>Many: editing, upscaling, background removal, video</td><td>Editing, variations, upscaling, video</td></tr>
+<tr><td><b>Privacy</b></td><td>Private images on paid plans</td><td>Public unless you pay for Pro or Mega</td></tr>
+<tr><td><b>Learning curve</b></td><td>Easy, lots of presets</td><td>Easy to start, takes practice to master prompts</td></tr>
+</table>
+
+<h2>Which One Should You Choose?</h2>
+
+<ul>
+<li><b>You are just starting and want to test AI art for free:</b> Leonardo AI, because you can learn without paying anything.</li>
+<li><b>You want the most artistic, beautiful images for wall art, book covers or mood boards:</b> many creators prefer Midjourney's look, and Standard is a good place to start.</li>
+<li><b>You need to keep new product designs secret:</b> Leonardo on a paid plan, or Midjourney Pro.</li>
+<li><b>You make lots of images every month:</b> compare Leonardo's relaxed generation with Midjourney's Relax mode on Standard and up. Both help you keep creating without extra costs.</li>
+<li><b>You only need a few blog images or pins a month:</b> you might not need either one. Free tools like the AI image generators inside Canva or Bing can be enough.</li>
+</ul>
+
+<p>Whatever you choose, a clear visual style makes your shop look professional. I talk about that in <a href="https://www.wilhelminadigitalstudio.com/2026/12/how-to-create-a-brand-kit-for-small-business.html">How to Create a Brand Kit for Your Small Business</a>. And if you sell printed products, my guide to <a href="https://www.wilhelminadigitalstudio.com/2027/01/what-is-kittl-beginners-guide.html">Kittl for print on demand</a> shows how to turn images into shop-ready designs.</p>
+
+<h2>5 Prompts to Try in Either Tool</h2>
+
+<div class="mp-tip">
+<p>1. "Vintage watercolor bouquet of pink roses and peonies, soft pastel colors, white background, greeting card style"</p>
+<p>2. "Cute cartoon fox reading a book under a tree, children's book illustration, warm cozy colors"</p>
+<p>3. "Minimalist boho wall art, abstract sun and hills, terracotta and beige, textured paper"</p>
+<p>4. "Cozy desk flat lay with a planner, coffee and dried flowers, soft morning light, top view"</p>
+<p>5. "Whimsical fairy with butterfly wings in a garden, watercolor style, dreamy pastel palette"</p>
+</div>
+
+<div class="mp-tip"><b>Tip:</b> describe the style, colors, background and purpose (like "greeting card" or "sticker, white background") instead of just the subject. And never ask for a famous character or a living artist's style if you plan to sell the image.</div>
+
+<h2>My Honest Take</h2>
+
+<p><b>Start with Leonardo's free plan</b> to learn how AI image prompts work. It costs nothing and teaches you what you actually need. If you fall in love with AI art and want that special, artistic Midjourney look for wall art or covers, try one month of Midjourney Basic or Standard and see if it is worth it for your shop.</p>
+
+<p>And remember: AI images are a starting point, not a finished product. Adding your own text, colors, edits and ideas is what turns them into something truly yours, and it makes your products stand out in a sea of similar AI images.</p>
+
+<h2>FAQ</h2>
+
+<h3>Is Leonardo AI free?</h3>
+<p>Yes. The free plan gives you 150 tokens a day. For commercial use and private images, choose a paid plan.</p>
+
+<h3>Does Midjourney have a free trial?</h3>
+<p>No. Midjourney currently has no free plan or free trial, so you need a paid plan starting at $10 a month.</p>
+
+<h3>Can I sell images made with Midjourney or Leonardo?</h3>
+<p>Yes, on paid plans. Midjourney requires Pro or Mega for companies earning over $1,000,000 a year. Also follow the rules of the marketplace where you sell.</p>
+
+<h3>Are my Midjourney images private?</h3>
+<p>Not by default. Only Pro and Mega plans include Stealth Mode. On Basic and Standard, your images appear in the public gallery.</p>
+
+<div class="mp-cta">
+<p style="font-size:22px;color:#6e3c82;margin:0 0 8px"><b>Exploring AI tools for your small business?</b></p>
+<p style="margin:0 0 14px">Read my other honest beginner guides next.</p>
+<a class="mp-btn" href="https://www.wilhelminadigitalstudio.com/2027/01/what-is-kittl-beginners-guide.html">Kittl Guide</a>
+<a class="mp-btn mint" href="https://www.wilhelminadigitalstudio.com/p/beginner-guides.html">All Beginner Guides</a>
+</div>
+
+<p style="font-size:15px;color:#7a6070"><i>Prices and terms were checked in late 2026 and can change at any time. This article is not sponsored by Leonardo AI or Midjourney.</i></p>
+</div>
