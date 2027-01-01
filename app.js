@@ -10,7 +10,7 @@ var COLORS=[
  {n:'Orange',h:30,s:3.0,v:1.15,dot:'#f2a66b',light:'#fbdcc4',dark:'#b35d22',w:['Warmth','Adventure','Creativity','Fun','Enthusiasm'],p:'Turning every plan into an adventure.'},
  {n:'Red',h:358,s:1.9,v:.93,dot:'#d9675c',light:'#f5cbc6',dark:'#9b2c2c',w:['Courage','Passion','Energy','Love','Confidence'],p:'Brave, bold and big-hearted.'},
  {n:'Midnight',h:222,s:1.4,v:.62,dot:'#4a5a85',light:'#d8dded',dark:'#26304f',w:['Wisdom','Mystery','Dreams','Focus','Strength'],p:'Calm and wise, like a night sky full of stars.'},
- {n:'Royalberry',h:328,s:1.6,v:.85,dot:'linear-gradient(135deg,#7a4ab0,#c0392b)',light:'#ecd2e2',dark:'#6e2448',w:['Royal','Bold','Brave','Dreamy','Deep'],p:'The 2027 color trend for purple and red lovers.'}
+ {n:'Royalberry',h:328,dual:[270,352],s:1.6,v:.85,dot:'linear-gradient(135deg,#7a4ab0,#c0392b)',light:'#ecd2e2',dark:'#6e2448',w:['Royal','Bold','Brave','Dreamy','Deep'],p:'The 2027 color trend for purple and red lovers.'}
 ];
 var HEROES=[
  {id:'wilhelmina',name:'Wilhelmina',kind:'the fairy',base:'Pink',c:330,lo:245,hi:366,k:.5,vmin:0,smin:.06,wrap:20,satF:.55,face:[152.2,65.7,23.4,28.8],page:false},
@@ -109,20 +109,20 @@ document.addEventListener('click',function(e){
 });
 
 /* ---------- home ---------- */
-HEROES.forEach(function(h){var im=new Image();im.src='heroes-'+h.id+'.webp';im.alt=h.name;$('homeHeroes').appendChild(im);});
+HEROES.forEach(function(h){var im=new Image();im.src='heroes/'+h.id+'.webp';im.alt=h.name;$('homeHeroes').appendChild(im);});
 
 function buildPick(){
   var g=$('pickGrid');g.innerHTML='';
   $('pickTitle').textContent=mode==='magic'?'Color Magic':'Coloring Book';
   HEROES.filter(function(h){return mode==='magic'||h.page;}).forEach(function(h){
     var b=document.createElement('button');b.className='pick-card';
-    b.innerHTML='<img src="heroes-'+h.id+'.webp" alt=""><b>'+h.name+'</b><small>'+h.kind+'</small>';
+    b.innerHTML='<img src="heroes/'+h.id+'.webp" alt=""><b>'+h.name+'</b><small>'+h.kind+'</small>';
     b.onclick=function(){pop();if(mode==='magic'){openMagic(h);}else{openBook(h);}};
     g.appendChild(b);
   });
   if(mode==='book'){
     SCENES.forEach(function(sc){var b=document.createElement('button');b.className='pick-card';
-      b.innerHTML='<img src="pages-'+sc.id+'.png" alt="" class="page-thumb"><b>'+sc.name+'</b><small>'+sc.kind+'</small>';
+      b.innerHTML='<img src="pages/'+sc.id+'.png" alt="" class="page-thumb"><b>'+sc.name+'</b><small>'+sc.kind+'</small>';
       b.onclick=function(){pop();openBook(sc);};g.appendChild(b);});
     var fb=document.createElement('button');fb.className='pick-card free';
     fb.innerHTML='<div class="free-ic">🎨</div><b>Draw Your Own</b><small>a blank page and hero stickers</small>';
@@ -142,7 +142,7 @@ function openMagic(h){
     var bi=0;for(var i=0;i<COLORS.length;i++){if(COLORS[i].n===h.base){bi=i;}}
     pick(bi,true);
   };
-  img.src='heroes-'+h.id+'.webp';
+  img.src='heroes/'+h.id+'.webp';
 }
 function analyse(){
   var d=base.data,n=d.length/4,W=cv.width,h=hero;
@@ -167,7 +167,7 @@ function render(ci){
   for(var i=0;i<n;i++){
     var j=i*4,m=M[i];o[j+3]=d[j+3];
     if(m<=0){o[j]=d[j];o[j+1]=d[j+1];o[j+2]=d[j+2];continue;}
-    var hh=((c.h+(HU[i]-h.c)*h.k)%360+360)%360/60,s=Math.min(1,S[i]*sm),v=Math.min(1,V[i]*c.v);
+    var ch=c.h,sm2=1;if(c.dual){var ty=((i/cv.width)|0)/cv.height;ty=ty<.3?0:(ty>.56?1:(ty-.3)/.26);ty=ty*ty*(3-2*ty);ch=c.dual[0]+(c.dual[1]-c.dual[0])*ty;sm2=1.5+ty*.6;}var hh=((ch+(HU[i]-h.c)*h.k)%360+360)%360/60,s=Math.min(1,S[i]*sm*(S[i]>.08?sm2:1)),v=Math.min(1,V[i]*c.v*(sm2>1?.95:1));
     var k=Math.floor(hh),f=hh-k,p=v*(1-s),q=v*(1-s*f),t=v*(1-s*(1-f)),R,G,B;
     switch(k%6){case 0:R=v;G=t;B=p;break;case 1:R=q;G=v;B=p;break;case 2:R=p;G=v;B=t;break;case 3:R=p;G=q;B=v;break;case 4:R=t;G=p;B=v;break;default:R=v;G=p;B=q;}
     o[j]=d[j]*(1-m)+R*255*m;o[j+1]=d[j+1]*(1-m)+G*255*m;o[j+2]=d[j+2]*(1-m)+B*255*m;
@@ -185,10 +185,10 @@ function pick(i,quiet){
   cur=i;var c=COLORS[i];
   cv.style.opacity=.35;
   setTimeout(function(){cx.putImageData(render(i),0,0);cv.style.opacity=1;},150);
-  $('cName').textContent=c.n;$('cName').style.color=c.dark;
+  $('cName').textContent=c.dual?('\uD83D\uDC51 Royalberry '+(hero.id==='wilhelmina'?'Fairy':hero.name)):c.n;$('cName').style.color=c.dark;
   var w=$('cWords');w.innerHTML='';
   c.w.forEach(function(t){var b=document.createElement('b');b.textContent=t;b.style.background=c.light;b.style.color=c.dark;w.appendChild(b);});
-  $('cPhrase').textContent=c.p;
+  $('cPhrase').textContent=c.dual?'A special royal look in purple and red, the color trend of 2027!':c.p;
   var d=$('dots').children;for(var j=0;j<d.length;j++){d[j].classList.toggle('on',j===i);}
   if(!quiet){sparkle(c.n==='Royalberry'?'#b04a78':c.dot);happy();}
 }
@@ -229,7 +229,7 @@ function openBook(h){
     for(var i=0;i<600*700;i++){var l=p[i*4];wall[i]=l<150?1:0;p[i*4]=p[i*4+1]=p[i*4+2]=40;p[i*4+3]=l<150?255:Math.max(0,180-l);}
     lcx.clearRect(0,0,600,700);lcx.putImageData(d,0,0);
   };
-  img.src='pages-'+h.id+'.png';
+  img.src='pages/'+h.id+'.png';
 }
 function buildPalette(){
   var p=$('palette');p.innerHTML='';
@@ -268,7 +268,7 @@ function fill(x,y){
 }
 var drawing=false,last=null;
 var stampImg=null;
-HEROES.forEach(function(h){var b=document.createElement('button');b.className='stamp';b.innerHTML='<img src="heroes-'+h.id+'.webp" alt="'+h.name+'">';
+HEROES.forEach(function(h){var b=document.createElement('button');b.className='stamp';b.innerHTML='<img src="heroes/'+h.id+'.webp" alt="'+h.name+'">';
   b.onclick=function(){stampImg=b.querySelector('img');setTool('stamp');var all=$('stampRow').children;for(var j=0;j<all.length;j++){all[j].classList.toggle('on',all[j]===b);}say(h.name+'! Tap the page to add a sticker.');};
   $('stampRow').appendChild(b);});
 ccv.addEventListener('pointerdown',function(e){
@@ -370,21 +370,21 @@ function confetti(){
   for(var i=0;i<40;i++){var c=document.createElement('span');c.className='confetti';c.style.left=Math.random()*100+'vw';c.style.background=cols[i%cols.length];c.style.animationDuration=(1.6+Math.random()*1.4)+'s';c.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(c);(function(el){setTimeout(function(){el.remove();},3500);})(c);}
 }
 function celebrate(h,cb){
-  $('celeImg').hidden=false;$('celeEmoji').hidden=true;$('celeImg').src='heroes-'+h.id+'.webp';$('celeTitle').textContent='5 stars!';
+  $('celeImg').hidden=false;$('celeEmoji').hidden=true;$('celeImg').src='heroes/'+h.id+'.webp';$('celeTitle').textContent='5 stars!';
   $('celeText').textContent='You won a '+h.name+' sticker!';
   $('celebrate').hidden=false;confetti();fanfare();say('Hooray! You won a '+h.name+' sticker!');
   $('celeOk').onclick=function(){$('celebrate').hidden=true;pop();if(cb){cb();}};
 }
 /* menu */
-$('menuBuddy').src='heroes-sparky.webp';
-document.querySelector('[data-go="shapes"]').addEventListener('click',function(){var h=randHero();$('menuBuddy').src='heroes-'+h.id+'.webp';say("Let's play with shapes and colors!");});
+$('menuBuddy').src='heroes/sparky.webp';
+document.querySelector('[data-go="shapes"]').addEventListener('click',function(){var h=randHero();$('menuBuddy').src='heroes/'+h.id+'.webp';say("Let's play with shapes and colors!");});
 $('goFind').onclick=function(){game=null;pop();musicStop();show('find');drawStars();newFind();};
 $('goPuzzle').onclick=function(){game=null;pop();musicStop();show('puzzle');drawStars();newPuzzle();};
 $('goStickers').onclick=function(){pop();show('stickers');buildStickers();};
 function buildStickers(){
   var g=$('stickerGrid');g.innerHTML='';
   HEROES.forEach(function(h){var d=document.createElement('div');d.className='sticker';
-    if(progress.stickers.indexOf(h.id)>=0){d.innerHTML='<img src="heroes-'+h.id+'.webp" alt="'+h.name+'">';d.onclick=function(){say('Hi! I am '+h.name+'!');};}else{d.textContent='?';}
+    if(progress.stickers.indexOf(h.id)>=0){d.innerHTML='<img src="heroes/'+h.id+'.webp" alt="'+h.name+'">';d.onclick=function(){say('Hi! I am '+h.name+'!');};}else{d.textContent='?';}
     g.appendChild(d);});
   EXTRA.forEach(function(e){var d=document.createElement('div');d.className='sticker';if(progress.extra&&progress.extra.indexOf(e[1])>=0){d.innerHTML='<span class="ex">'+e[0]+'</span>';}else{d.textContent='?';}g.appendChild(d);});
   var left=5-progress.stars%5;
@@ -395,7 +395,7 @@ var findTarget=null,findLock=false,findText='';
 function newFind(cfg){
   findLock=false;var lv=progress.level,n=lv<4?3:(lv<10?4:6),type=lv<3?'color':(lv<6?'shape':'both');
   if(cfg){n=cfg.n;type=cfg.type;}
-  var buddy=randHero();$('findBuddy').src='heroes-'+buddy.id+'.webp';$('findBuddy').classList.remove('happy');
+  var buddy=randHero();$('findBuddy').src='heroes/'+buddy.id+'.webp';$('findBuddy').classList.remove('happy');
   var items=[],used={};
   var tc=SCOL[Math.floor(Math.random()*SCOL.length)],ts=SNAMES[Math.floor(Math.random()*SNAMES.length)];
   findTarget={c:tc[0],s:ts};items.push({c:tc,s:ts});used[tc[0]+ts]=1;
@@ -427,7 +427,7 @@ $('sayAgain').onclick=function(){var t=$('findAsk').textContent;say(t);};
 /* puzzle */
 var placed=0,total=0;
 function newPuzzle(cfg){
-  placed=0;var buddy=randHero();$('puzBuddy').src='heroes-'+buddy.id+'.webp';$('puzBuddy').classList.remove('happy');
+  placed=0;var buddy=randHero();$('puzBuddy').src='heroes/'+buddy.id+'.webp';$('puzBuddy').classList.remove('happy');
   total=progress.level<6?3:4;if(cfg){total=cfg.total;}
   var shapes=shuffle(SNAMES.slice()).slice(0,total),cols=shuffle(SCOL.slice()).slice(0,total);
   var holes=$('holes'),pieces=$('pieces');holes.innerHTML='';pieces.innerHTML='';
@@ -498,7 +498,7 @@ function buildMap(){
       if(done){b.classList.add('done');}
       if(!open){b.classList.add('locked');b.innerHTML='🔒';}
       else{b.innerHTML='<span>'+L+'</span>'+(done?'<i>★</i>':'');}
-      if(L===progress.unlocked&&progress.unlocked<=12){b.classList.add('next');var h=document.createElement('img');h.src='heroes-'+HEROES[(L-1)%HEROES.length].id+'.webp';h.className='node-hero';b.appendChild(h);}
+      if(L===progress.unlocked&&progress.unlocked<=12){b.classList.add('next');var h=document.createElement('img');h.src='heroes/'+HEROES[(L-1)%HEROES.length].id+'.webp';h.className='node-hero';b.appendChild(h);}
       b.onclick=function(){if(!open){tone(220,0,.2,.06);say('Finish level '+(L-1)+' first!');return;}pop();startLevel(L);};
       row.appendChild(b);
     })(w*4+i+1);}
@@ -531,20 +531,20 @@ function levelComplete(){
   if(progress.unlocked<=L){progress.unlocked=L+1;}
   var prize;
   var lockedH=HEROES.filter(function(h){return progress.stickers.indexOf(h.id)<0;});
-  if(lockedH.length){prize={img:'heroes-'+lockedH[0].id+'.webp',name:lockedH[0].name};progress.stickers.push(lockedH[0].id);}
+  if(lockedH.length){prize={img:'heroes/'+lockedH[0].id+'.webp',name:lockedH[0].name};progress.stickers.push(lockedH[0].id);}
   else{if(!progress.extra){progress.extra=[];}var ex=EXTRA.filter(function(e){return progress.extra.indexOf(e[1])<0;})[0];if(ex){progress.extra.push(ex[1]);prize={emoji:ex[0],name:ex[1]};}}
   saveProg();
   var box=$('celebrate');$('celeTitle').textContent='Level '+L+' complete!';
   if(prize&&prize.img){$('celeImg').hidden=false;$('celeEmoji').hidden=true;$('celeImg').src=prize.img;$('celeText').textContent='You won a '+prize.name+' sticker!';}
   else if(prize){$('celeImg').hidden=true;$('celeEmoji').hidden=false;$('celeEmoji').textContent=prize.emoji;$('celeText').textContent='You won a golden '+prize.name+' sticker!';}
-  else{$('celeImg').hidden=false;$('celeEmoji').hidden=true;$('celeImg').src='heroes-'+randHero().id+'.webp';$('celeText').textContent='Great playing!';}
+  else{$('celeImg').hidden=false;$('celeEmoji').hidden=true;$('celeImg').src='heroes/'+randHero().id+'.webp';$('celeText').textContent='Great playing!';}
   box.hidden=false;confetti();fanfare();say('Hooray! Level '+L+' complete!');
   $('celeOk').onclick=function(){box.hidden=true;pop();
     if(L===12){game=null;showEnding();}else{game=null;show('map');buildMap();musicStart();}};
 }
 function showEnding(){
   show('ending');musicStop();setTimeout(function(){musicStart(true,false);},1300);confetti();setTimeout(confetti,1500);
-  var g=$('endHeroes');g.innerHTML='';HEROES.forEach(function(h){var im=new Image();im.src='heroes-'+h.id+'.webp';g.appendChild(im);});
+  var g=$('endHeroes');g.innerHTML='';HEROES.forEach(function(h){var im=new Image();im.src='heroes/'+h.id+'.webp';g.appendChild(im);});
   say('Congratulations! You are a Color Magic Champion!');
 }
 $('goMap').onclick=function(){pop();show('map');buildMap();musicStart();};
