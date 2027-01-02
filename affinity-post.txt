@@ -1,0 +1,154 @@
+<style>
+.mp-wrap{font-family:Georgia,serif;color:#4a2c45;font-size:18px;line-height:1.75}
+.mp-wrap h2{font-family:'Gilda Display',Georgia,serif;color:#6e3c82;font-size:30px;margin:34px 0 10px}
+.mp-wrap h3{color:#3f8f7d;font-size:22px;margin:24px 0 8px}
+.mp-box{background:#fbf1f5;border-left:5px solid #c98aa8;border-radius:12px;padding:16px 20px;margin:20px 0}
+.mp-tip{background:#eef8f4;border-left:5px solid #3f8f7d;border-radius:12px;padding:16px 20px;margin:20px 0}
+.mp-wrap table{border-collapse:collapse;width:100%;margin:16px 0;font-size:16px}
+.mp-wrap th,.mp-wrap td{border:1px solid #ead7e1;padding:10px;text-align:left;vertical-align:top}
+.mp-wrap th{background:#fbe3ea;color:#7a2f5a}
+.mp-cta{text-align:center;background:linear-gradient(135deg,#fde7ef,#f3e9fb 55%,#e4f5ef);border-radius:24px;padding:26px 18px;margin:34px 0}
+.mp-btn{display:inline-block;background:#6e3c82;color:#fff !important;text-decoration:none !important;font:600 17px Arial,sans-serif;padding:14px 34px;border-radius:40px;box-shadow:0 6px 14px rgba(110,60,130,.3);margin:6px}
+.mp-btn.mint{background:#3f8f7d;box-shadow:0 6px 14px rgba(63,143,125,.3)}
+</style>
+<div class="mp-wrap">
+<p style="text-align:center"><img src="https://katerinawilhelmina-collab.github.io/blog-what-is-affinity-beginners-guide.jpg" alt="What is Affinity by Canva, an honest beginner's guide for creators" style="width:100%;max-width:1200px;height:auto;border-radius:18px"></p>
+
+<p>For years, professional design software meant one thing: a monthly subscription that quietly ate into a small business budget. So when Canva announced that <b>Affinity</b>, the pro design app many designers loved, would become free for everyone, a lot of small creators (me included) paid attention.</p>
+
+<p>But free software always makes me ask: what is the catch? Do you need it if you already use Canva? And is it too hard for a beginner? In this honest guide I explain what Affinity is, what is really free, what needs a paid plan, and how printable sellers and small creators can use it.</p>
+
+<div class="mp-box"><b>Quick answer:</b> Affinity by Canva is a professional design app that puts photo editing, vector design and page layout in one program. The core app is free for individuals on Mac, Windows and now iPad, and you sign in with a free Canva account. The only paid part is the optional Canva AI tools inside the app, which need a Canva premium plan such as Canva Pro.</div>
+
+<h2>What Is Affinity?</h2>
+
+<p>Affinity started as three separate paid apps from a company called Serif: Affinity Photo, Affinity Designer and Affinity Publisher. Canva bought Serif, and in late October 2025 it relaunched Affinity as <b>one all-in-one app</b> that is free to use.</p>
+
+<p>Inside the app you switch between three "studios":</p>
+
+<ul>
+<li><b>Vector Studio:</b> for graphic design, illustration and logos. Vector shapes stay sharp at any size.</li>
+<li><b>Pixel Studio:</b> for photo editing and retouching, like a Photoshop-style editor.</li>
+<li><b>Layout Studio:</b> for page layout, like magazines, books, workbooks and multi-page PDFs.</li>
+</ul>
+
+<p>The big advantage is that you can jump between them in the same file. For example, you can draw a vector logo, edit a photo and lay out a 30-page planner without leaving the app.</p>
+
+<h2>Is Affinity Really Free? Plans Explained</h2>
+
+<p>Yes, the core app is free for individuals. Canva says you can use every tool in the Pixel, Vector and Layout studios, plus all customization and export features, without paying. Here is the simple picture:</p>
+
+<table>
+<tr><th>What</th><th>Free or paid?</th><th>Notes</th></tr>
+<tr><td><b>Affinity app (all three studios)</b></td><td>Free</td><td>Needs a free Canva account to download and activate</td></tr>
+<tr><td><b>Export features</b></td><td>Free</td><td>No watermark or export limits mentioned by Canva</td></tr>
+<tr><td><b>Canva AI Studio inside Affinity</b></td><td>Paid</td><td>Needs a Canva premium plan (Pro, Business, Enterprise or Education) and an internet connection</td></tr>
+<tr><td><b>Enterprise and education</b></td><td>Through Canva</td><td>Organizations contact Canva sales for features like single sign-on</td></tr>
+</table>
+
+<p>The AI tools you unlock with a Canva premium plan include Generative Fill, Generative Expand, generative edits and Remove Background. They use the same AI credits as your main Canva account. If you do not want AI at all, you can simply ignore it, and reviewers report you can even remove the Canva AI icon from the interface.</p>
+
+<div class="mp-tip"><b>The detail most people miss:</b> you must be online to download and activate Affinity with your Canva account, but once it is activated, the app works offline. Only things like help pages, stock libraries and the Canva AI tools need the internet.</div>
+
+<h2>Affinity vs Canva: Do You Need Both?</h2>
+
+<p>This is the question I get most. They are made by the same company, but they are built for different jobs.</p>
+
+<table>
+<tr><th></th><th>Canva</th><th>Affinity</th></tr>
+<tr><td><b>Best for</b></td><td>Fast designs from templates, social posts, quick printables</td><td>Precise, professional design and detailed editing</td></tr>
+<tr><td><b>Learning curve</b></td><td>Very easy</td><td>Steeper, more like pro design software</td></tr>
+<tr><td><b>Where it runs</b></td><td>In the browser and apps</td><td>Installed on Mac, Windows and iPad</td></tr>
+<tr><td><b>Templates</b></td><td>Huge template library</td><td>You mostly design from scratch</td></tr>
+<tr><td><b>Vector control</b></td><td>Basic</td><td>Full control over shapes, nodes and curves</td></tr>
+<tr><td><b>Price</b></td><td>Free plan, plus paid Pro</td><td>Free, with optional paid AI via Canva</td></tr>
+</table>
+
+<p>My honest view: <b>keep Canva for speed, and learn Affinity for the things Canva cannot do well</b>, like clean vector art, detailed photo fixes and long documents. And because Affinity can send designs to Canva, the two work nicely together.</p>
+
+<h2>How Printable Sellers and Small Creators Can Use Affinity</h2>
+
+<ul>
+<li><b>Logos and brand marks:</b> draw your logo as a vector in Vector Studio, so it stays crisp on a tiny favicon and a big banner.</li>
+<li><b>Stickers and clipart:</b> create clean vector illustrations and export them as PNG with a transparent background, or as SVG.</li>
+<li><b>Planners and workbooks:</b> use Layout Studio for long, multi-page PDFs with consistent margins and page numbers.</li>
+<li><b>KDP interiors and covers:</b> lay out book pages precisely to the size Amazon KDP asks for.</li>
+<li><b>Photo fixes:</b> clean up product photos or scanned watercolors in Pixel Studio before you use them in Canva.</li>
+<li><b>Print on demand:</b> prepare sharp, high-resolution artwork for Redbubble, TeePublic and similar sites.</li>
+</ul>
+
+<h2>Files and Devices</h2>
+
+<ul>
+<li><b>Mac:</b> runs natively on Apple silicon and Intel Macs.</li>
+<li><b>Windows:</b> runs on mid-range computers, but a dedicated graphics card helps.</li>
+<li><b>iPad:</b> a newer version built for touch and Apple Pencil, with the same free core tools.</li>
+<li><b>File types:</b> Affinity supports many common formats, including PSD, AI, PDF, SVG, TIFF and IDML, so you can open many files from other design apps.</li>
+</ul>
+
+<h2>How to Get Started With Affinity (Step by Step)</h2>
+
+<ol>
+<li><b>Go to affinity.studio</b> and click to get Affinity.</li>
+<li><b>Sign in with your Canva account</b>, or create a free one.</li>
+<li><b>Download and install</b> the app for your device, then activate it while you are online.</li>
+<li><b>Start with one small project</b>, like redrawing your logo in Vector Studio or making a one-page printable.</li>
+<li><b>Watch a beginner tutorial</b> for the studio you use most. Affinity has many tools, and a short video saves a lot of frustration.</li>
+<li><b>Export</b> your work as PNG, SVG or PDF, and bring it into Canva if you want to add templates or share it.</li>
+</ol>
+
+<div class="mp-tip"><b>My beginner tip:</b> do not try to learn all three studios at once. Pick the one that solves your biggest problem today. For most printable sellers, that is either Vector Studio (for clipart and logos) or Layout Studio (for planners and books).</div>
+
+<h2>What to Be Careful About</h2>
+
+<ul>
+<li><b>It takes time to learn:</b> Affinity is powerful, so expect a learning curve if you only know Canva.</li>
+<li><b>A Canva account is required:</b> some longtime users were unhappy about this, so know that your app is linked to your Canva login.</li>
+<li><b>Big download:</b> the app is a few gigabytes, so check your computer's free space.</li>
+<li><b>AI is optional and paid:</b> the generative tools need a Canva premium plan and use credits. Canva says your creative work in Affinity is not used to train its AI.</li>
+<li><b>Check licenses:</b> fonts, stock images and other assets you use in products you sell still need the right commercial license. Read Canva's current terms before you sell.</li>
+</ul>
+
+<h2>Affinity Pros and Cons</h2>
+
+<table>
+<tr><th>What I like</th><th>What to watch out for</th></tr>
+<tr><td>Free professional design software</td><td>Steeper learning curve than Canva</td></tr>
+<tr><td>Vector, photo and layout in one app</td><td>Needs a Canva account to activate</td></tr>
+<tr><td>Works offline after activation</td><td>AI tools need a paid Canva plan</td></tr>
+<tr><td>Opens PSD, AI, PDF, SVG and more</td><td>Fewer ready-made templates</td></tr>
+<tr><td>Works together with Canva</td><td>Large download size</td></tr>
+</table>
+
+<h2>Is Affinity Worth It? My Honest Take</h2>
+
+<p><b>Yes, especially because it costs nothing to try.</b> If you sell printables, stickers, planners or books, Affinity gives you pro-level control that used to cost a lot of money every year. You do not need to switch away from Canva. Think of Affinity as the workshop where you make your best pieces, and Canva as the shop window where you quickly turn them into listings, pins and posts.</p>
+
+<p>Start with one small project this week. In a month, you will be surprised how much sharper your designs look.</p>
+
+<h2>Affinity FAQ</h2>
+
+<h3>Is Affinity free?</h3>
+<p>Yes. The core Affinity app with all three studios is free for individuals. Only the optional Canva AI tools need a Canva premium plan.</p>
+
+<h3>Do I need a Canva account to use Affinity?</h3>
+<p>Yes, you sign in with a free Canva account to download and activate it. You do not need Canva Pro for the core app.</p>
+
+<h3>Does Affinity work offline?</h3>
+<p>Yes, after you activate it online. Help pages, stock libraries and Canva AI tools still need an internet connection.</p>
+
+<h3>Is Affinity better than Canva?</h3>
+<p>They do different jobs. Canva is faster and easier with templates. Affinity gives you more precise control for vector art, photo editing and long documents. Many creators use both.</p>
+
+<h3>Can I open Photoshop or Illustrator files in Affinity?</h3>
+<p>Affinity supports formats including PSD, AI, PDF, SVG, TIFF and IDML, so you can open many files made in other design apps.</p>
+
+<div class="mp-cta">
+<p style="font-size:22px;color:#6e3c82;margin:0 0 8px"><b>Building your design toolkit?</b></p>
+<p style="margin:0 0 14px">Read my other honest beginner guides next.</p>
+<a class="mp-btn" href="https://www.wilhelminadigitalstudio.com/2027/01/10-canva-apps-for-printable-sellers.html">10 Canva Apps</a>
+<a class="mp-btn mint" href="https://www.wilhelminadigitalstudio.com/p/beginner-guides.html">All Beginner Guides</a>
+</div>
+
+<p style="font-size:15px;color:#7a6070"><i>Details were checked in January 2027 and can change at any time. This article is not sponsored by Canva or Affinity.</i></p>
+</div>
